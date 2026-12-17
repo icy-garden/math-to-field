@@ -1,0 +1,26 @@
+<main id="network" hidden>
+ <div class="nw-top">
+  <div><h1>数学关系网</h1><p id="nw-count"></p></div>
+  <div class="nw-actions">
+   <div class="nw-search"><input type="search" autocomplete="off" id="nw-search" placeholder="查数学、工具或现实问题" aria-label="搜索全部节点"><div id="nw-results" hidden></div></div>
+   <button class="btn" id="nw-trace">找两点的联系</button>
+   <button class="primary" id="nw-create">＋ 添加构想</button>
+  </div>
+ </div>
+ <div class="nw-bar"><div id="nw-lenses"></div>
+ <div class="nw-options"><select id="nw-filter" aria-label="关系筛选"><option value="all">所有关系</option><option value="fact">隐藏构想与反例</option><option value="proof">只看推导</option><option value="observed">只看应用证据</option><option value="idea">构想与不适用</option></select><button class="textbtn" id="nw-help">读图说明</button></div></div>
+ <div id="nw-message" hidden></div>
+ <div class="nw-board">
+  <section class="nw-graph" aria-label="关系图">
+   <div class="nw-surface" id="nw-surface">
+    <svg role="group" aria-label="可缩放的关系网络" id="nw-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="nw-blank" hidden>这个视图里没有符合条件的连接。<button class="textbtn" id="nw-reset">恢复全部关系</button></div>
+    <div class="nw-float" id="nw-stats"></div>
+    <div class="nw-zoom"><button id="nw-out" aria-label="缩小">−</button><button id="nw-fit" title="恢复全图" aria-label="适合画布">适应</button><button id="nw-in" aria-label="放大">＋</button></div>
+   </div>
+   <div class="nw-key"><span><i></i>数学联系</span><span><i class="study"></i>应用研究</span><span><i class="adopt"></i>实际采用</span><span><i class="idea"></i>构想</span><span><i class="stop"></i>条件不符</span><span><b>◆</b> 多项合用</span></div>
+  </section>
+  <aside id="nw-panel" aria-live="polite"></aside>
+ </div>
+ <div class="nw-bottom"><p>点节点查看它连到哪里，点线看具体理由。可以拖动画布，滚轮或双指缩放。</p><div><button id="nw-private" class="textbtn">本机构想</button><button id="nw-json" class="textbtn">导出关系数据</button></div></div>
+</main>
