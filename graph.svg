@@ -1,0 +1,515 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="990" viewBox="0 0 1480 990" role="img" aria-labelledby="title desc">
+<title id="title">定理待业局 · 数学关系网</title>
+<desc id="desc">全部关系的无向概览。菱形汇合多个前提，虚线表示构想或条件不符。精确方向见交互图。</desc>
+<defs><radialGradient id="sky"><stop stop-color="#1b2030"/><stop offset="1" stop-color="#0f111a"/></radialGradient></defs>
+<rect width="1480" height="990" rx="20" fill="url(#sky)"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="41" y="62" fill="#f2f3fb" font-weight="bold" font-size="32">数学关系网</text>
+<text x="1436" y="59" font-size="22" fill="#b3bdcf" text-anchor="end">102 个节点　 112 条关系　 35 处联合输入</text>
+<path d="M42 910H1438" stroke="#323747"/>
+<path d="M1374 157L1333 249" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1401 218L1374 157" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1304 130L1374 157" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1269 208L1151 225" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1333 249L1269 208" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1401 218L1269 208" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1304 130L1269 208" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1151 225L969 257" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M969 257L947 346" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1157 814" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1091 798L1024 789" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1091 798" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1157 814L1091 798" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1074 720L1159 627" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1074 720" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1024 789L1074 720" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1259 722" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1119 672L968 671" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1259 722L1119 672" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1119 672" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M945 778L857 754" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1024 789L945 778" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M968 671L945 778" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M553 413L590 560" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M590 560L573 645" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M590 560L446 554" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M569 692L513 653" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M590 560L569 692" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M573 645L569 692" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M503 579L396 590" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M590 560L503 579" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M446 554L503 579" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M573 645L503 579" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M364 634L270 619" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M513 653L364 634" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M396 590L364 634" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M446 554L364 634" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M778 660L693 675" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M968 671L778 660" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M857 754L778 660" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M590 560L778 660" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M160 481L128 565" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M284 533L354 502" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M160 481L284 533" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M446 554L284 533" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M270 619L284 533" stroke="#8579ae" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L357 762" stroke="#67c9b5" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L511 865" stroke="#67c9b5" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L362 840" stroke="#67c9b5" stroke-width="2" stroke-opacity=".75"/>
+<path d="M738 725L771 860" stroke="#67c9b5" stroke-width="2" stroke-opacity=".75"/>
+<path d="M738 725L705 811" stroke="#67c9b5" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L578 771" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M738 725L578 771" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L614 813" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M738 725L614 813" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M781 349L879 415" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1070 528L879 415" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M728 371L864 339" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M995 313L864 339" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1021 216L995 313" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1061 285L995 313" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1416 706L1391 628" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1389 775L1416 706" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1329 755L1416 706" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1342 675L1416 706" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1243 561L1391 628" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1269 642L1243 561" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1070 528L1243 561" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M520 376L437 470" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M356 412L520 376" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M781 349L520 376" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M415 669L437 470" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M457 615L417 516" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M498 444L417 516" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M254 223L282 137" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M309 276L254 223" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M221 307L254 223" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1021 216L932 189" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M897 261L932 189" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M948 436L895 483" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M990 467L948 436" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M944 536L948 436" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1281 818L1232 864" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1231 771L1232 864" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1269 642L1231 771" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1281 818L1231 771" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1328 865L1232 864" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1329 755L1328 865" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1281 818L1328 865" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1050 658L996 582" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M990 467L996 582" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M874 538L773 582" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M990 467L874 538" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M944 536L874 538" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M814 492L874 538" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M718 623L773 582" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M221 307L136 290" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M773 193L718 131" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M759 531L845 611" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M1195 354L1276 388" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M312 380L360 286" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M914 709L914 637" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M416 394L474 307" stroke="#468e8b" stroke-width="2" stroke-opacity=".75"/>
+<path d="M915 122L837 124" stroke="#67c9b5" stroke-width="2" stroke-opacity=".75"/>
+<path d="M424 122L483 180" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M553 413L613 378" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M613 378L662 352" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M553 413L570 325" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M160 481L74 457" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M969 257L997 139" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M500 725L456 780" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M513 653L500 725" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M573 645L500 725" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M631 709L738 725" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M513 653L631 709" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M573 645L631 709" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M559 222L586 137" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M483 180L559 222" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M570 325L559 222" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M483 180L402 184" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L434 869" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1103 865" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M750 280L677 233" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M613 378L750 280" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M969 257L750 280" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M74 457L64 378" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M106 165L189 154" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M649 469L710 469" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M662 352L649 469" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M590 560L649 469" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M810 286L773 193" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M662 352L810 286" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M947 346L810 286" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M577 466L759 531" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M570 325L577 466" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M354 502L577 466" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1151 225L1195 354" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M354 502L312 380" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1024 789L914 709" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M354 502L416 394" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M997 139L915 122" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M759 531L879 415" stroke="#ff7d6e" stroke-width="2" stroke-opacity=".75" stroke-dasharray="2 7"/>
+<path d="M915 122L932 189" stroke="#ff7d6e" stroke-width="2" stroke-opacity=".75" stroke-dasharray="2 7"/>
+<path d="M1195 354L1123 368" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M1195 354L1151 459" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M1020 512L1151 459" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M738 725L1020 512" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M1195 354L1020 512" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M827 685L810 801" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M759 531L827 685" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M914 709L827 685" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M914 709L845 611" stroke="#d28cb8" stroke-width="2" stroke-opacity=".75" stroke-dasharray="7 7"/>
+<path d="M160 481L220 402" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M220 402L221 307" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M538 516L553 589" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M513 653L538 516" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M446 554L538 516" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M613 378L538 516" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M630 620L553 589" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M693 675L630 620" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M513 653L630 620" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M553 589L457 615" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M969 257L781 349" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M968 671L1070 528" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M613 378L728 371" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M969 257L1021 216" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M969 257L1061 285" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1259 722L1389 775" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1226 677L1329 755" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1259 722L1226 677" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1159 627L1226 677" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1259 722L1269 642" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1259 722L1342 675" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M220 402L356 412" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M456 780L415 669" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M613 378L498 444" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M415 312L309 276" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M221 307L415 312" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M662 352L415 312" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M947 346L897 261" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M947 346L990 467" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1058 587L944 536" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M990 467L1058 587" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1058 587" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1259 722L1281 818" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M1142 725L1050 658" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M796 434L814 492" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M944 536L796 434" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M662 352L796 434" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path d="M738 725L718 623" stroke="#606c86" stroke-width="2" stroke-opacity=".75"/>
+<path id="joint-0" d="M1374 150l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>配对公理 + 外延公理 → 单元素集的存在与唯一性</title></path>
+<path id="joint-1" d="M1269 201l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>单元素集的存在与唯一性 + 配对公理 + 外延公理 → 有序对</title></path>
+<path id="joint-5" d="M1091 791l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>概率三公理 + 空事件的概率 → 有限可加性</title></path>
+<path id="joint-6" d="M1074 713l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>概率三公理 + 有限可加性 → 补事件公式</title></path>
+<path id="joint-8" d="M1119 665l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>实值随机变量 + 概率三公理 → 有限取值的期望</title></path>
+<path id="joint-9" d="M945 771l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>有限可加性 + 有限取值的期望 → 期望的线性性</title></path>
+<path id="joint-13" d="M569 685l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>实内积 + 向量正交 → 直线正交投影公式</title></path>
+<path id="joint-14" d="M503 572l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>实内积 + 内积诱导的范数 + 向量正交 → 勾股恒等式</title></path>
+<path id="joint-15" d="M364 627l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>直线正交投影公式 + 勾股恒等式 + 内积诱导的范数 → 柯西–施瓦茨不等式</title></path>
+<path id="joint-16" d="M778 653l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>有限取值的期望 + 期望的线性性 + 实内积 → 概率加权内积</title></path>
+<path id="joint-18" d="M284 526l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>度量公理 + 内积诱导的范数 + 柯西–施瓦茨不等式 → 内积诱导的距离</title></path>
+<path id="joint-31" d="M995 306l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>贪心算法 + 局部搜索 → 生产排程</title></path>
+<path id="joint-32" d="M1416 699l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>泊松分布 + 二项分布 + 概率生成函数 → 客流统计</title></path>
+<path id="joint-33" d="M1243 554l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>正态分布 + 方差 → 客流统计</title></path>
+<path id="joint-34" d="M520 369l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>高斯二阶导数滤波 + 阈值划分 → 钢材质检</title></path>
+<path id="joint-38" d="M254 216l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>欧拉屈曲模型 + 常微分方程 → 饮料包装</title></path>
+<path id="joint-41" d="M948 429l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>图模型 + 随机游走 → 线上零售</title></path>
+<path id="joint-43" d="M1231 764l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>正态分布 + 分位数 → 航空服务</title></path>
+<path id="joint-44" d="M1328 858l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>二项分布 + 分位数 → 航空服务</title></path>
+<path id="joint-47" d="M874 531l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>图模型 + 随机游走 + 扩散映射 → 地质勘探</title></path>
+<path id="joint-63" d="M500 718l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>直线正交投影公式 + 向量正交 → 傅里叶分析</title></path>
+<path id="joint-64" d="M631 702l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>直线正交投影公式 + 向量正交 → 小波分析</title></path>
+<path id="joint-65" d="M559 215l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>布尔可满足性求解 + 凸集 → 三十点里的空六边形</title></path>
+<path id="joint-69" d="M750 273l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>矩阵与线性映射 + 二元关系 → 第九个戴德金数</title></path>
+<path id="joint-72" d="M649 462l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>矩阵特征值分析 + 实内积 → 固定角度的等角直线</title></path>
+<path id="joint-73" d="M810 279l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>矩阵特征值分析 + 有向图 → 超立方体的邻居</title></path>
+<path id="joint-74" d="M577 459l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>凸集 + 内积诱导的距离 → 等面积也等周长的分割</title></path>
+<path id="joint-84" d="M1020 505l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>小波分析 + 带通配格的二维循环图案 → 旋转展品识别</title></path>
+<path id="joint-85" d="M827 678l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>等面积也等周长的分割 + 有限步骤的无嫉妒分配 → 巡演展台排布</title></path>
+<path id="joint-89" d="M538 509l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>直线正交投影公式 + 内积诱导的范数 + 矩阵与线性映射 → 最小二乘法</title></path>
+<path id="joint-90" d="M630 613l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>概率加权内积 + 直线正交投影公式 → 最小二乘法</title></path>
+<path id="joint-98" d="M1226 670l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>实值随机变量 + 补事件公式 → 二项分布</title></path>
+<path id="joint-104" d="M415 305l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>常微分方程 + 矩阵特征值分析 → 欧拉屈曲模型</title></path>
+<path id="joint-107" d="M1058 580l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>图模型 + 概率三公理 → 随机游走</title></path>
+<path id="joint-110" d="M796 427l7 7-7 7-7-7Z" fill="#202433" stroke="#d0dae8" stroke-width="2"><title>随机游走 + 矩阵特征值分析 → 扩散映射</title></path>
+<g id="node-f_extensionality"><title>外延公理</title>
+<circle cx="1304" cy="130" r="10" fill="#10121b"/><circle cx="1304" cy="130" r="7" stroke="#ffcc77" stroke-width="2" fill="#ffcc77"/></g>
+<g id="node-f_pairing"><title>配对公理</title>
+<circle cx="1401" cy="218" r="10" fill="#10121b"/><circle cx="1401" cy="218" r="7" stroke="#ffcc77" stroke-width="2" fill="#ffcc77"/></g>
+<g id="node-f_singleton"><title>单元素集的存在与唯一性</title>
+<circle cx="1333" cy="249" r="10" fill="#10121b"/><circle cx="1333" cy="249" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_ordered_pair"><title>有序对</title>
+<circle cx="1151" cy="225" r="11" fill="#10121b"/><circle cx="1151" cy="225" r="8" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_relation"><title>二元关系</title>
+<circle cx="969" cy="257" r="20" fill="#8fb8fb" opacity=".12"/>
+<circle cx="969" cy="257" r="15" fill="#10121b"/><circle cx="969" cy="257" r="12" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_graph"><title>有向图</title>
+<circle cx="947" cy="346" r="17" fill="#8fb8fb" opacity=".12"/>
+<circle cx="947" cy="346" r="12" fill="#10121b"/><circle cx="947" cy="346" r="9" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_probability"><title>概率三公理</title>
+<circle cx="1142" cy="725" r="21" fill="#ffcc77" opacity=".12"/>
+<circle cx="1142" cy="725" r="16" fill="#10121b"/><circle cx="1142" cy="725" r="13" stroke="#ffcc77" stroke-width="2" fill="#ffcc77"/></g>
+<g id="node-f_empty_prob"><title>空事件的概率</title>
+<circle cx="1157" cy="814" r="10" fill="#10121b"/><circle cx="1157" cy="814" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_finite_add"><title>有限可加性</title>
+<circle cx="1024" cy="789" r="17" fill="#c4a2ff" opacity=".12"/>
+<circle cx="1024" cy="789" r="12" fill="#10121b"/><circle cx="1024" cy="789" r="9" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_complement"><title>补事件公式</title>
+<circle cx="1159" cy="627" r="10" fill="#10121b"/><circle cx="1159" cy="627" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_random_variable"><title>实值随机变量</title>
+<circle cx="1259" cy="722" r="20" fill="#8fb8fb" opacity=".12"/>
+<circle cx="1259" cy="722" r="15" fill="#10121b"/><circle cx="1259" cy="722" r="12" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_expectation"><title>有限取值的期望</title>
+<circle cx="968" cy="671" r="17" fill="#8fb8fb" opacity=".12"/>
+<circle cx="968" cy="671" r="12" fill="#10121b"/><circle cx="968" cy="671" r="9" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_linearity"><title>期望的线性性</title>
+<circle cx="857" cy="754" r="10" fill="#10121b"/><circle cx="857" cy="754" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_vector_space"><title>实向量空间公理</title>
+<circle cx="553" cy="413" r="11" fill="#10121b"/><circle cx="553" cy="413" r="8" stroke="#ffcc77" stroke-width="2" fill="#ffcc77"/></g>
+<g id="node-f_inner_product"><title>实内积</title>
+<circle cx="590" cy="560" r="20" fill="#8fb8fb" opacity=".12"/>
+<circle cx="590" cy="560" r="15" fill="#10121b"/><circle cx="590" cy="560" r="12" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_orthogonal"><title>向量正交</title>
+<circle cx="573" cy="645" r="18" fill="#8fb8fb" opacity=".12"/>
+<circle cx="573" cy="645" r="13" fill="#10121b"/><circle cx="573" cy="645" r="10" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_norm"><title>内积诱导的范数</title>
+<circle cx="446" cy="554" r="18" fill="#8fb8fb" opacity=".12"/>
+<circle cx="446" cy="554" r="13" fill="#10121b"/><circle cx="446" cy="554" r="10" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-f_projection"><title>直线正交投影公式</title>
+<circle cx="513" cy="653" r="19" fill="#c4a2ff" opacity=".12"/>
+<circle cx="513" cy="653" r="14" fill="#10121b"/><circle cx="513" cy="653" r="11" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_pythagoras"><title>勾股恒等式</title>
+<circle cx="396" cy="590" r="10" fill="#10121b"/><circle cx="396" cy="590" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_cauchy"><title>柯西–施瓦茨不等式</title>
+<circle cx="270" cy="619" r="10" fill="#10121b"/><circle cx="270" cy="619" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_weighted_inner"><title>概率加权内积</title>
+<circle cx="693" cy="675" r="10" fill="#10121b"/><circle cx="693" cy="675" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_metric"><title>度量公理</title>
+<circle cx="160" cy="481" r="17" fill="#ffcc77" opacity=".12"/>
+<circle cx="160" cy="481" r="12" fill="#10121b"/><circle cx="160" cy="481" r="9" stroke="#ffcc77" stroke-width="2" fill="#ffcc77"/></g>
+<g id="node-f_reverse_triangle"><title>反三角不等式</title>
+<circle cx="128" cy="565" r="9" fill="#10121b"/><circle cx="128" cy="565" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-f_euclidean_distance"><title>内积诱导的距离</title>
+<circle cx="354" cy="502" r="17" fill="#c4a2ff" opacity=".12"/>
+<circle cx="354" cy="502" r="12" fill="#10121b"/><circle cx="354" cy="502" r="9" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-sig_fourier"><title>傅里叶分析</title>
+<circle cx="456" cy="780" r="21" fill="#54dec6" opacity=".12"/>
+<circle cx="456" cy="780" r="16" fill="#10121b"/><circle cx="456" cy="780" r="13" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-sig_wavelet"><title>小波分析</title>
+<circle cx="738" cy="725" r="20" fill="#54dec6" opacity=".12"/>
+<circle cx="738" cy="725" r="15" fill="#10121b"/><circle cx="738" cy="725" r="12" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-sig_audio"><title>录音频谱</title>
+<circle cx="357" cy="762" r="9" fill="#10121b"/><circle cx="357" cy="762" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-sig_buoy"><title>浮标测浪</title>
+<circle cx="511" cy="865" r="9" fill="#10121b"/><circle cx="511" cy="865" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-sig_alma"><title>射电望远镜成像</title>
+<circle cx="362" cy="840" r="9" fill="#10121b"/><circle cx="362" cy="840" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-sig_mars"><title>火星照片回传</title>
+<circle cx="771" cy="860" r="9" fill="#10121b"/><circle cx="771" cy="860" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-sig_wsq"><title>指纹图像交换</title>
+<circle cx="705" cy="811" r="9" fill="#10121b"/><circle cx="705" cy="811" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-sig_enso"><title>厄尔尼诺强弱变化</title>
+<circle cx="578" cy="771" r="10" fill="#10121b"/><circle cx="578" cy="771" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-sig_tsunami"><title>两次海啸的叠加</title>
+<circle cx="614" cy="813" r="10" fill="#10121b"/><circle cx="614" cy="813" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-w_threshold"><title>阈值划分</title>
+<circle cx="781" cy="349" r="11" fill="#10121b"/><circle cx="781" cy="349" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_variance"><title>方差</title>
+<circle cx="1070" cy="528" r="11" fill="#10121b"/><circle cx="1070" cy="528" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_mip"><title>混合整数规划</title>
+<circle cx="728" cy="371" r="10" fill="#10121b"/><circle cx="728" cy="371" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_greedy"><title>贪心算法</title>
+<circle cx="1021" cy="216" r="11" fill="#10121b"/><circle cx="1021" cy="216" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_local"><title>局部搜索</title>
+<circle cx="1061" cy="285" r="10" fill="#10121b"/><circle cx="1061" cy="285" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_poisson"><title>泊松分布</title>
+<circle cx="1389" cy="775" r="10" fill="#10121b"/><circle cx="1389" cy="775" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_binomial"><title>二项分布</title>
+<circle cx="1329" cy="755" r="11" fill="#10121b"/><circle cx="1329" cy="755" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_normal"><title>正态分布</title>
+<circle cx="1269" cy="642" r="11" fill="#10121b"/><circle cx="1269" cy="642" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_pgf"><title>概率生成函数</title>
+<circle cx="1342" cy="675" r="10" fill="#10121b"/><circle cx="1342" cy="675" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_gaussder"><title>高斯二阶导数滤波</title>
+<circle cx="356" cy="412" r="10" fill="#10121b"/><circle cx="356" cy="412" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_gabor"><title>Gabor 变换</title>
+<circle cx="415" cy="669" r="10" fill="#10121b"/><circle cx="415" cy="669" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_ar"><title>自回归模型</title>
+<circle cx="457" cy="615" r="10" fill="#10121b"/><circle cx="457" cy="615" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_neural"><title>人工神经网络</title>
+<circle cx="498" cy="444" r="10" fill="#10121b"/><circle cx="498" cy="444" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_buckling"><title>欧拉屈曲模型</title>
+<circle cx="309" cy="276" r="10" fill="#10121b"/><circle cx="309" cy="276" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_dp"><title>动态规划</title>
+<circle cx="897" cy="261" r="10" fill="#10121b"/><circle cx="897" cy="261" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_graph"><title>图模型</title>
+<circle cx="990" cy="467" r="18" fill="#54dec6" opacity=".12"/>
+<circle cx="990" cy="467" r="13" fill="#10121b"/><circle cx="990" cy="467" r="10" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_walk"><title>随机游走</title>
+<circle cx="944" cy="536" r="17" fill="#54dec6" opacity=".12"/>
+<circle cx="944" cy="536" r="12" fill="#10121b"/><circle cx="944" cy="536" r="9" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_quantile"><title>分位数</title>
+<circle cx="1281" cy="818" r="17" fill="#54dec6" opacity=".12"/>
+<circle cx="1281" cy="818" r="12" fill="#10121b"/><circle cx="1281" cy="818" r="9" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_genetic"><title>遗传算法</title>
+<circle cx="1050" cy="658" r="10" fill="#10121b"/><circle cx="1050" cy="658" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_diffusion"><title>扩散映射</title>
+<circle cx="814" cy="492" r="10" fill="#10121b"/><circle cx="814" cy="492" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_wavelet"><title>小波近似</title>
+<circle cx="718" cy="623" r="10" fill="#10121b"/><circle cx="718" cy="623" r="7" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-w_ode"><title>常微分方程</title>
+<circle cx="221" cy="307" r="17" fill="#54dec6" opacity=".12"/>
+<circle cx="221" cy="307" r="12" fill="#10121b"/><circle cx="221" cy="307" r="9" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-hex"><title>三十点里的空六边形</title>
+<circle cx="586" cy="137" r="9" fill="#10121b"/><circle cx="586" cy="137" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-prime"><title>缺一位数字的素数</title>
+<circle cx="434" cy="869" r="9" fill="#10121b"/><circle cx="434" cy="869" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-sort"><title>随机排序的正弦轨迹</title>
+<circle cx="1103" cy="865" r="9" fill="#10121b"/><circle cx="1103" cy="865" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-dedekind"><title>第九个戴德金数</title>
+<circle cx="677" cy="233" r="9" fill="#10121b"/><circle cx="677" cy="233" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-schur"><title>舒尔数 S(5) = 160</title>
+<circle cx="402" cy="184" r="9" fill="#10121b"/><circle cx="402" cy="184" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-kakeya"><title>三维挂谷集的维数</title>
+<circle cx="64" cy="378" r="9" fill="#10121b"/><circle cx="64" cy="378" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-telescope"><title>望远镜猜想的反例</title>
+<circle cx="189" cy="154" r="9" fill="#10121b"/><circle cx="189" cy="154" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-lines"><title>固定角度的等角直线</title>
+<circle cx="710" cy="469" r="9" fill="#10121b"/><circle cx="710" cy="469" r="6" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-cube"><title>超立方体的邻居</title>
+<circle cx="773" cy="193" r="10" fill="#10121b"/><circle cx="773" cy="193" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-fair"><title>等面积也等周长的分割</title>
+<circle cx="759" cy="531" r="17" fill="#c4a2ff" opacity=".12"/>
+<circle cx="759" cy="531" r="12" fill="#10121b"/><circle cx="759" cy="531" r="9" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-torus"><title>带通配格的二维循环图案</title>
+<circle cx="1195" cy="354" r="18" fill="#54dec6" opacity=".12"/>
+<circle cx="1195" cy="354" r="13" fill="#10121b"/><circle cx="1195" cy="354" r="10" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-mobius"><title>纸质莫比乌斯带的极限</title>
+<circle cx="312" cy="380" r="10" fill="#10121b"/><circle cx="312" cy="380" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-cake"><title>有限步骤的无嫉妒分配</title>
+<circle cx="914" cy="709" r="17" fill="#54dec6" opacity=".12"/>
+<circle cx="914" cy="709" r="12" fill="#10121b"/><circle cx="914" cy="709" r="9" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-hat"><title>帽子非周期铺砌</title>
+<circle cx="416" cy="394" r="10" fill="#10121b"/><circle cx="416" cy="394" r="7" stroke="#c4a2ff" stroke-width="2" fill="#c4a2ff"/></g>
+<g id="node-match"><title>延迟接受算法</title>
+<circle cx="915" cy="122" r="11" fill="#10121b"/><circle cx="915" cy="122" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-case-水果分选"><title>水果分选</title>
+<circle cx="879" cy="415" r="11" fill="#10121b"/><circle cx="879" cy="415" r="8" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-生产排程"><title>生产排程</title>
+<circle cx="864" cy="339" r="10" fill="#10121b"/><circle cx="864" cy="339" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-客流统计"><title>客流统计</title>
+<circle cx="1391" cy="628" r="10" fill="#10121b"/><circle cx="1391" cy="628" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-钢材质检"><title>钢材质检</title>
+<circle cx="437" cy="470" r="10" fill="#10121b"/><circle cx="437" cy="470" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-海上风电"><title>海上风电</title>
+<circle cx="417" cy="516" r="10" fill="#10121b"/><circle cx="417" cy="516" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-饮料包装"><title>饮料包装</title>
+<circle cx="282" cy="137" r="9" fill="#10121b"/><circle cx="282" cy="137" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-铁路运营"><title>铁路运营</title>
+<circle cx="932" cy="189" r="11" fill="#10121b"/><circle cx="932" cy="189" r="8" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-线上零售"><title>线上零售</title>
+<circle cx="895" cy="483" r="9" fill="#10121b"/><circle cx="895" cy="483" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-航空服务"><title>航空服务</title>
+<circle cx="1232" cy="864" r="11" fill="#10121b"/><circle cx="1232" cy="864" r="8" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-物流选址"><title>物流选址</title>
+<circle cx="996" cy="582" r="10" fill="#10121b"/><circle cx="996" cy="582" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-地质勘探"><title>地质勘探</title>
+<circle cx="773" cy="582" r="10" fill="#10121b"/><circle cx="773" cy="582" r="7" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-case-体育科研"><title>体育科研</title>
+<circle cx="136" cy="290" r="9" fill="#10121b"/><circle cx="136" cy="290" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-use_cube"><title>展品模式切换</title>
+<circle cx="718" cy="131" r="9" fill="#10121b"/><circle cx="718" cy="131" r="6" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_fair"><title>展板分区</title>
+<circle cx="845" cy="611" r="10" fill="#10121b"/><circle cx="845" cy="611" r="7" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_torus"><title>可改写的定位标签</title>
+<circle cx="1276" cy="388" r="9" fill="#10121b"/><circle cx="1276" cy="388" r="6" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_mobius"><title>纸艺尺寸预警</title>
+<circle cx="360" cy="286" r="9" fill="#10121b"/><circle cx="360" cy="286" r="6" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_cake"><title>展映时间分配</title>
+<circle cx="914" cy="637" r="9" fill="#10121b"/><circle cx="914" cy="637" r="6" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_hat"><title>地震阵列采样</title>
+<circle cx="474" cy="307" r="9" fill="#10121b"/><circle cx="474" cy="307" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-use_match"><title>纽约高中招生</title>
+<circle cx="837" cy="124" r="9" fill="#10121b"/><circle cx="837" cy="124" r="6" stroke="#ff957b" stroke-width="2" fill="#ff957b"/></g>
+<g id="node-classical"><title>经典二值逻辑</title>
+<circle cx="424" cy="122" r="9" fill="#10121b"/><circle cx="424" cy="122" r="6" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-sat"><title>布尔可满足性求解</title>
+<circle cx="483" cy="180" r="11" fill="#10121b"/><circle cx="483" cy="180" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-matrix"><title>矩阵与线性映射</title>
+<circle cx="613" cy="378" r="19" fill="#8fb8fb" opacity=".12"/>
+<circle cx="613" cy="378" r="14" fill="#10121b"/><circle cx="613" cy="378" r="11" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-spectral"><title>矩阵特征值分析</title>
+<circle cx="662" cy="352" r="18" fill="#54dec6" opacity=".12"/>
+<circle cx="662" cy="352" r="13" fill="#10121b"/><circle cx="662" cy="352" r="10" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-convex"><title>凸集</title>
+<circle cx="570" cy="325" r="11" fill="#10121b"/><circle cx="570" cy="325" r="8" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-preference"><title>偏好次序</title>
+<circle cx="997" cy="139" r="10" fill="#10121b"/><circle cx="997" cy="139" r="7" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-hd"><title>豪斯多夫维数</title>
+<circle cx="74" cy="457" r="10" fill="#10121b"/><circle cx="74" cy="457" r="7" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<g id="node-ktheory"><title>代数 K 理论</title>
+<circle cx="106" cy="165" r="9" fill="#10121b"/><circle cx="106" cy="165" r="6" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-use_archive"><title>旧图案修补</title>
+<circle cx="1123" cy="368" r="9" fill="#10121b"/><circle cx="1123" cy="368" r="6" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_stage"><title>巡演展台排布</title>
+<circle cx="810" cy="801" r="9" fill="#10121b"/><circle cx="810" cy="801" r="6" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-use_camera"><title>旋转展品识别</title>
+<circle cx="1151" cy="459" r="10" fill="#10121b"/><circle cx="1151" cy="459" r="7" stroke="#f2acd7" stroke-width="2" fill="#10121b"/></g>
+<g id="node-least"><title>最小二乘法</title>
+<circle cx="553" cy="589" r="11" fill="#10121b"/><circle cx="553" cy="589" r="8" stroke="#54dec6" stroke-width="2" fill="#54dec6"/></g>
+<g id="node-deriv"><title>导数</title>
+<circle cx="220" cy="402" r="11" fill="#10121b"/><circle cx="220" cy="402" r="8" stroke="#8fb8fb" stroke-width="2" fill="#8fb8fb"/></g>
+<text text-anchor="middle" x="374" y="819" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">傅里叶分析</text>
+<text text-anchor="middle" x="813" y="733" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">小波分析</text>
+<text text-anchor="middle" x="878" y="517" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">随机游走</text>
+<text text-anchor="middle" x="1060" y="764" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">概率三公理</text>
+<text text-anchor="middle" x="653" y="568" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">实内积</text>
+<text text-anchor="middle" x="900" y="235" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">二元关系</text>
+<text text-anchor="middle" x="232" y="489" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">度量公理</text>
+<text text-anchor="middle" x="717" y="415" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">矩阵与线性映射</text>
+<text text-anchor="middle" x="1045" y="447" font-size="24" font-weight="bold" fill="#f1f4ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">图模型</text>
+<text text-anchor="middle" x="684" y="778" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">厄尔尼诺强弱变化</text>
+<text text-anchor="middle" x="837" y="589" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">地质勘探</text>
+<text text-anchor="middle" x="838" y="467" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">线上零售</text>
+<text text-anchor="middle" x="1391" y="607" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">客流统计</text>
+<text text-anchor="middle" x="1002" y="353" font-size="21" font-weight="normal" fill="#8fb8fb" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">有向图</text>
+<text text-anchor="middle" x="640" y="652" font-size="21" font-weight="normal" fill="#8fb8fb" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">向量正交</text>
+<text text-anchor="middle" x="150" y="339" font-size="21" font-weight="normal" fill="#54dec6" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">常微分方程</text>
+<text text-anchor="middle" x="864" y="375" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">生产排程</text>
+<text text-anchor="middle" x="437" y="449" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">钢材质检</text>
+<text text-anchor="middle" x="687" y="867" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">火星照片回传</text>
+<text text-anchor="middle" x="474" y="287" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">地震阵列采样</text>
+<text text-anchor="middle" x="1401" y="253" font-size="21" font-weight="normal" fill="#ffcc77" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">配对公理</text>
+<text text-anchor="middle" x="1240" y="137" font-size="21" font-weight="normal" fill="#ffcc77" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">外延公理</text>
+<text text-anchor="middle" x="867" y="196" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">铁路运营</text>
+<text text-anchor="middle" x="568" y="849" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">浮标测浪</text>
+<text text-anchor="middle" x="1123" y="347" font-size="21" font-weight="normal" fill="#f2acd7" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">旧图案修补</text>
+<text text-anchor="middle" x="1236" y="466" font-size="21" font-weight="normal" fill="#f2acd7" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">旋转展品识别</text>
+<text text-anchor="middle" x="837" y="159" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">纽约高中招生</text>
+<text text-anchor="middle" x="106" y="145" font-size="21" font-weight="normal" fill="#54dec6" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">代数 K 理论</text>
+<text text-anchor="middle" x="402" y="219" font-size="21" font-weight="normal" fill="#c4a2ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">舒尔数 S(5) = 160</text>
+<text text-anchor="middle" x="1167" y="871" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">航空服务</text>
+<text text-anchor="middle" x="1108" y="511" font-size="21" font-weight="normal" fill="#54dec6" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">方差</text>
+<text text-anchor="middle" x="1329" y="791" font-size="21" font-weight="normal" fill="#54dec6" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">二项分布</text>
+<text text-anchor="middle" x="1151" y="203" font-size="21" font-weight="normal" fill="#8fb8fb" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">有序对</text>
+<text text-anchor="middle" x="153" y="441" font-size="21" font-weight="normal" fill="#8fb8fb" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">豪斯多夫维数</text>
+<text text-anchor="middle" x="154" y="626" font-size="21" font-weight="normal" fill="#c4a2ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">柯西–施瓦茨不等式</text>
+<text text-anchor="middle" x="1159" y="605" font-size="21" font-weight="normal" fill="#c4a2ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">补事件公式</text>
+<text text-anchor="middle" x="345" y="144" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">饮料包装</text>
+<text text-anchor="middle" x="73" y="297" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">体育科研</text>
+<text text-anchor="middle" x="294" y="769" font-size="21" font-weight="normal" fill="#ff957b" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">录音频谱</text>
+<text text-anchor="middle" x="677" y="213" font-size="21" font-weight="normal" fill="#c4a2ff" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">第九个戴德金数</text>
+<text text-anchor="middle" x="1389" y="753" font-size="21" font-weight="normal" fill="#54dec6" stroke="#10121b" stroke-width="6" stroke-linejoin="round" paint-order="stroke">泊松分布</text>
+<circle cx="54" cy="949" r="7" stroke-width="2" stroke="#ffcc77" fill="#ffcc77"/><text x="73" y="957" fill="#e2e6eb" font-size="22">公理</text>
+<circle cx="187" cy="949" r="7" stroke-width="2" stroke="#8fb8fb" fill="#8fb8fb"/><text x="206" y="957" fill="#e2e6eb" font-size="22">概念</text>
+<circle cx="320" cy="949" r="7" stroke-width="2" stroke="#c4a2ff" fill="#c4a2ff"/><text x="339" y="957" fill="#e2e6eb" font-size="22">结论</text>
+<circle cx="453" cy="949" r="7" stroke-width="2" stroke="#54dec6" fill="#54dec6"/><text x="472" y="957" fill="#e2e6eb" font-size="22">工具</text>
+<circle cx="586" cy="949" r="7" stroke-width="2" stroke="#ff957b" fill="#ff957b"/><text x="605" y="957" fill="#e2e6eb" font-size="22">现实</text>
+<circle cx="719" cy="949" r="7" stroke-width="2" stroke="#f2acd7" fill="#10121b"/><text x="738" y="957" fill="#e2e6eb" font-size="22">构想</text>
+<path d="M880 941l8 8-8 8-8-8Z" fill="none" stroke="#d0dae8" stroke-width="2"/>
+<text x="902" y="957" fill="#e2e6eb" font-size="22">联合输入</text>
+<path d="M1072 949h43" stroke="#d28cb8" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="1123" y="957" fill="#e2e6eb" font-size="22">待验证</text>
+<path d="M1256 949h43" stroke="#ff7d6e" stroke-width="3" stroke-dasharray="2 6"/>
+<text x="1312" y="957" fill="#e2e6eb" font-size="22">条件不符</text>
+</g></svg>
