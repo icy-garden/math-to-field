@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>定理待业局 · 给数学找份工作</title>
+<style>
+:root{--ink:#142d2a;--g:#006b54;--line:#cbd3c9;--paper:#f8f8f2;--o:#ff6941}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}button,select,a{cursor:pointer}a{color:var(--g);text-underline-offset:4px}button{border:0;background:none;padding:0}
+button:hover{color:var(--g)}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #e66329;outline-offset:3px}
+header{border-bottom:1px solid var(--line)}
+.wrap{width:min(1192px,91%);margin:auto}header .wrap,nav,.logo,.row,.filters,.search,.mark,.buttons{display:flex;align-items:center}
+header .wrap{min-height:78px;justify-content:space-between;gap:24px}.logo{font-weight:900;letter-spacing:1px;font-size:23px;gap:9px}.logo svg{width:39px;height:39px}
+nav{gap:32px;margin-left:30px;margin-right:auto}nav button{padding:26px 0 22px;font-weight:550;position:relative;white-space:nowrap}nav button.on{color:var(--g);font-weight:800}
+nav button.on:after{content:"";position:absolute;bottom:-2px;left:14%;right:14%;height:4px;border-radius:2px;background:var(--g)}
+.row{justify-content:space-between;gap:14px;flex-wrap:wrap}
+.btn,.primary{border:1px solid #adbdb2;border-radius:9px;min-height:43px;display:inline-flex;justify-content:center;align-items:center;padding:8px 16px;font-weight:600;gap:8px;font-size:15px}
+.primary{color:white;background:var(--g);border-color:var(--g)}.btn:hover{background:#e7eee5}.primary:hover{background:#075240;color:white}.btn svg,.primary svg,.search svg{width:20px;height:20px;flex:none}
+.hero{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;padding:38px 0 34px;min-height:297px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,4.45vw,68px);line-height:1.3;letter-spacing:-.045em;font-weight:900}
+h1 em{color:var(--g);position:relative;font-style:normal;white-space:nowrap}h1 em svg{position:absolute;width:90%;bottom:-10px;left:1%;height:17px}
+.hero p{font-size:18px;max-width:610px;margin-top:22px;line-height:1.85;color:#435850}.hero p b{font-weight:750;color:var(--ink)}
+#drawing{display:flex;justify-content:center;align-items:center}
+#drawing svg{width:100%;height:228px;overflow:visible}
+.toolbar{padding:18px 0;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line)}
+.search,input,select,textarea{border:1px solid #b9c8bd;background:white;border-radius:9px;padding:10px 14px;min-width:0}
+.search{flex:1;gap:10px;height:50px}.search input{border:none;background:none;padding:0;width:100%;outline:0}.search:focus-within{border-color:var(--g);box-shadow:0 0 0 2px #006b5420}
+select{appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23142d2a' stroke-width='1.6'/%3E%3C/svg%3E") center right 14px/16px no-repeat;padding-right:44px;max-width:100%}
+.toolbar>*{min-height:50px}.toolbar select{width:180px}
+.filters{flex-wrap:wrap;gap:8px;padding:3px 0 20px}
+.filters button,.tag{padding:6px 13px;border-radius:50px;line-height:1.6;font-size:14px;font-weight:600;background:#ebeee6}
+.filters .active{color:white;background:var(--ink)}.meta{font-size:14px;color:#51655c}.filters .meta{margin-left:auto}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;min-width:0;padding:22px 23px 18px;background:#fff;border:1px solid #c8d2c9;border-radius:15px;color:var(--ink);transition:transform .16s,border-color .16s}
+.card:hover{border-color:var(--g);color:inherit;transform:translateY(-3px);box-shadow:0 6px 0 #133b2f09}
+.card h2{font-weight:750;font-size:21px;line-height:1.42;margin:8px 0}.card p{color:#435850;line-height:1.7;margin-bottom:21px}
+.card .foot{margin-top:auto;padding-top:13px;border-top:1px dashed #d0d9d1;font-size:14px;color:#425c52}
+.foot b{font-weight:650;color:var(--g)}.card .illus{width:100%;height:105px;margin-top:9px}
+.tag{padding:4px 10px;color:#934016;background:#ffebd9}.s1{color:#604294;background:#eeeafa}.s2,.s3{color:#07604e;background:#dcf3e8}
+.num{font-family:Consolas,monospace;letter-spacing:.04em;font-size:14px;color:#51655c}
+.gridInfo{font-size:15px;color:#4f655b;margin:0 0 18px;display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+footer{margin:50px 0 25px;padding:20px 0;border-top:1px solid var(--line);font-size:14px;color:#52675d}
+footer button,.textbtn{color:var(--g);text-decoration:underline;text-underline-offset:5px}
+dialog{border:1px solid var(--line);border-radius:18px;background:#fffef9;color:var(--ink);width:min(615px,94vw);padding:0;max-height:90dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#09272080;backdrop-filter:blur(3px)}body:has(dialog[open]){overflow:hidden}
+#inside{padding:0 32px 32px}#close{display:flex;justify-content:flex-end;padding:10px 14px 3px;position:sticky;top:0;z-index:2;pointer-events:none}
+#close button{pointer-events:auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);font-size:24px;line-height:1;background:white}
+dialog h2{font-size:25px;line-height:1.4;margin:8px 0 14px}dialog h3{font-size:17px;margin:20px 0 4px;color:var(--g)}dialog p{margin:6px 0 12px;overflow-wrap:anywhere;white-space:pre-line}
+.buttons{flex-wrap:wrap;gap:11px;margin-top:22px}.links{display:flex;flex-wrap:wrap;gap:17px;margin:20px 0;font-size:15px}
+label{display:block;font-weight:600;margin:14px 0}label textarea,label input,label select{display:block;width:100%;margin-top:6px;font-weight:400;background:white}
+textarea{resize:vertical}.subtle{font-size:14px;color:#596b64}.empty{padding:36px;background:white;border:1px dashed var(--line);border-radius:12px;grid-column:1/-1}
+.empty h2{font-size:20px}.empty p{margin:8px 0 18px}.tile h2{font-size:18px}.tile p{margin-bottom:12px}.topic{font-size:14px;text-align:left;color:var(--g);font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:930px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1.45fr 1fr;min-height:240px;padding:24px 0}.hero p{font-size:16px}nav{gap:18px;margin-left:8px}.toolbar{flex-wrap:wrap}.search{flex-basis:45%}.toolbar select{width:156px}header .wrap{gap:16px}#drawing svg{height:186px}}
+@media(max-width:720px){header .wrap{flex-wrap:wrap;padding-top:14px;gap:5px}.logo{font-size:20px}.logo svg{height:32px;width:32px}nav{order:3;width:100%;margin:0;justify-content:space-around}nav button{padding:14px 0;font-size:15px}#drafts{font-size:14px;min-height:36px;padding:5px 10px}.hero{grid-template-columns:1fr;position:relative;padding:30px 0 19px;min-height:0}.hero h1{font-size:clamp(30px,8.3vw,45px)}.hero p{margin-top:18px;font-size:16px}.hero em svg{bottom:-6px}#drawing{display:none}.toolbar{gap:10px;padding:15px 0}.toolbar .search{flex-basis:100%}.toolbar select,.toolbar .primary{flex:1;width:0;min-height:44px;padding-top:6px;padding-bottom:6px}.filters{gap:6px;padding-bottom:14px}.filters button{font-size:14px;padding:6px 10px}.filters .meta{width:100%;margin:6px 0 0}.grid{gap:14px}.row{gap:9px}.card{padding:18px}.card h2{font-size:20px}#inside{padding:0 20px 26px}.card .illus{height:96px}}
+@media(max-width:580px){.grid{grid-template-columns:1fr}}
+@media(max-width:930px){#meet,#drafts{font-size:14px;min-height:36px;padding:5px 9px}header .row{gap:6px}}
+@media(max-width:790px) and (min-width:721px){header .wrap{gap:6px}.logo{font-size:19px}nav{gap:10px;margin:0}nav button{font-size:15px}}
+@media(max-width:368px){.logo{font-size:17px;gap:4px}.logo svg{width:26px}#meet,#drafts{padding:4px 5px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+#network{width:min(94%,1560px);margin:0 auto 20px}
+.nw-top,.nw-actions,.nw-bar,.nw-bottom,.nw-zoom,#nw-lenses,.nw-key,.nw-options,.nw-chiprow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nw-top,.nw-bar,.nw-bottom{justify-content:space-between}
+.nw-top{padding:26px 0 18px}
+.nw-top h1{font-size:clamp(28px,2.45vw,40px);letter-spacing:-.03em}
+.nw-top p,.nw-bottom,.nw-key{font-size:14px;color:#48615b}
+.nw-top p{margin-top:5px}
+.nw-actions .btn,.nw-actions .primary,.nw-search input{height:44px;font-size:15px}
+.nw-search{position:relative;z-index:5}.nw-search input{width:262px;padding-left:37px}
+.nw-search:before{content:"";width:11px;height:11px;border-radius:100%;border:2px solid var(--g);position:absolute;top:13px;left:13px}
+.nw-search:after{content:"";position:absolute;top:27px;left:24px;width:7px;height:2px;transform:rotate(45deg);background:var(--g)}
+#nw-results{position:absolute;top:49px;left:0;background:white;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 26px #11352a25;width:min(350px,88vw);max-height:380px;overflow:auto;padding:6px}
+#nw-results button{display:flex;gap:10px;text-align:left;align-items:center;padding:9px 10px;border-radius:5px;width:100%;font-size:15px}
+#nw-results button:hover{background:#eef4ee}
+.nw-bar{padding:0 0 14px}.nw-options{gap:16px;font-size:14px}
+.nw-options select{font-size:14px;height:39px;padding:4px 36px 4px 12px}
+#nw-lenses{gap:6px}#nw-lenses button{border:1px solid #d2dbd1;border-radius:30px;padding:6px 15px;font-size:15px;font-weight:600}
+#nw-lenses button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.nw-board{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,26vw,395px);height:clamp(560px,calc(100dvh - 319px),840px);gap:14px}
+.nw-graph,#nw-panel{background:white;border:1px solid #c5d3cb;border-radius:16px;overflow:hidden}
+.nw-graph{display:flex;flex-direction:column}
+.nw-surface{position:relative;flex:1;min-height:0;background:radial-gradient(#b7cbc16b 1px,transparent 1px) -1px -1px/20px 20px,#fcfdf9}
+#nw-svg{width:100%;height:100%;position:absolute;inset:0;touch-action:none;user-select:none;cursor:grab}
+#nw-svg:active{cursor:grabbing}
+.nw-float,.nw-zoom{position:absolute;border-radius:9px;background:#fff;border:1px solid #d6dfd7;line-height:1.35}
+.nw-float{top:10px;left:12px;pointer-events:none;color:#52665e;padding:6px 10px;font-size:13px}
+.nw-zoom{bottom:10px;right:12px;gap:0;box-shadow:0 2px 5px #182f2510}
+.nw-zoom button{font-size:20px;padding:4px 12px;min-height:35px}
+.nw-zoom #nw-fit{font-size:14px;border-inline:1px solid #dae4d9}
+.nw-key{justify-content:center;gap:6px 17px;padding:12px 10px;border-top:1px solid #dfe7de}
+.nw-key i{display:inline-block;width:21px;border-top:2px solid #7a8dbc;vertical-align:middle;margin-right:6px}
+.nw-key .study{border-color:#23947d}.nw-key .adopt{border-color:#105346;border-width:3px}
+.nw-key .idea{border-top:2px dashed #a66ab4}.nw-key .stop{border-top:3px dotted #d15c37}
+.nw-key b{color:#586fa7}
+#nw-panel{padding:21px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#nw-panel h2{font-size:23px;line-height:1.4;margin:10px 0}
+#nw-panel h3{font-size:16px;margin:17px 0 7px}
+#nw-panel p{line-height:1.72;overflow-wrap:anywhere}
+#nw-panel a,.nw-ref{font-size:14px}
+.nw-chiprow{gap:7px;margin:12px 0}
+.nw-chiprow button{font-size:14px;padding:6px 10px;min-height:34px;background:#edf3ee;border-radius:8px;color:var(--g);font-weight:650}
+.nw-chiprow button:hover{background:#cee5dc}
+.nw-pip,.nw-pill{display:inline-block;background:var(--bg,#edf1e9);color:var(--fg,#16483d);font-weight:650;font-size:14px;border-radius:6px;line-height:1.7;padding:2px 8px;flex:none}
+.nw-link{display:block;width:100%;text-align:left;border-top:1px solid #e1e8e0;padding:11px 0;overflow-wrap:anywhere}
+.nw-link strong{font-size:15px;font-weight:650;line-height:1.55;display:block;margin:5px 0 0}
+.nw-link small{display:block;color:#455d56;font-size:14px;margin-top:4px;line-height:1.65}
+.nw-link:hover,.nw-link.chosen{background:#f4f7f1}
+.nw-label{font-size:14px;color:#50665b}
+.nw-bottom{padding:12px 2px;gap:8px}
+.nw-bottom button+button{margin-left:18px}
+#nw-message{margin-bottom:12px;color:#254a3e;background:#e8f2e9;padding:9px 15px;border-radius:9px;font-size:15px}
+#nw-blank{position:absolute;inset:40% 8% auto;text-align:center}
+.nw-node,.nw-edge{cursor:pointer;transition:opacity .12s}
+.nw-node:hover rect.face,.nw-node:focus rect.face{stroke:#e85a2c;stroke-width:2.6}
+.nw-node text,.nw-edge text{pointer-events:none}
+.nw-edge:hover .ink,.nw-edge:focus .ink{stroke:#e05a26;stroke-width:3.5}
+.nw-node:focus,.nw-edge:focus{outline:none}
+.nw-edge.fade{opacity:.18}.nw-node.fade{opacity:.54}
+.nw-node rect.face{filter:drop-shadow(0 2.5px 0 #153f2e0b)}
+.nw-node.focus rect.face{filter:drop-shadow(0 4px 4px #183b3026)}
+.nw-many{border:1px solid var(--line);border-radius:9px;max-height:175px;overflow:auto;padding:6px 10px;margin:7px 0}
+.nw-many label{margin:0;display:flex;align-items:center;padding:5px;gap:8px;font-size:15px}
+.nw-many input{width:17px;height:17px;accent-color:var(--g);margin:0}
+@media(max-width:1170px){.nw-board{grid-template-columns:minmax(0,1fr) 300px}.nw-options{gap:8px}#nw-lenses button{font-size:14px;padding:6px 11px}.nw-key{font-size:13px;gap:5px 11px}#nw-panel{padding:17px}}
+@media(max-width:980px){.nw-board{display:block;height:auto}.nw-graph{height:clamp(390px,61vw,610px)}#nw-panel{margin:12px 0;max-height:none;overflow:visible}.nw-top{padding-top:15px}.nw-actions{width:100%}.nw-search,.nw-search input{flex:1;width:100%}nav{gap:14px;margin-left:4px}}
+@media(min-width:721px) and (max-width:870px){header .wrap{gap:8px}header .logo{font-size:18px}nav button{font-size:14px}nav{gap:10px;margin:0}#meet,#drafts{padding:4px 6px;font-size:14px}}
+@media(max-width:620px){#network{width:93%}.nw-top h1{font-size:27px}.nw-top{padding-bottom:11px}.nw-actions{gap:8px}.nw-search{flex-basis:100%}.nw-actions button{flex:1;padding:7px;font-size:14px}.nw-bar{gap:8px}.nw-options{width:100%;justify-content:space-between}.nw-options select{height:34px}.nw-graph{height:453px}.nw-key{justify-content:flex-start;gap:3px 10px;padding:8px 10px}.nw-float{font-size:12px;padding:4px 8px}#nw-lenses{gap:5px}#nw-lenses button{font-size:14px;padding:4px 9px}.nw-bottom,.nw-top p{font-size:13px}.nw-ref{white-space:nowrap}nav{gap:8px;margin:0}}
+@media(max-width:360px){nav button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.nw-node,.nw-edge{transition:none}}
+
+</style>
+<header><div class="wrap">
+<button class="logo" onclick="go('math')" aria-label="定理待业局首页"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3V37 M3 20H37 M8 8L32 32 M32 8L8 32" stroke="#006b54" stroke-width="7"/><circle fill="#ff8753" cx="20" cy="20" r="6"/></svg>定理待业局</button>
+<nav aria-label="目录"><button data-tab="net">关系网</button><button data-tab="math">找定理</button><button data-tab="world">找现实问题</button><button data-tab="fields">看分类</button></nav>
+<div class="row"><button id="meet" class="btn" onclick="pair()">随机配对</button><button id="drafts" class="btn" onclick="showNotes()">我的草稿</button></div>
+</div></header>
+<main id="network" hidden>
+ <div class="nw-top">
+  <div><h1>数学关系网</h1><p id="nw-count"></p></div>
+  <div class="nw-actions">
+   <div class="nw-search"><input type="search" autocomplete="off" id="nw-search" placeholder="查数学、工具或现实问题" aria-label="搜索全部节点"><div id="nw-results" hidden></div></div>
+   <button class="btn" id="nw-trace">找两点的联系</button>
+   <button class="primary" id="nw-create">＋ 添加构想</button>
+  </div>
+ </div>
+ <div class="nw-bar"><div id="nw-lenses"></div>
+ <div class="nw-options"><select id="nw-filter" aria-label="关系筛选"><option value="all">所有关系</option><option value="fact">隐藏构想与反例</option><option value="proof">只看推导</option><option value="observed">只看应用证据</option><option value="idea">构想与不适用</option></select><button class="textbtn" id="nw-help">读图说明</button></div></div>
+ <div id="nw-message" hidden></div>
+ <div class="nw-board">
+  <section class="nw-graph" aria-label="关系图">
+   <div class="nw-surface" id="nw-surface">
+    <svg role="group" aria-label="可缩放的关系网络" id="nw-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="nw-blank" hidden>这个视图里没有符合条件的连接。<button class="textbtn" id="nw-reset">恢复全部关系</button></div>
+    <div class="nw-float" id="nw-stats"></div>
+    <div class="nw-zoom"><button id="nw-out" aria-label="缩小">−</button><button id="nw-fit" title="恢复全图" aria-label="适合画布">适应</button><button id="nw-in" aria-label="放大">＋</button></div>
+   </div>
+   <div class="nw-key"><span><i></i>数学联系</span><span><i class="study"></i>应用研究</span><span><i class="adopt"></i>实际采用</span><span><i class="idea"></i>构想</span><span><i class="stop"></i>条件不符</span><span><b>◆</b> 多项合用</span></div>
+  </section>
+  <aside id="nw-panel" aria-live="polite"></aside>
+ </div>
+ <div class="nw-bottom"><p>点节点查看它连到哪里，点线看具体理由。可以拖动画布，滚轮或双指缩放。</p><div><button id="nw-private" class="textbtn">本机构想</button><button id="nw-json" class="textbtn">导出关系数据</button></div></div>
+</main>
+
+<main class="wrap" id="catalog">
+<section class="hero"><div><h1 id="title"></h1><p id="intro"></p></div><div id="drawing" aria-hidden="true"></div></section>
+<div class="toolbar"><div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="query" aria-label="搜索当前目录"></div>
+<select id="task" aria-label="按现实任务筛选"></select>
+<button class="primary" id="random" onclick="pick()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="3" transform="rotate(-12 12 12)"/><path d="M8 9.5h.1M12 12h.1M16 14.5h.1" stroke-width="3" stroke-linecap="round"/></svg>随机抽一条</button></div>
+<div id="filters" class="filters"></div><div id="info" class="gridInfo" role="status"></div><div class="grid" id="list"></div>
+<footer class="row"><span>定理待业局　·　2026.12　·　离线样本，草稿只留在本机</span><div><button onclick="explain()">收录规则</button>　<button onclick="compose(null)">补充新条目</button></div></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dtitle"><div id="close"><button aria-label="关闭" onclick="closeBox()">×</button></div><div id="inside"></div></dialog>
+<script type="application/json" id="data">{"fields":[{"code":"00","name":"综合主题","question":"不同领域的成果怎样放到一张图里？"},{"code":"01","name":"数学史与人物","question":"这个方法最早怎么出现，后来怎样改用？"},{"code":"03","name":"数理逻辑与基础","question":"给定的规则会不会互相矛盾？"},{"code":"05","name":"组合数学","question":"满足限制的排法有多少种？"},{"code":"06","name":"序、格与有序代数结构","question":"哪些选择能比较，哪些只能并列？"},{"code":"08","name":"一般代数系统","question":"不同的运算遵循哪些共同规则？"},{"code":"11","name":"数论","question":"整数表示里有哪些必然出现的规律？"},{"code":"12","name":"域论与多项式","question":"一组方程在哪种数系里有解？"},{"code":"13","name":"交换代数","question":"多项式约束中哪些是多余的？"},{"code":"14","name":"代数几何","question":"所有可行解合起来是什么形状？"},{"code":"15","name":"线性与多重线性代数、矩阵","question":"怎样从很多测量值提取几个主要方向？"},{"code":"16","name":"结合环与结合代数","question":"按不同顺序做操作，结果相差多远？"},{"code":"17","name":"非结合环与非结合代数","question":"括号放在不同位置为何会改变结果？"},{"code":"18","name":"范畴论与同调代数","question":"小模块接起来以后会保留哪些性质？"},{"code":"19","name":"K 理论","question":"允许补上简单部件后，两个结构还差在哪？"},{"code":"20","name":"群论及推广","question":"怎样把旋转或交换后等价的方案合并？"},{"code":"22","name":"拓扑群与李群","question":"连续的姿态变化怎样叠加？"},{"code":"26","name":"实函数","question":"某个量一直增大，还是会出现拐点？"},{"code":"28","name":"测度与积分","question":"怎样给不规则区域计算总量？"},{"code":"30","name":"单复变函数","question":"如何把复杂区域展平并保留局部角度？"},{"code":"31","name":"位势论","question":"边界已知时，内部的场如何分布？"},{"code":"32","name":"多复变函数与解析空间","question":"多维约束下，局部数据能延伸多远？"},{"code":"33","name":"特殊函数","question":"常见波形和曲线能否用标准函数表达？"},{"code":"34","name":"常微分方程","question":"变化率已知，过一会儿会怎样？"},{"code":"35","name":"偏微分方程","question":"热、声或波纹如何在空间传播？"},{"code":"37","name":"动力系统与遍历论","question":"长期运行会重复、稳定还是变得难以预测？"},{"code":"39","name":"差分方程与函数方程","question":"按同一规则逐轮更新会得到什么？"},{"code":"40","name":"数列、级数与可和性","question":"把越来越多的小项加起来会不会稳定？"},{"code":"41","name":"逼近与展开","question":"少量简单部件能多精确地模拟复杂曲线？"},{"code":"42","name":"欧氏空间调和分析","question":"怎样把声音或图像分解到不同尺度？"},{"code":"43","name":"抽象调和分析","question":"如果数据在旋转群上，怎样定义频率？"},{"code":"44","name":"积分变换与算子演算","question":"换一种表示能否简化运算？"},{"code":"45","name":"积分方程","question":"只看到累积影响，能反推出来源吗？"},{"code":"46","name":"泛函分析","question":"怎样比较整段波形而非单个读数？"},{"code":"47","name":"算子理论","question":"同一种变换反复作用会放大哪些误差？"},{"code":"49","name":"变分法与最优控制、优化","question":"哪条完整路径能让总成本最低？"},{"code":"51","name":"几何学","question":"改变视角后哪些空间关系保持不变？"},{"code":"52","name":"凸几何与离散几何","question":"怎样切割、填铺、布点而不留下空隙？"},{"code":"53","name":"微分几何","question":"弯曲表面上的距离和曲率怎样测量？"},{"code":"54","name":"一般拓扑","question":"连续变形时哪些邻近关系能保留？"},{"code":"55","name":"代数拓扑","question":"一个空间里有几个独立的环和洞？"},{"code":"57","name":"流形与胞腔复形","question":"局部简单的碎片能拼出怎样的整体？"},{"code":"58","name":"整体分析与流形上的分析","question":"弯曲空间的整体形状如何影响变化？"},{"code":"60","name":"概率论与随机过程","question":"随机变化中哪些结果仍可预料？"},{"code":"62","name":"统计学","question":"样本能支持多强的结论？"},{"code":"65","name":"数值分析","question":"近似计算需要多少步，会积累多少误差？"},{"code":"68","name":"计算机科学","question":"给定时间与内存能把问题算到哪一步？"},{"code":"70","name":"质点与系统力学","question":"多个物体受力以后怎样运动？"},{"code":"74","name":"可变形固体力学","question":"构件受力后会弯多少？"},{"code":"76","name":"流体力学","question":"流动在哪里形成涡旋？"},{"code":"78","name":"光学与电磁理论","question":"波穿过不同材料以后怎样变化？"},{"code":"80","name":"经典热力学与传热","question":"温差多久会消失？"},{"code":"81","name":"量子理论","question":"微观状态能给出哪些可观测结果？"},{"code":"82","name":"统计力学与物质结构","question":"大量局部互动何时会引起整体突变？"},{"code":"83","name":"相对论与引力理论","question":"引力怎样影响时钟和光路？"},{"code":"85","name":"天文学与天体物理","question":"怎样从有限观测推断天体运动？"},{"code":"86","name":"地球物理学","question":"能否从地表测量推断地下结构？"},{"code":"90","name":"运筹学与数学规划","question":"时间、人手和空间怎样安排更合算？"},{"code":"91","name":"博弈论、经济与社会行为科学","question":"参与者会怎样回应规则变化？"},{"code":"92","name":"生物学及其他自然科学","question":"资源分布与群体数量如何相互影响？"},{"code":"93","name":"系统理论与控制","question":"怎样根据反馈让系统回到目标状态？"},{"code":"94","name":"信息、通信与电路","question":"漏掉一些符号后还能恢复什么？"},{"code":"97","name":"数学教育","question":"怎样判断一个解释是否让人真正理解？"}],"tasks":[{"name":"识别定位","question":"只看到局部，能知道是谁或在哪吗？","constraint":"可见范围、方向、遮挡","metric":"误认率、拒识率"},{"name":"匹配分配","question":"谁和谁配对，资源怎样分？","constraint":"偏好、名额、能否拆分","metric":"未满足数、违约束数"},{"name":"排序调度","question":"谁先做，谁需要等？","constraint":"截止时间、依赖、切换成本","metric":"完工时间、逾期量"},{"name":"计数枚举","question":"有多少种可能，能否列全？","constraint":"重复定义、规模、允许的操作","metric":"遗漏数、运行时间"},{"name":"压缩传输","question":"少传一些，能保留多少？","constraint":"带宽、失真容忍度、延迟","metric":"字节数、重建误差"},{"name":"测量重建","question":"少量或残缺的观察能复原什么？","constraint":"采样位置、噪声、真值来源","metric":"误差、所需样本量"},{"name":"布局覆盖","question":"东西摆在哪，空隙最少？","constraint":"边界、间距、孔洞","metric":"覆盖比例、占用面积"},{"name":"预测变化","question":"下一步或足够久后会发生什么？","constraint":"时间尺度、外部扰动、历史偏差","metric":"样本外误差、区间覆盖率"},{"name":"检测异常","question":"哪里出现了意料之外的变化？","constraint":"异常定义、漏报代价、标签","metric":"误报数、漏报数"},{"name":"控制稳定","question":"怎样干预，才能回到目标范围？","constraint":"反馈延迟、允许动作、干预成本","metric":"恢复时间、最大偏离"},{"name":"比较评估","question":"两个选择差多少，差异可靠吗？","constraint":"比较对象、样本偏差、重复次数","metric":"不确定区间、排序一致性"},{"name":"设计构造","question":"能造出满足全部约束的东西吗？","constraint":"材料、精度、构造步骤","metric":"合格率、制造代价"}],"math":[{"id":"hex","year":"2024","codes":["52","05"],"task":"设计构造","stage":"待举例","name":"三十点里的空六边形","question":"随手撒下 30 个点，能圈出一块干净的六边形吗？","fact":"平面上任意 30 个不同的点，只要没有三点共线，就能挑出 6 个作为凸六边形的顶点，内部没有其余点。","limit":"内部空，不保证面积、角度或边长。点有定位误差时，结论也要重新检查。","ask":"谁需要正好六个支点，且要求内部没有其他点？","author":"Heule 与 Scheucher","source":"https://arxiv.org/abs/2403.00737","near":"https://arxiv.org/abs/2403.17370","label":"形式化验证"},{"id":"prime","year":"2016","codes":["11"],"task":"计数枚举","stage":"待举例","name":"缺一位数字的素数","question":"假如键盘上的 7 坏了，还能写出无穷多个素数吗？","fact":"在十进制中任选一个禁用数字，仍有无穷多个素数，写出来一次都不用这个数字。","limit":"只禁用一个数字。无穷多个不保证任意指定长度或区间都有。","ask":"如果有设备缺少某个字符，为什么还要求剩余编码必须是素数？","author":"James Maynard","source":"https://arxiv.org/abs/1604.01041","near":"","label":""},{"id":"sort","year":"2018","codes":["60","05"],"task":"预测变化","stage":"待举例","name":"随机排序的正弦轨迹","question":"把一队人彻底倒过来，怎么会走出正弦曲线？","fact":"只允许相邻交换，从所有最短倒序方案里等概率选一个。人数趋大并缩放时间和位置后，所有人的轨迹以高概率接近各自的正弦曲线。","limit":"等概率、最少交换、最终完全倒序，三者缺一都要另证。","ask":"有没有一个系统自然产生这种随机性？只看起来像波浪还不够。","author":"Duncan Dauvergne","source":"https://arxiv.org/abs/1802.08934","near":"","label":""},{"id":"dedekind","year":"2023","codes":["06","05","03"],"task":"计数枚举","stage":"待举例","name":"第九个戴德金数","question":"九个开关，究竟有多少种越开越亮的规则？","fact":"九个输入各取 0 或 1，输出也是 0 或 1。要求任一输入从 0 变 1 时输出不下降。这样的规则总数已经精确算出。","limit":"规则总数、找出一条最好的规则、计算总数用的算法是三件事。","ask":"哪些决策必须知道这个精确总数，估个数量级会出什么问题？","author":"Christian Jäkel","source":"https://arxiv.org/abs/2304.00895","near":"https://arxiv.org/abs/2304.03039","label":"独立计算"},{"id":"schur","year":"2017","codes":["05","11"],"task":"设计构造","stage":"待举例","name":"舒尔数 S(5) = 160","question":"只用五种颜色，能把加法藏到第几个数？","fact":"给从 1 开始的连续整数各涂一种颜色。用五种颜色能让 1 到 160 中没有同色的 a+b=c。加上 161 就一定躲不过。","limit":"允许 a=b。整数必须连续，冲突关系必须恰好来自两数相加。","ask":"什么场合的冲突恰好来自相加，而且只有五组资源？","author":"Marijn Heule","source":"https://arxiv.org/abs/1711.08076","near":"","label":""},{"id":"kakeya","year":"2025","codes":["28","42","52"],"task":"布局覆盖","stage":"待举例","name":"三维挂谷集的维数","question":"每个方向都能放一根针，究竟要占几维？","fact":"三维欧氏空间中的紧集若在每个方向都包含一条单位线段，它的豪斯多夫维数就等于 3。","limit":"维数为 3 仍有可能体积为零。针没有粗细，也不要求能连续转动。","ask":"什么测量会用上维数下界，却不要求正体积？","author":"Hong Wang 与 Joshua Zahl","source":"https://arxiv.org/abs/2502.17655","near":"","label":""},{"id":"telescope","year":"2023","codes":["55","19"],"task":"比较评估","stage":"待举例","name":"望远镜猜想的反例","question":"两种看待同一个抽象空间的方法，能永远给出同一答案吗？","fact":"在稳定同伦论中，对每个素数、每个至少为 2 的高度，望远镜局部化与相应的色局部化并不相同。","limit":"这里的谱是拓扑学对象。望远镜和颜色都是数学术语，不能直接套到光学。","ask":"能否指出一个数学之外的模型，确实需要区分这里的两种操作？没有就留空。","author":"Burklund、Hahn、Levy 与 Schlank","source":"https://arxiv.org/abs/2310.17459","near":"","label":""},{"id":"lines","year":"2019","codes":["51","05","15"],"task":"布局覆盖","stage":"待举例","name":"固定角度的等角直线","question":"两两夹角全都一样，最多能摆几条直线？","fact":"先固定一个锐角。对所有足够高的维数，论文确定了经过原点、两两夹角都等于该角的直线数上限，且可以达到。","limit":"高维门槛依赖角度。各种角度可混用的情形不在这个结论内。","ask":"什么场景需要这个可达到的精确上限，已有的一组等角方向还不够？","author":"Jiang、Tidor、Yao、Zhang 与 Zhao","source":"https://arxiv.org/abs/1907.12466","near":"","label":""},{"id":"cube","year":"2019","codes":["05","68"],"task":"检测异常","stage":"有设想","name":"超立方体的邻居","question":"合格配置超过一半，能否找到只动一个开关也合格的选项？","fact":"在 n 位二进制串中选出超过一半，至少能找到一个选中串，翻动一个开关仍在集合里的不同选择有至少 √n 个。","limit":"只保证存在一个。要知道合格比例超过一半，也要能找出那个串。","ask":"设想用在可配置展品的模式切换。若可用模式很稀疏，前提立即失效。","author":"Hao Huang","source":"https://arxiv.org/abs/1907.00847","near":"","label":""},{"id":"fair","year":"2018","codes":["52","55"],"task":"匹配分配","stage":"有设想","name":"等面积也等周长的分割","question":"分披萨时，能让每份的面积和整圈边长都一样吗？","fact":"对任意整数 m≥2，平面上的凸体都能分成 m 块凸区域，使各块的面积相等，周长也相等。","limit":"周长包含新切出的边，不能保证原来的饼边等长。存在性也不给出高效切法。","ask":"设想把展板分区，每组用相同面积和相同长度的包边。还缺切割成本与可制造性证据。","author":"Akopyan、Avvakumov 与 Karasev","source":"https://arxiv.org/abs/1804.03057","near":"","label":""},{"id":"torus","year":"2025","codes":["05","94"],"task":"识别定位","stage":"有设想","name":"带通配格的二维循环图案","question":"如果有些格子可以随便涂，还能知道自己在哪儿吗？","fact":"论文给出一种循环图案，某些格子可以任填 0 或 1。示例中任意 3×4 黑白读数只与 64×8 周期中的一个起点相容。","limit":"需要对齐网格、知道朝向并正确读数。跨周期重复的同一位置无法区分。","ask":"设想让可改的格子记录物件状态。位置与数据合印已有先例，需核查这种具体构造有什么额外价值。","author":"Carey、Kearney、Kirsch 与 Popescu","source":"https://arxiv.org/abs/2409.12417","near":"https://patents.google.com/patent/US6327395B1/en","label":"相关先例"},{"id":"mobius","year":"2023","codes":["53","57"],"task":"设计构造","stage":"有设想","name":"纸质莫比乌斯带的极限","question":"纸条短到什么程度，扭半圈就接不上了？","fact":"光滑、无自交、局部保距的纸质莫比乌斯带，原纸条长度与宽度之比必须严格大于 √3。","limit":"这个必要条件来自理想薄片模型。伸缩、接缝、厚度和最小弯曲半径都可能改变工程限制。","ask":"设想给纸艺设计软件加一条尺寸预警。还需用不同材料核对误判率。","author":"Richard Evan Schwartz","source":"https://arxiv.org/abs/2308.12641","near":"","label":""},{"id":"cake","year":"2016","codes":["91","68"],"task":"匹配分配","stage":"有设想","name":"有限步骤的无嫉妒分配","question":"每个人都有自己的口味，能分到谁都不想换吗？","fact":"对于任意有限人数，在标准可分蛋糕模型下存在查询次数有上界的协议，让每人按自己的估价都认为自己拿到的至少和别人一样好。","limit":"要求可分割且估值可加、无原子。步骤有上界仍可能极其繁琐，每人所得也可能不连续。","ask":"设想共享一段可细分的展映时长。一旦需要连续时段，或相邻时段有额外价值，就得改模型。","author":"Aziz 与 Mackenzie","source":"https://arxiv.org/abs/1604.03655","near":"","label":""},{"id":"hat","year":"2023","codes":["52","86"],"task":"测量重建","stage":"有应用研究","name":"帽子非周期铺砌","question":"只用一种砖铺满地面，能让整片花纹永不平移重复吗？","fact":"帽子形单砖可以铺满平面，允许镜像。所有这样的整平面铺砌都没有非零平移周期。","limit":"局部图案仍可能相同。无限平面的性质不会自动保证有限传感器阵列更好。","ask":"2025 年发表的地球物理研究分析了这类铺砌生成的地震采样阵列，考察空间混叠。证据支持有应用研究，尚不据此判断规模部署。","author":"Smith、Myers、Kaplan 与 Goodman-Strauss","source":"https://arxiv.org/abs/2303.10798","near":"https://arxiv.org/abs/2408.16476","label":"应用研究"},{"id":"match","year":"1962","codes":["91","90"],"task":"匹配分配","stage":"有采用记录","name":"延迟接受算法","question":"学生和学校各有排序，能分到没有双方都想私下改配的结果吗？","fact":"在经典双边严格偏好的一对一模型中，用一方逐一申请、另一方暂留更优申请的方式，可以得到稳定匹配。","limit":"稳定有明确的偏好定义，不能保证每人第一志愿。学校多名额、优先级和并列情况需要单独建模。","ask":"纽约市公立高中的入学分配曾采用这个思路的多名额版本。原始理论与制度实施需要分开阅读。","author":"Gale 与 Shapley","source":"https://www-users.cse.umn.edu/~reiner/Classes/GaleShapleyOriginalArticle.pdf","near":"https://web.stanford.edu/~alroth/papers/nycAEAPP.pdf","label":"实施记录"}],"world":[{"sector":"水果分选","title":"水果到达第一个出口前，怎么决定该进哪一箱？","who":"Compac Sorting Equipment","year":2004,"constraint":"每箱有固定个数、最低重量和欠重容差。决策只有几秒，机器还不完全知道之前哪些水果进了哪箱。","task":"匹配分配","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf","baseline":"机器原先按固定重量分界线分流。报告按来果重量分布优化分界线，并用模拟比较。","id":"case-水果分选"},{"sector":"生产排程","title":"订单优先级不一样，怎么在十分钟内排好各台机器的活？","who":"PRIMAVERA BSS","year":2016,"constraint":"同一道工序可以选不同机器，换产准备时间还取决于前后顺序。算法要能适应家具、纺织等不同工厂。","task":"排序调度","source":"https://miis.maths.ox.ac.uk/739/index.html","baseline":"建立两种数学模型，另用启发式方法先排出可行方案，再逐步改进，供求解器继续优化。","id":"case-生产排程"},{"sector":"客流统计","title":"人工复核也会数错，怎么判断自动客流统计有多准？","who":"CrowdVision","year":2018,"constraint":"行人互相遮挡，鱼眼镜头也让画面变形。即使反复看录像，人工计数也不能直接当作真实人数。","task":"比较评估","source":"https://miis.maths.ox.ac.uk/miis/755/","baseline":"分析遮挡和镜头畸变，给人工计数误差建立统计模型，再在简化假设下比较人与机器的准确度。","id":"case-客流统计"},{"sector":"钢材质检","title":"只看灰度照片，能看出钢带尾端被轧变形了吗？","who":"Tata Steel","year":2012,"constraint":"钢带尾端可能既有细小波纹，又出现整体变尖。两类变化要从同一张二维图像中辨认。","task":"检测异常","source":"https://miis.maths.ox.ac.uk/miis/661/index.html","baseline":"分别用高斯二阶导数和 Gabor 变换检测波纹，再结合尾端偏离矩形的程度对样本分类。","id":"case-钢材质检"},{"sector":"海上风电","title":"天气预报加上风场实测，能把短时风速预报做得多准？","who":"英国布里斯托 ESGI 91 研究组","year":2013,"constraint":"要把数值天气预报与风场现场观测结合起来，还要分别核对不同提前时长的预报表现。","task":"预测变化","source":"https://miis.maths.ox.ac.uk/miis/729/index.html","baseline":"测试自回归、数据同化和神经网络等方法，用现场实测风速比较预报结果。","id":"case-海上风电"},{"sector":"饮料包装","title":"瓶贴的胶条怎么排，纸才不易起皱又容易揭下？","who":"South African Breweries","year":2008,"constraint":"起皱可能发生在贴标时，也可能源于纸张受潮后沿不同方向膨胀。胶条间距还影响揭标。","task":"设计构造","source":"https://miis.maths.ox.ac.uk/288/index.html","baseline":"分析贴标速度、胶条间距与纸纤维方向，报告提出让胶条垂直于纸纤维。","id":"case-饮料包装"},{"sector":"铁路运营","title":"到站车厢该接哪趟出发列车，才能少挪几次车？","who":"荷兰铁路 Nederlandse Spoorwegen","year":2008,"constraint":"列车到发时刻已确定，部分车组需临时停放。既要分配到发车组，也要排出完成分配的调车动作。","task":"匹配分配","source":"https://miis.maths.ox.ac.uk/miis/264/index.html","baseline":"给出贪心近似办法和基于动态规划的精确求解法，都可以加入实际调车规则。","id":"case-铁路运营"},{"sector":"线上零售","title":"很少有人买的商品，怎样也能出现在实时推荐里？","who":"Unilever UK","year":2008,"constraint":"在报告数据里，约八成商品只占两成购买记录。排序要结合顾客和当前购物篮，还要排除已选商品。","task":"排序调度","source":"https://miis.maths.ox.ac.uk/242/index.html","baseline":"利用顾客与商品组成的二分网络，离线计算相似度矩阵，在线为各商品打分。","id":"case-线上零售"},{"sector":"航空服务","title":"用水记录粗到只能读出八分之一箱，航班该装多少水？","who":"荷兰皇家航空 KLM","year":2005,"constraint":"有些宽体飞机的八分之一箱约为 200 升。目标是在达到供水充足的预定概率下，少带多余的水以减少油耗。","task":"预测变化","source":"https://miis.maths.ox.ac.uk/miis/84/index.html","baseline":"比较不预设分布形状的拟合、正态分布和二项分布三种用水量模型，并进行了数值验证。","id":"case-航空服务"},{"sector":"物流选址","title":"仓库和货物直接换车的中转点建在哪儿，总配送成本更低？","who":"Infora Research Group","year":2014,"constraint":"需要把生产商与分销商之间的库存和运输一起计算，选址会同时改变两类成本。","task":"布局覆盖","source":"https://miis.maths.ox.ac.uk/miis/640/index.html","baseline":"建立联合优化模型，探索用遗传算法和图论中的网络方法选择站点。","id":"case-物流选址"},{"sector":"地质勘探","title":"一块岩芯拍出很多波段的图像，怎么压缩后再分析？","who":"南非 MISGSA 研究组","year":2008,"constraint":"研究对象是 AngloGold Ashanti 提供的真实岩芯高光谱图像。需要把大量波段的信息变成便于计算的特征。","task":"压缩传输","source":"https://miis.maths.ox.ac.uk/287/index.html","baseline":"在岩芯数据上研究了特征提取、扩散映射非线性降维和小波近似。","id":"case-地质勘探"},{"sector":"体育科研","title":"高速旋转的足球为什么有时会突然拐弯？","who":"土耳其卡拉代尼兹技术大学数学系","year":2010,"constraint":"当时的模型假设靠近球面的空气随球旋转。模型能说明一般弯曲，却难解释短时间内的轨迹突变。","task":"预测变化","source":"https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf","baseline":"已有模型由球体两侧气流速度差推算压强差，再用马格努斯力描述侧向偏转。","id":"case-体育科研"}],"stages":["待举例","有设想","有应用研究","有采用记录"],"graph":{"nodes":[{"id":"f_extensionality","name":"外延公理","kind":"公理","text":"两个集合只要元素完全相同，就是同一个集合。","source":"https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=1"},{"id":"f_pairing","name":"配对公理","kind":"公理","text":"给定集合 a、b，存在一个恰好以 a 和 b 为元素的集合 {a,b}。允许 a=b，这里采用强形式。","source":"https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"},{"id":"f_singleton","name":"单元素集的存在与唯一性","kind":"结论","text":"给定任意集合 a，恰好存在一个只含 a 的集合，记作 {a}。","source":"https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"},{"id":"f_ordered_pair","name":"有序对","kind":"概念","text":"用 (a,b)={{a},{a,b}} 记录先后次序。两个有序对相等，当且仅当它们的第一项、第二项分别相等。","source":"https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"},{"id":"f_relation","name":"二元关系","kind":"概念","text":"给定集合 A、B，从 A 到 B 的二元关系 R 是笛卡尔积 A×B 的一个子集。(a,b)∈R 表示 a 与 b 满足这个关系。","source":"https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=1"},{"id":"f_graph","name":"有向图","kind":"概念","text":"顶点集为 V，边集 E⊆V×V。(u,v)∈E 表示有一条从 u 指向 v 的边。这里允许自环，同方向的相同边只记一次。","source":"https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=2"},{"id":"f_probability","name":"概率三公理","kind":"公理","text":"在样本空间 Ω 的事件族（σ 代数）上，概率 P 非负，P(Ω)=1。对两两互斥的事件序列，P(⋃ᵢ Aᵢ)=∑ᵢ P(Aᵢ)。","source":"https://www.randomservices.org/random/prob/Probability.html"},{"id":"f_empty_prob","name":"空事件的概率","kind":"结论","text":"不可能发生的事件概率为零，即 P(∅)=0。","source":"https://www.probabilitycourse.com/chapter1/1_3_3_finding_probabilities.php"},{"id":"f_finite_add","name":"有限可加性","kind":"结论","text":"有限个两两互斥的事件，至少一个发生的概率等于各自概率之和。","source":"https://www.probabilitycourse.com/chapter1/1_3_2_probability.php"},{"id":"f_complement","name":"补事件公式","kind":"结论","text":"事件 A 不发生的概率是 P(Ω∖A)=1−P(A)。","source":"https://www.randomservices.org/random/prob/Probability.html"},{"id":"f_random_variable","name":"实值随机变量","kind":"概念","text":"用函数 X 给每个实验结果赋一个实数。对任意实数 t，满足 X≤t 的结果要组成一个可以计算概率的事件。","source":"https://www.randomservices.org/random/foundations/Spaces.html"},{"id":"f_expectation","name":"有限取值的期望","kind":"概念","text":"若 X 只取有限个值，它的期望为 E[X]=∑ₓ x·P(X=x)。每个不同的取值只算一次。","source":"https://www.randomservices.org/random/expect/Properties.html"},{"id":"f_linearity","name":"期望的线性性","kind":"结论","text":"同一概率空间内的有限取值随机变量 X、Y 和实数 a、b 满足 E[aX+bY]=aE[X]+bE[Y]，无需独立。","source":"https://www.probabilitycourse.com/chapter5/5_1_4_functions_two_variables.php"},{"id":"f_vector_space","name":"实向量空间公理","kind":"公理","text":"向量加法满足交换律、结合律，有零向量和加法逆元。实数乘向量满足 1v=v、a(bv)=(ab)v、a(u+v)=au+av、(a+b)v=av+bv。","source":"https://linear.axler.net/LADR4e.pdf#page=26"},{"id":"f_inner_product","name":"实内积","kind":"概念","text":"在实向量空间上给每对向量赋一个实数 ⟨u,v⟩。它关于两个变量分别线性，交换变量值不变，且 v≠0 时 ⟨v,v⟩>0。","source":"https://linear.axler.net/InnerProduct.pdf#page=4"},{"id":"f_orthogonal","name":"向量正交","kind":"概念","text":"如果 ⟨u,v⟩=0，就称 u 与 v 正交，记作 u⊥v。零向量和任何向量都正交。","source":"https://linear.axler.net/InnerProduct.pdf#page=7"},{"id":"f_norm","name":"内积诱导的范数","kind":"概念","text":"由内积定义向量长度 ‖v‖=√⟨v,v⟩。","source":"https://linear.axler.net/InnerProduct.pdf#page=6"},{"id":"f_projection","name":"直线正交投影公式","kind":"结论","text":"给定 v≠0，在 v 张成的直线上，唯一使 u−p 与 v 正交的点是 p=(⟨u,v⟩/⟨v,v⟩)v。","source":"https://linear.axler.net/InnerProduct.pdf#page=9"},{"id":"f_pythagoras","name":"勾股恒等式","kind":"结论","text":"若向量 u 与 v 正交，则 ‖u+v‖²=‖u‖²+‖v‖²。","source":"https://linear.axler.net/InnerProduct.pdf#page=8"},{"id":"f_cauchy","name":"柯西–施瓦茨不等式","kind":"结论","text":"内积的绝对值不超过两个向量长度的乘积，即 |⟨u,v⟩|≤‖u‖·‖v‖。","source":"https://linear.axler.net/InnerProduct.pdf#page=10"},{"id":"f_weighted_inner","name":"概率加权内积","kind":"结论","text":"设样本空间有限，每个单点都是事件且概率 pᵢ>0。实值随机变量可视作向量，此时 ⟨X,Y⟩=E[XY]=∑ᵢ pᵢXᵢYᵢ 是内积。","source":"https://linear.axler.net/InnerProduct.pdf#page=4"},{"id":"f_metric","name":"度量公理","kind":"公理","text":"距离 d(x,y) 是非负实数，只在 x=y 时为零且 d(x,x)=0。它满足对称性 d(x,y)=d(y,x) 和三角不等式 d(x,z)≤d(x,y)+d(y,z)。","source":"https://pages.uoregon.edu/adding/courses/431/431notes.pdf#page=3"},{"id":"f_reverse_triangle","name":"反三角不等式","kind":"结论","text":"任取三点都有 |d(x,z)−d(y,z)|≤d(x,y)。两点到同一参照点的距离差，给出两点距离的下界。","source":"https://pages.uoregon.edu/adding/courses/431/431notes.pdf#page=11"},{"id":"f_euclidean_distance","name":"内积诱导的距离","kind":"结论","text":"在实内积空间中，d(x,y)=‖x−y‖ 满足度量公理。在实坐标空间取通常的点积，就得到欧氏距离。","source":"https://linear.axler.net/InnerProduct.pdf#page=11"},{"id":"sig_fourier","name":"傅里叶分析","kind":"工具","text":"把声音、波浪或图像拆成不同频率的波，测出各自的强弱和相位。反过来，也可以从这些信息重建信号。","source":"https://www.mathworks.com/help/wavelet/gs/from-fourier-analysis-to-wavelet-analysis.html"},{"id":"sig_wavelet","name":"小波分析","kind":"工具","text":"把一小段波伸缩、移动，和信号的各个局部比较。这样既能找到短促的变化，也能看清缓慢的起伏。","source":"https://www.mathworks.com/help/wavelet/gs/from-fourier-analysis-to-wavelet-analysis.html"},{"id":"sig_audio","name":"录音频谱","kind":"现实","text":"一段录音里混着许多声音。音频编辑器怎样找出其中最突出的几个频率？","source":"https://manual.audacityteam.org/man/plot_spectrum.html"},{"id":"sig_buoy","name":"浮标测浪","kind":"现实","text":"浮标传感器记下的是自身的上下运动。海洋观测站要据此估算有效波高和主导波周期。","source":"https://www.ndbc.noaa.gov/faq/wave.shtml"},{"id":"sig_alma","name":"射电望远镜成像","kind":"现实","text":"阿塔卡马大型毫米波与亚毫米波阵列（ALMA）的多副天线共同观测一片天空。怎样把天线对的测量结果合成一幅图？","source":"https://almascience.nrao.edu/proposing/about-alma/alma-basics"},{"id":"sig_mars","name":"火星照片回传","kind":"现实","text":"火星车传回地球的数据量有限。怎样在发回更多照片和保留单张照片的细节之间取舍？","source":"https://tda.jpl.nasa.gov/progress_report/42-156/156I.pdf"},{"id":"sig_wsq","name":"指纹图像交换","kind":"现实","text":"不同设备之间交换每英寸 500 像素的 8 位灰度指纹图时，接收方需要能解开不同厂商压缩的图像。","source":"https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-289.pdf#page=4"},{"id":"sig_enso","name":"厄尔尼诺强弱变化","kind":"现实","text":"在一百多年的热带太平洋海温记录中，哪些周期的起伏最突出？这些起伏在哪些年代更强？","source":"https://psl.noaa.gov/people/gilbert.p.compo/Torrence_compo1998.pdf"},{"id":"sig_tsunami","name":"两次海啸的叠加","kind":"现实","text":"2021 年克马德克群岛附近两次地震相隔约两小时。第二次海啸到达时，第一次引起的海面振荡还在吗？","source":"https://nhess.copernicus.org/articles/22/1073/2022/"},{"id":"w_threshold","name":"阈值划分","kind":"工具","text":"把测量值或综合得分与一条或多条分界线比较，按它落入的区间做决定。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=1"},{"id":"w_variance","name":"方差","kind":"工具","text":"衡量一组数偏离平均值的程度。把每个偏差平方再取平均，较大的偏差会更显眼。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=2"},{"id":"w_mip","name":"混合整数规划","kind":"工具","text":"把选不选、排第几等整数决策和时间、数量等连续决策放进同一个有约束的优化模型。","source":"https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=8"},{"id":"w_greedy","name":"贪心算法","kind":"工具","text":"每一步按当前规则选一个看起来最有利的可行选项。通常很快，但未必得到整体最优解。","source":"https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=7"},{"id":"w_local","name":"局部搜索","kind":"工具","text":"从可行方案出发，只做小范围改动，例如交换两道工序。反复寻找能改善目标的邻近方案。","source":"https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=15"},{"id":"w_poisson","name":"泊松分布","kind":"工具","text":"描述固定时段内的非负整数计数。模型由平均次数 λ 决定，方差也等于 λ。","source":"https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"},{"id":"w_binomial","name":"二项分布","kind":"工具","text":"把成功概率相同、彼此独立的重复试验中成功的次数看成一个随机数。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=15"},{"id":"w_normal","name":"正态分布","kind":"工具","text":"用均值确定钟形曲线的中心，用标准差描述宽度。适合近似某些由许多小因素叠加形成的量。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=10"},{"id":"w_pgf","name":"概率生成函数","kind":"工具","text":"把每个计数 k 的概率放在幂级数里 x 的 k 次项前。独立计数相加时，对应的函数相乘。","source":"https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"},{"id":"w_gaussder","name":"高斯二阶导数滤波","kind":"工具","text":"用高斯函数平滑图像，再看亮度沿指定方向弯曲得有多明显。平滑尺度会影响检测到的细节大小。","source":"https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"},{"id":"w_gabor","name":"Gabor 变换","kind":"工具","text":"用一个随位置移动的高斯窗口做局部傅里叶分析，同时得到振荡出现在哪里、频率有多高。","source":"https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"},{"id":"w_ar","name":"自回归模型","kind":"工具","text":"把同一个量过去几期的数值按权重组合，预测它接下来的数值。","source":"https://miis.maths.ox.ac.uk/miis/729/index.html"},{"id":"w_neural","name":"人工神经网络","kind":"工具","text":"用相连的计算单元对输入做加权组合和变换，再从样本中学习各条连接的权重。","source":"https://miis.maths.ox.ac.uk/miis/729/index.html"},{"id":"w_buckling","name":"欧拉屈曲模型","kind":"工具","text":"把细长部件受压后从平直变为弯曲的现象写成方程，分析长度、抗弯刚度和端点约束何时会让它失稳。","source":"https://miis.maths.ox.ac.uk/288/1/mainbeer3.pdf#page=14"},{"id":"w_dp","name":"动态规划","kind":"工具","text":"把连续决策拆成若干阶段。到达同一状态的不同路径只保留有用的最优记录，供后续阶段复用。","source":"https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=1"},{"id":"w_graph","name":"图模型","kind":"工具","text":"用点表示对象，用边表示联系。边上还可以记录距离、强度或成本。","source":"https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=12"},{"id":"w_walk","name":"随机游走","kind":"工具","text":"从当前位置按给定概率走向相邻节点。也可以直接计算经过若干步后概率会分布在哪里。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=9"},{"id":"w_quantile","name":"分位数","kind":"工具","text":"给定概率 p，找出累计概率第一次达到或超过 p 的数值，用它表达需要覆盖到哪一档需求。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=5"},{"id":"w_genetic","name":"遗传算法","kind":"工具","text":"同时保留多套候选方案，用评分筛选，再组合、随机修改其中的部分决策，逐代寻找更好的方案。","source":"https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=3"},{"id":"w_diffusion","name":"扩散映射","kind":"工具","text":"比较从不同点出发、随机走若干步后的分布，再用转移矩阵的少量特征向量给每个点生成低维坐标。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=10"},{"id":"w_wavelet","name":"小波近似","kind":"工具","text":"把曲线分解成粗略轮廓和不同尺度的局部细节，保留部分系数来近似原曲线。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=12"},{"id":"w_ode","name":"常微分方程","kind":"工具","text":"用一个自变量及未知函数对它的导数描述变化。配合初始值或边界条件，可以求运动轨迹或弯曲形状。","source":"https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf#page=9"},{"id":"hex","name":"三十点里的空六边形","kind":"结论","text":"平面上任意 30 个不同的点，只要没有三点共线，就能挑出 6 个作为凸六边形的顶点，内部没有其余点。","limit":"内部空，不保证面积、角度或边长。点有定位误差时，结论也要重新检查。","source":"https://arxiv.org/abs/2403.00737","ref":"hex","tags":["Heule 与 Scheucher","设计构造","2024","52","05"]},{"id":"prime","name":"缺一位数字的素数","kind":"结论","text":"在十进制中任选一个禁用数字，仍有无穷多个素数，写出来一次都不用这个数字。","limit":"只禁用一个数字。无穷多个不保证任意指定长度或区间都有。","source":"https://arxiv.org/abs/1604.01041","ref":"prime","tags":["James Maynard","计数枚举","2016","11"]},{"id":"sort","name":"随机排序的正弦轨迹","kind":"结论","text":"只允许相邻交换，从所有最短倒序方案里等概率选一个。人数趋大并缩放时间和位置后，所有人的轨迹以高概率接近各自的正弦曲线。","limit":"等概率、最少交换、最终完全倒序，三者缺一都要另证。","source":"https://arxiv.org/abs/1802.08934","ref":"sort","tags":["Duncan Dauvergne","预测变化","2018","60","05"]},{"id":"dedekind","name":"第九个戴德金数","kind":"结论","text":"九个输入各取 0 或 1，输出也是 0 或 1。要求任一输入从 0 变 1 时输出不下降。这样的规则总数已经精确算出。","limit":"规则总数、找出一条最好的规则、计算总数用的算法是三件事。","source":"https://arxiv.org/abs/2304.00895","ref":"dedekind","tags":["Christian Jäkel","计数枚举","2023","06","05","03"]},{"id":"schur","name":"舒尔数 S(5) = 160","kind":"结论","text":"给从 1 开始的连续整数各涂一种颜色。用五种颜色能让 1 到 160 中没有同色的 a+b=c。加上 161 就一定躲不过。","limit":"允许 a=b。整数必须连续，冲突关系必须恰好来自两数相加。","source":"https://arxiv.org/abs/1711.08076","ref":"schur","tags":["Marijn Heule","设计构造","2017","05","11"]},{"id":"kakeya","name":"三维挂谷集的维数","kind":"结论","text":"三维欧氏空间中的紧集若在每个方向都包含一条单位线段，它的豪斯多夫维数就等于 3。","limit":"维数为 3 仍有可能体积为零。针没有粗细，也不要求能连续转动。","source":"https://arxiv.org/abs/2502.17655","ref":"kakeya","tags":["Hong Wang 与 Joshua Zahl","布局覆盖","2025","28","42","52"]},{"id":"telescope","name":"望远镜猜想的反例","kind":"结论","text":"在稳定同伦论中，对每个素数、每个至少为 2 的高度，望远镜局部化与相应的色局部化并不相同。","limit":"这里的谱是拓扑学对象。望远镜和颜色都是数学术语，不能直接套到光学。","source":"https://arxiv.org/abs/2310.17459","ref":"telescope","tags":["Burklund、Hahn、Levy 与 Schlank","比较评估","2023","55","19"]},{"id":"lines","name":"固定角度的等角直线","kind":"结论","text":"先固定一个锐角。对所有足够高的维数，论文确定了经过原点、两两夹角都等于该角的直线数上限，且可以达到。","limit":"高维门槛依赖角度。各种角度可混用的情形不在这个结论内。","source":"https://arxiv.org/abs/1907.12466","ref":"lines","tags":["Jiang、Tidor、Yao、Zhang 与 Zhao","布局覆盖","2019","51","05","15"]},{"id":"cube","name":"超立方体的邻居","kind":"结论","text":"在 n 位二进制串中选出超过一半，至少能找到一个选中串，翻动一个开关仍在集合里的不同选择有至少 √n 个。","limit":"只保证存在一个。要知道合格比例超过一半，也要能找出那个串。","source":"https://arxiv.org/abs/1907.00847","ref":"cube","tags":["Hao Huang","检测异常","2019","05","68"]},{"id":"fair","name":"等面积也等周长的分割","kind":"结论","text":"对任意整数 m≥2，平面上的凸体都能分成 m 块凸区域，使各块的面积相等，周长也相等。","limit":"周长包含新切出的边，不能保证原来的饼边等长。存在性也不给出高效切法。","source":"https://arxiv.org/abs/1804.03057","ref":"fair","tags":["Akopyan、Avvakumov 与 Karasev","匹配分配","2018","52","55"]},{"id":"torus","name":"带通配格的二维循环图案","kind":"工具","text":"论文给出一种循环图案，某些格子可以任填 0 或 1。示例中任意 3×4 黑白读数只与 64×8 周期中的一个起点相容。","limit":"需要对齐网格、知道朝向并正确读数。跨周期重复的同一位置无法区分。","source":"https://arxiv.org/abs/2409.12417","ref":"torus","tags":["Carey、Kearney、Kirsch 与 Popescu","识别定位","2025","05","94"]},{"id":"mobius","name":"纸质莫比乌斯带的极限","kind":"结论","text":"光滑、无自交、局部保距的纸质莫比乌斯带，原纸条长度与宽度之比必须严格大于 √3。","limit":"这个必要条件来自理想薄片模型。伸缩、接缝、厚度和最小弯曲半径都可能改变工程限制。","source":"https://arxiv.org/abs/2308.12641","ref":"mobius","tags":["Richard Evan Schwartz","设计构造","2023","53","57"]},{"id":"cake","name":"有限步骤的无嫉妒分配","kind":"工具","text":"对于任意有限人数，在标准可分蛋糕模型下存在查询次数有上界的协议，让每人按自己的估价都认为自己拿到的至少和别人一样好。","limit":"要求可分割且估值可加、无原子。步骤有上界仍可能极其繁琐，每人所得也可能不连续。","source":"https://arxiv.org/abs/1604.03655","ref":"cake","tags":["Aziz 与 Mackenzie","匹配分配","2016","91","68"]},{"id":"hat","name":"帽子非周期铺砌","kind":"结论","text":"帽子形单砖可以铺满平面，允许镜像。所有这样的整平面铺砌都没有非零平移周期。","limit":"局部图案仍可能相同。无限平面的性质不会自动保证有限传感器阵列更好。","source":"https://arxiv.org/abs/2303.10798","ref":"hat","tags":["Smith、Myers、Kaplan 与 Goodman-Strauss","测量重建","2023","52","86"]},{"id":"match","name":"延迟接受算法","kind":"工具","text":"在经典双边严格偏好的一对一模型中，用一方逐一申请、另一方暂留更优申请的方式，可以得到稳定匹配。","limit":"稳定有明确的偏好定义，不能保证每人第一志愿。学校多名额、优先级和并列情况需要单独建模。","source":"https://www-users.cse.umn.edu/~reiner/Classes/GaleShapleyOriginalArticle.pdf","ref":"match","tags":["Gale 与 Shapley","匹配分配","1962","91","90"]},{"id":"case-水果分选","name":"水果分选","kind":"现实","text":"水果到达第一个出口前，怎么决定该进哪一箱？每箱有固定个数、最低重量和欠重容差。决策只有几秒，机器还不完全知道之前哪些水果进了哪箱。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf","ref":"case-水果分选","tags":["匹配分配","Compac Sorting Equipment","2004"]},{"id":"case-生产排程","name":"生产排程","kind":"现实","text":"订单优先级不一样，怎么在十分钟内排好各台机器的活？同一道工序可以选不同机器，换产准备时间还取决于前后顺序。算法要能适应家具、纺织等不同工厂。","source":"https://miis.maths.ox.ac.uk/739/index.html","ref":"case-生产排程","tags":["排序调度","PRIMAVERA BSS","2016"]},{"id":"case-客流统计","name":"客流统计","kind":"现实","text":"人工复核也会数错，怎么判断自动客流统计有多准？行人互相遮挡，鱼眼镜头也让画面变形。即使反复看录像，人工计数也不能直接当作真实人数。","source":"https://miis.maths.ox.ac.uk/miis/755/","ref":"case-客流统计","tags":["比较评估","CrowdVision","2018"]},{"id":"case-钢材质检","name":"钢材质检","kind":"现实","text":"只看灰度照片，能看出钢带尾端被轧变形了吗？钢带尾端可能既有细小波纹，又出现整体变尖。两类变化要从同一张二维图像中辨认。","source":"https://miis.maths.ox.ac.uk/miis/661/index.html","ref":"case-钢材质检","tags":["检测异常","Tata Steel","2012"]},{"id":"case-海上风电","name":"海上风电","kind":"现实","text":"天气预报加上风场实测，能把短时风速预报做得多准？要把数值天气预报与风场现场观测结合起来，还要分别核对不同提前时长的预报表现。","source":"https://miis.maths.ox.ac.uk/miis/729/index.html","ref":"case-海上风电","tags":["预测变化","英国布里斯托 ESGI 91 研究组","2013"]},{"id":"case-饮料包装","name":"饮料包装","kind":"现实","text":"瓶贴的胶条怎么排，纸才不易起皱又容易揭下？起皱可能发生在贴标时，也可能源于纸张受潮后沿不同方向膨胀。胶条间距还影响揭标。","source":"https://miis.maths.ox.ac.uk/288/index.html","ref":"case-饮料包装","tags":["设计构造","South African Breweries","2008"]},{"id":"case-铁路运营","name":"铁路运营","kind":"现实","text":"到站车厢该接哪趟出发列车，才能少挪几次车？列车到发时刻已确定，部分车组需临时停放。既要分配到发车组，也要排出完成分配的调车动作。","source":"https://miis.maths.ox.ac.uk/miis/264/index.html","ref":"case-铁路运营","tags":["匹配分配","荷兰铁路 Nederlandse Spoorwegen","2008"]},{"id":"case-线上零售","name":"线上零售","kind":"现实","text":"很少有人买的商品，怎样也能出现在实时推荐里？在报告数据里，约八成商品只占两成购买记录。排序要结合顾客和当前购物篮，还要排除已选商品。","source":"https://miis.maths.ox.ac.uk/242/index.html","ref":"case-线上零售","tags":["排序调度","Unilever UK","2008"]},{"id":"case-航空服务","name":"航空服务","kind":"现实","text":"用水记录粗到只能读出八分之一箱，航班该装多少水？有些宽体飞机的八分之一箱约为 200 升。目标是在达到供水充足的预定概率下，少带多余的水以减少油耗。","source":"https://miis.maths.ox.ac.uk/miis/84/index.html","ref":"case-航空服务","tags":["预测变化","荷兰皇家航空 KLM","2005"]},{"id":"case-物流选址","name":"物流选址","kind":"现实","text":"仓库和货物直接换车的中转点建在哪儿，总配送成本更低？需要把生产商与分销商之间的库存和运输一起计算，选址会同时改变两类成本。","source":"https://miis.maths.ox.ac.uk/miis/640/index.html","ref":"case-物流选址","tags":["布局覆盖","Infora Research Group","2014"]},{"id":"case-地质勘探","name":"地质勘探","kind":"现实","text":"一块岩芯拍出很多波段的图像，怎么压缩后再分析？研究对象是 AngloGold Ashanti 提供的真实岩芯高光谱图像。需要把大量波段的信息变成便于计算的特征。","source":"https://miis.maths.ox.ac.uk/287/index.html","ref":"case-地质勘探","tags":["压缩传输","南非 MISGSA 研究组","2008"]},{"id":"case-体育科研","name":"体育科研","kind":"现实","text":"高速旋转的足球为什么有时会突然拐弯？当时的模型假设靠近球面的空气随球旋转。模型能说明一般弯曲，却难解释短时间内的轨迹突变。","source":"https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf","ref":"case-体育科研","tags":["预测变化","土耳其卡拉代尼兹技术大学数学系","2010"]},{"id":"use_cube","name":"展品模式切换","kind":"构想","text":"设想用在可配置展品的模式切换。若可用模式很稀疏，前提立即失效。","source":""},{"id":"use_fair","name":"展板分区","kind":"构想","text":"设想把展板分区，每组用相同面积和相同长度的包边。还缺切割成本与可制造性证据。","source":""},{"id":"use_torus","name":"可改写的定位标签","kind":"构想","text":"设想让可改的格子记录物件状态。位置与数据合印已有先例，需核查这种具体构造有什么额外价值。","source":""},{"id":"use_mobius","name":"纸艺尺寸预警","kind":"构想","text":"设想给纸艺设计软件加一条尺寸预警。还需用不同材料核对误判率。","source":""},{"id":"use_cake","name":"展映时间分配","kind":"构想","text":"设想共享一段可细分的展映时长。一旦需要连续时段，或相邻时段有额外价值，就得改模型。","source":""},{"id":"use_hat","name":"地震阵列采样","kind":"现实","text":"2025 年发表的地球物理研究分析了这类铺砌生成的地震采样阵列，考察空间混叠。证据支持有应用研究，尚不据此判断规模部署。","source":"https://arxiv.org/abs/2408.16476"},{"id":"use_match","name":"纽约高中招生","kind":"现实","text":"纽约市公立高中的入学分配曾采用这个思路的多名额版本。原始理论与制度实施需要分开阅读。","source":"https://web.stanford.edu/~alroth/papers/nycAEAPP.pdf"},{"id":"classical","name":"经典二值逻辑","kind":"概念","text":"把命题的真值限定为真或假，按真值表解释联结词。这里取经典命题逻辑这一支。","source":"https://plato.stanford.edu/archives/sum2026/entries/logic-propositional/"},{"id":"sat","name":"布尔可满足性求解","kind":"工具","text":"把约束写成真假命题，寻找能让全部约束成立的赋值，或者验证它不存在。","source":"https://arxiv.org/abs/2403.00737"},{"id":"matrix","name":"矩阵与线性映射","kind":"概念","text":"有限维空间选定基后，线性映射可用矩阵表示。连续做两次映射对应矩阵乘法。","source":"https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/b66b4601b216993e72b862fc0243281d_MIT18_065S18_ZoomNotes.pdf"},{"id":"spectral","name":"矩阵特征值分析","kind":"工具","text":"找出经过线性变换后只被缩放的非零向量。方程 Av = λv 中的 λ 就是特征值。","source":"https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/b66b4601b216993e72b862fc0243281d_MIT18_065S18_ZoomNotes.pdf"},{"id":"convex","name":"凸集","kind":"概念","text":"集合中任意两点之间的整条线段都留在集合里。","source":"https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=35"},{"id":"preference","name":"偏好次序","kind":"概念","text":"用二元关系记录参与者对不同选项的先后顺序。严格偏好下没有平手。","source":"https://www-users.cse.umn.edu/~reiner/Classes/GaleShapleyOriginalArticle.pdf"},{"id":"hd","name":"豪斯多夫维数","kind":"概念","text":"用直径越来越小的集合去覆盖目标，观察覆盖代价随指数变化的临界值。","source":"https://mathworld.wolfram.com/HausdorffDimension.html"},{"id":"ktheory","name":"代数 K 理论","kind":"工具","text":"提取代数结构的高阶不变量。这一支需要额外的同伦论背景，本图没有完整展开。","source":"https://arxiv.org/abs/2310.17459"},{"id":"use_archive","name":"旧图案修补","kind":"构想","text":"设想用可任意填色的格子作局部修补，其他格子保留位置。实际纹样能否接受规则网格尚不清楚。","source":""},{"id":"use_stage","name":"巡演展台排布","kind":"构想","text":"同一批展台可能既要共用规格的边框，又要让各团队愿意接受分配。两个目标是否相容未知。","source":""},{"id":"use_camera","name":"旋转展品识别","kind":"构想","text":"不同视角里需要恢复展品表面的局部编号。能否同时耐受旋转、遮挡和反光仍需测试。","source":""},{"id":"least","name":"最小二乘法","kind":"工具","text":"用一组线性组合去逼近数据，使残差平方和最小。若在样本上按概率加权，便可按加权内积处理。","source":"https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-16-projection-matrices-and-least-squares/"},{"id":"deriv","name":"导数","kind":"概念","text":"在一点附近取越来越小的非零增量，若函数值变化与增量之比有有限极限，就以它定义该点的导数。","source":"https://mathworld.wolfram.com/Derivative.html"}],"edges":[{"from":["f_pairing","f_extensionality"],"to":"f_singleton","kind":"推导","text":"对 a 和 a 使用配对公理，所得集合只含 a。任何两个这样的集合元素完全相同，由外延公理知它们相等。","source":"https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"},{"from":["f_singleton","f_pairing","f_extensionality"],"to":"f_ordered_pair","kind":"定义","text":"先取 {a} 和 {a,b}，再把这两个集合配成一对。外延公理保证每次配对所得的集合唯一。","source":"https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"},{"from":["f_ordered_pair"],"to":"f_relation","kind":"定义","text":"在通常的集合论中，给定 A×B 后，选出满足条件的有序对组成 R。构造整个笛卡尔积还需其他集合论公理。","source":"https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=1"},{"from":["f_relation"],"to":"f_graph","kind":"定义","text":"把关系的两端都取为顶点集 V，把每个成立的有序对画成一支箭头。保留 V，才能记录没有任何连边的顶点。","source":"https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=2"},{"from":["f_probability"],"to":"f_empty_prob","kind":"推导","text":"Ω、∅、∅、… 两两互斥，且并集为 Ω。可列可加性给出 1=1+P(∅)+P(∅)+…，由非负性知 P(∅)=0。","source":"https://www.probabilitycourse.com/chapter1/1_3_3_finding_probabilities.php"},{"from":["f_probability","f_empty_prob"],"to":"f_finite_add","kind":"推导","text":"在有限列两两互斥的事件后不断补入空事件，再用可列可加性。并集不变，新增项的概率全为零。","source":"https://www.probabilitycourse.com/chapter1/1_3_2_probability.php"},{"from":["f_probability","f_finite_add"],"to":"f_complement","kind":"推导","text":"A 与 Ω∖A 互斥且并集为 Ω。因此 P(A)+P(Ω∖A)=P(Ω)=1，移项即得。","source":"https://www.randomservices.org/random/prob/Probability.html"},{"from":["f_probability"],"to":"f_random_variable","kind":"依赖","text":"概率空间指定哪些结果集合算作事件。随机变量的可测性要求每个阈值对应的集合 {ω∈Ω | X(ω)≤t} 都是事件。","source":"https://www.randomservices.org/random/foundations/Spaces.html"},{"from":["f_random_variable","f_probability"],"to":"f_expectation","kind":"定义","text":"随机变量提供各个可能取值，概率给事件 {X=x} 赋权。把每个值乘以相应的权重后相加。","source":"https://www.randomservices.org/random/expect/Properties.html"},{"from":["f_finite_add","f_expectation"],"to":"f_linearity","kind":"推导","text":"把样本空间按 (X,Y)=(x,y) 分成互斥的块，令 p(x,y) 为各块的概率。则 E[aX+bY]=∑ₓ∑ᵧ(ax+by)p(x,y)，拆开后按 x 和 y 分别合并，有限可加性给出 aE[X]+bE[Y]。","source":"https://www.probabilitycourse.com/chapter5/5_1_4_functions_two_variables.php"},{"from":["f_vector_space"],"to":"f_inner_product","kind":"定义","text":"在实向量空间上另选一个对称、正定的双线性函数。向量加法和数乘使我们能说明它在哪些运算下保持线性。","source":"https://linear.axler.net/InnerProduct.pdf#page=4"},{"from":["f_inner_product"],"to":"f_orthogonal","kind":"定义","text":"以两个向量的内积是否为零，给出判断正交的条件。","source":"https://linear.axler.net/InnerProduct.pdf#page=7"},{"from":["f_inner_product"],"to":"f_norm","kind":"定义","text":"把向量与自身做内积，再取非负平方根。正定性和线性性保证根号下非负，且只有零向量长度为零。","source":"https://linear.axler.net/InnerProduct.pdf#page=6"},{"from":["f_inner_product","f_orthogonal"],"to":"f_projection","kind":"推导","text":"直线上的点可写成 p=tv。正交条件给出 0=⟨u−tv,v⟩=⟨u,v⟩−t⟨v,v⟩，因 ⟨v,v⟩>0，解出的 t 唯一。","source":"https://linear.axler.net/InnerProduct.pdf#page=9"},{"from":["f_inner_product","f_norm","f_orthogonal"],"to":"f_pythagoras","kind":"推导","text":"展开 ‖u+v‖²=⟨u+v,u+v⟩=‖u‖²+2⟨u,v⟩+‖v‖²。正交时中间项消失。","source":"https://linear.axler.net/InnerProduct.pdf#page=8"},{"from":["f_projection","f_pythagoras","f_norm"],"to":"f_cauchy","kind":"推导","text":"v=0 时两边都是零，否则将 u 写成投影 p 与正交余量 u−p 之和。勾股恒等式给出 ‖u‖²≥‖p‖²=⟨u,v⟩²/‖v‖²，乘以 ‖v‖² 再开方。","source":"https://linear.axler.net/InnerProduct.pdf#page=10"},{"from":["f_expectation","f_linearity","f_inner_product"],"to":"f_weighted_inner","kind":"推导","text":"实数乘法可交换，期望具有线性性，所以 E[XY] 对称且对两个变量分别线性。每个 pᵢ 都为正，只要 X 有一个分量非零，就有 E[X²]=∑ᵢ pᵢXᵢ²>0。","source":"https://linear.axler.net/InnerProduct.pdf#page=4"},{"from":["f_metric"],"to":"f_reverse_triangle","kind":"推导","text":"由三角不等式得 d(x,z)−d(y,z)≤d(x,y)。交换 x 和 y 并利用对称性，得到另一方向的不等式。","source":"https://pages.uoregon.edu/adding/courses/431/431notes.pdf#page=11"},{"from":["f_metric","f_norm","f_cauchy"],"to":"f_euclidean_distance","kind":"推导","text":"内积的正定性和 ‖−u‖=‖u‖ 给出非负性、零距离条件和对称性。取 u=x−y、v=y−z，展开并用柯西–施瓦茨不等式得 ‖u+v‖²≤(‖u‖+‖v‖)²，开方即为三角不等式。","source":"https://linear.axler.net/InnerProduct.pdf#page=11"},{"from":["sig_fourier"],"to":"sig_audio","kind":"实际采用","text":"Audacity 把选中的录音分段，分别做快速傅里叶变换，再把结果取平均。频谱上的峰值显示突出的频率。","source":"https://manual.audacityteam.org/man/plot_spectrum.html"},{"from":["sig_fourier"],"to":"sig_buoy","kind":"实际采用","text":"美国国家数据浮标中心的浮标在海上做快速傅里叶变换，校正浮标自身响应和电子噪声后，按频率估算波浪能量。","source":"https://www.ndbc.noaa.gov/faq/wave.shtml"},{"from":["sig_fourier"],"to":"sig_alma","kind":"实际采用","text":"ALMA 的天线对采集天空亮度在不同空间频率上的信息。成像软件用傅里叶逆变换生成初步图像，再处理采样不完整带来的影响。","source":"https://almascience.nrao.edu/proposing/about-alma/alma-basics"},{"from":["sig_wavelet"],"to":"sig_mars","kind":"实际采用","text":"据 NASA 喷气推进实验室的早期报告，勇气号和机遇号用小波压缩软件 ICER 处理了大部分照片，可按回传数据量的上限调整压缩程度。","source":"https://tda.jpl.nasa.gov/progress_report/42-156/156I.pdf"},{"from":["sig_wavelet"],"to":"sig_wsq","kind":"实际采用","text":"美国国家标准与技术研究院的报告记录，小波标量量化（WSQ）是每英寸 500 像素指纹图像的有损压缩标准。这里的小波用于图像压缩。","source":"https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-289.pdf#page=4"},{"from":["sig_fourier"],"to":"sig_enso","kind":"应用研究","text":"Torrence 和 Compo 对 Niño 3 区海表温度序列计算傅里叶功率谱，发现 2 至 8 年周期的波动突出。图 3 展示整段记录的频谱。","source":"https://psl.noaa.gov/people/gilbert.p.compo/Torrence_compo1998.pdf#page=6"},{"from":["sig_wavelet"],"to":"sig_enso","kind":"应用研究","text":"研究者用小波追踪同一频段随时间的变化。海温记录在 1880 至 1920 年及 1960 至 1990 年间的波动比中间几十年更强。","source":"https://psl.noaa.gov/people/gilbert.p.compo/Torrence_compo1998.pdf"},{"from":["sig_fourier"],"to":"sig_tsunami","kind":"应用研究","text":"研究者分析验潮站记录，发现两次海啸的能量主要集中在不同的周期范围。第一次为 5 至 17 分钟，第二次为 8 至 32 分钟。","source":"https://nhess.copernicus.org/articles/22/1073/2022/"},{"from":["sig_wavelet"],"to":"sig_tsunami","kind":"应用研究","text":"研究者用小波分析了 7 个验潮站的记录。在新西兰东角站，第二次海啸到达后，长短两种周期的振荡又共存了数小时。","source":"https://nhess.copernicus.org/articles/22/1073/2022/"},{"from":["w_threshold"],"to":"case-水果分选","kind":"应用研究","text":"按重量分界线决定水果进入哪个出口。报告在不记住以前分流结果的简化情形下，按来果重量分布调整分界线。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=1"},{"from":["w_variance"],"to":"case-水果分选","kind":"应用研究","text":"另一套方法利用先前分流信息估计重量波动，给每箱平均果重留余量。报告还试过配对选果，额外信息的收益尚未充分量化。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=2"},{"from":["w_mip"],"to":"case-生产排程","kind":"应用研究","text":"用二元变量记录工序和机器的安排，用连续变量记录完工和延期时间，把前后顺序与换产用时写入约束。","source":"https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=12"},{"from":["w_greedy","w_local"],"to":"case-生产排程","kind":"应用研究","text":"先按优先级把每道工序交给排序靠前的可用机器，再交换不违反先后约束的工序，尝试减少换产时间或空档。","source":"https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=14"},{"from":["w_poisson","w_binomial","w_pgf"],"to":"case-客流统计","kind":"应用研究","text":"假设真实客流服从泊松分布，每人独立地以固定概率被漏数。用生成函数推出，单人观测的均值只反映真实均值与记对概率的乘积，不能单独确定漏数率。","source":"https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"},{"from":["w_normal","w_variance"],"to":"case-客流统计","kind":"应用研究","text":"另一条路线把人工和机器误差近似为均值为零、可能相关的正态变量，分析两种计数之差的波动。真实计数是离散的，近似需要检验。","source":"https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=31"},{"from":["w_gaussder","w_threshold"],"to":"case-钢材质检","kind":"应用研究","text":"用高斯二阶导数提取波纹强度，另测尾端长度。报告在这两个特征构成的平面上画一条直线，对样本进行分类。","source":"https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=8"},{"from":["w_gabor"],"to":"case-钢材质检","kind":"应用研究","text":"作为另一种波纹检测办法，沿图像竖向寻找局部高频成分。报告比较了两种检测办法，最终分类试验采用高斯导数。","source":"https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"},{"from":["w_ar"],"to":"case-海上风电","kind":"应用研究","text":"用已有风速记录中的时间关联做短时预测。研究组按不同提前时长，把预测风速与现场实测值比较。","source":"https://miis.maths.ox.ac.uk/miis/729/index.html"},{"from":["w_neural"],"to":"case-海上风电","kind":"应用研究","text":"研究组也测试了神经网络预测风速的能力。该报告比较的是风速预测，不能直接推算发电量的误差。","source":"https://miis.maths.ox.ac.uk/miis/729/index.html"},{"from":["w_buckling","w_ode"],"to":"case-饮料包装","kind":"应用研究","text":"把两条胶之间的纸片近似成受压细杆，用两端贴在瓶面的边界条件解弯曲方程，估计胶条相隔多远容易起皱。","source":"https://miis.maths.ox.ac.uk/288/1/mainbeer3.pdf#page=14"},{"from":["w_greedy"],"to":"case-铁路运营","kind":"应用研究","text":"从出发需求往回安排，按当前可用的停放股道和车组情况逐步匹配，优先寻找能快速执行的方案。","source":"https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=7"},{"from":["w_dp"],"to":"case-铁路运营","kind":"应用研究","text":"报告另给出动态规划精确算法，把到发匹配与临时停放的决策结合起来，目标是减少调车动作。","source":"https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=1"},{"from":["w_graph","w_walk"],"to":"case-线上零售","kind":"应用研究","text":"顾客与商品构成二分图。把购物篮中的分数从商品均分给买过它的人，再分回商品，相当于走两步。相似度可以提前算好。","source":"https://miis.maths.ox.ac.uk/242/1/Unilever_OvercomingDataSparsity.pdf#page=8"},{"from":["w_quantile"],"to":"case-航空服务","kind":"应用研究","text":"先用历史记录拟合用水量分布，再找出能达到目标供水概率的最低装水档位。这一路线不预设固定的分布形状。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=7"},{"from":["w_normal","w_quantile"],"to":"case-航空服务","kind":"应用研究","text":"另一种模型用正态分布近似全机用水量，按乘客人数估计分布参数，再由服务概率确定应装多少水。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=10"},{"from":["w_binomial","w_quantile"],"to":"case-航空服务","kind":"应用研究","text":"第三种模型把每位乘客的用水量简化为高低两档。按高用水人数的二项分布，寻找能达到服务概率的最低水位。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=15"},{"from":["w_genetic"],"to":"case-物流选址","kind":"应用研究","text":"把仓库、中转点等候选安排编码，比较总成本，再筛选和组合方案。报告讨论了这种搜索不能保证最优的限制。","source":"https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=3"},{"from":["w_graph"],"to":"case-物流选址","kind":"应用研究","text":"另一份子报告把地区画成点、道路距离记在边上。先选仓库并按最近仓库划区，再在各区寻找中转点。","source":"https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=12"},{"from":["w_graph","w_walk","w_diffusion"],"to":"case-地质勘探","kind":"应用研究","text":"用光谱相似度连接样本，转成随机游走概率。报告把数据映射到 20 维后再做聚类，并指出构造相似度矩阵的成本较高。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=11"},{"from":["w_wavelet"],"to":"case-地质勘探","kind":"应用研究","text":"另一条路线逐个像素分解光谱，用少量近似系数代替整条曲线。报告还指出，直接拿小波平滑会干扰原先的特征提取。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=12"},{"from":["w_ode"],"to":"case-体育科研","kind":"应用研究","text":"把重力、空气阻力和旋转引起的马格努斯力写入运动方程，比较不同初始条件下的轨迹，研究球路突然改变的可能原因。","source":"https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf#page=9"},{"from":["cube"],"to":"use_cube","kind":"构想","text":"设想用在可配置展品的模式切换。若可用模式很稀疏，前提立即失效。","source":""},{"from":["fair"],"to":"use_fair","kind":"构想","text":"设想把展板分区，每组用相同面积和相同长度的包边。还缺切割成本与可制造性证据。","source":""},{"from":["torus"],"to":"use_torus","kind":"构想","text":"设想让可改的格子记录物件状态。位置与数据合印已有先例，需核查这种具体构造有什么额外价值。","source":""},{"from":["mobius"],"to":"use_mobius","kind":"构想","text":"设想给纸艺设计软件加一条尺寸预警。还需用不同材料核对误判率。","source":""},{"from":["cake"],"to":"use_cake","kind":"构想","text":"设想共享一段可细分的展映时长。一旦需要连续时段，或相邻时段有额外价值，就得改模型。","source":""},{"from":["hat"],"to":"use_hat","kind":"应用研究","text":"2025 年发表的地球物理研究分析了这类铺砌生成的地震采样阵列，考察空间混叠。证据支持有应用研究，尚不据此判断规模部署。","source":"https://arxiv.org/abs/2408.16476"},{"from":["match"],"to":"use_match","kind":"实际采用","text":"纽约市公立高中的入学分配曾采用这个思路的多名额版本。原始理论与制度实施需要分开阅读。","source":"https://web.stanford.edu/~alroth/papers/nycAEAPP.pdf"},{"from":["classical"],"to":"sat","kind":"定义","text":"可满足性问的是一个经典命题公式能否在某个赋值下为真。","source":"https://plato.stanford.edu/archives/sum2026/entries/logic-propositional/"},{"from":["f_vector_space"],"to":"matrix","kind":"依赖","text":"取有限维实向量空间、选基并要求映射线性，才能这样用矩阵表示。","source":"https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/b66b4601b216993e72b862fc0243281d_MIT18_065S18_ZoomNotes.pdf"},{"from":["matrix"],"to":"spectral","kind":"定义","text":"对方阵讨论 Av = λv，要求 v ≠ 0。","source":"https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/b66b4601b216993e72b862fc0243281d_MIT18_065S18_ZoomNotes.pdf"},{"from":["f_vector_space"],"to":"convex","kind":"定义","text":"实向量空间可写线段 (1−t)x+ty，其中 0 ≤ t ≤ 1。要求对这类组合封闭就得到凸集。","source":"https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=35"},{"from":["f_metric"],"to":"hd","kind":"依赖","text":"度量提供覆盖集合的直径，定义还需要可数覆盖、取下确界与极限。","source":"https://mathworld.wolfram.com/HausdorffDimension.html"},{"from":["f_relation"],"to":"preference","kind":"定义","text":"在备选项集合上给二元关系加上比较性、传递性等限制，得到相应的偏好次序。","source":"https://www-users.cse.umn.edu/~reiner/Classes/GaleShapleyOriginalArticle.pdf"},{"from":["f_projection","f_orthogonal"],"to":"sig_fourier","kind":"依赖","text":"以实傅里叶级数为例，把平方可积的周期信号投影到彼此正交的正弦和余弦方向上。无限展开还需收敛理论。","source":"https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/c8a22883b5e0cc402b3df9c1d754ef5b_MIT18_06SCF11_Ses2.11sum.pdf#page=3"},{"from":["f_projection","f_orthogonal"],"to":"sig_wavelet","kind":"依赖","text":"对正交小波基，系数来自各个平移与尺度方向的投影。双正交等其他小波系统需要另作说明。","source":"https://www.mathworks.com/help/wavelet/ref/lwtcoef2.html"},{"from":["sat","convex"],"to":"hex","kind":"依赖","text":"几何论证限制哪些点的方位关系构成空凸六边形，再用 SAT 排除不含这种六边形的配置。","source":"https://arxiv.org/abs/2403.00737"},{"from":["sat"],"to":"schur","kind":"依赖","text":"把每个整数的颜色编码为布尔变量，禁止同色加法三元组，分解并检验无解证明。","source":"https://arxiv.org/abs/1711.08076"},{"from":["sig_fourier"],"to":"prime","kind":"依赖","text":"证明用到受限数字集合的傅里叶分析、圆法和筛法。频率在这里编码整数的加性结构。","source":"https://arxiv.org/abs/1604.01041"},{"from":["f_probability"],"to":"sort","kind":"依赖","text":"在全体最短倒序方案上取均匀概率，还需大规模极限论证。","source":"https://arxiv.org/abs/1802.08934"},{"from":["matrix","f_relation"],"to":"dedekind","kind":"依赖","text":"Jäkel 的计算利用自由分配格中的序关系、对称性和矩阵乘法来减少枚举。","source":"https://arxiv.org/abs/2304.00895"},{"from":["hd"],"to":"kakeya","kind":"依赖","text":"把维数用于衡量包含各个方向单位线段的集合。维数定义本身不含三维下界。","source":"https://arxiv.org/abs/2502.17655"},{"from":["ktheory"],"to":"telescope","kind":"依赖","text":"用特定对象的代数 K 理论给出局部化不同的反例，不是所有 K 理论不变量都有这个性质。","source":"https://arxiv.org/abs/2310.17459"},{"from":["spectral","f_inner_product"],"to":"lines","kind":"依赖","text":"单位方向两两内积编码角度，相关图的特征值重数限制了能容纳的直线数。","source":"https://arxiv.org/abs/1907.12466"},{"from":["spectral","f_graph"],"to":"cube","kind":"依赖","text":"把超立方体相邻关系表示为对称的带符号矩阵，利用特征值交错约束诱导子图的最大度。","source":"https://arxiv.org/abs/1907.00847"},{"from":["convex","f_euclidean_distance"],"to":"fair","kind":"依赖","text":"原问题依赖凸性和欧氏周长，还需面积与拓扑论证。","source":"https://arxiv.org/abs/1804.03057"},{"from":["f_ordered_pair"],"to":"torus","kind":"依赖","text":"论文示例 6.2 选用八进制二阶德布鲁因环。相邻的两个移位量构成有序对，全部 64 个有序对各出现一次。","source":"https://arxiv.org/abs/2409.12417"},{"from":["f_euclidean_distance"],"to":"mobius","kind":"依赖","text":"要求薄片局部保距，同时要求光滑嵌入。仅有一把尺子还推不出长宽比下界。","source":"https://arxiv.org/abs/2308.12641"},{"from":["f_finite_add"],"to":"cake","kind":"依赖","text":"标准模型中各人的归一化估值在互不相交的部分上可加。还须非原子性和具体查询协议。","source":"https://arxiv.org/abs/1604.03655"},{"from":["f_euclidean_distance"],"to":"hat","kind":"依赖","text":"帽子铺砌使用欧氏平面的刚性副本。非周期性另靠层次结构的证明。","source":"https://arxiv.org/abs/2303.10798"},{"from":["preference"],"to":"match","kind":"依赖","text":"提案和暂留操作要按偏好次序比较候选，稳定性还需证明不存在阻挡对。","source":"https://www-users.cse.umn.edu/~reiner/Classes/GaleShapleyOriginalArticle.pdf"},{"from":["fair"],"to":"case-水果分选","kind":"条件不符","text":"定理允许在平面上任意切开凸体，分选报告要求整颗水果入箱。不能直接套用等分保证。","source":""},{"from":["match"],"to":"case-铁路运营","kind":"条件不符","text":"经典双边稳定性不直接处理调车轨道、时刻和最少移动次数。即使能配对也未必排得出动作。","source":""},{"from":["torus"],"to":"use_archive","kind":"构想","text":"修补格恰好落在通配位置才有希望，任意破损没有这种保证。","source":""},{"from":["torus"],"to":"use_camera","kind":"构想","text":"先检验未知朝向时不同位置是否会出现相同的读数。图案的基本保证要求朝向已知。","source":""},{"from":["sig_wavelet","torus"],"to":"use_camera","kind":"构想","text":"另一种设想是在多尺度上先处理反光噪声，再按网格读数。平滑可能抹去可区分的格子，需要与直接读数对照。","source":""},{"from":["fair","cake"],"to":"use_stage","kind":"构想","text":"把等面积等周长的几何分区和团队偏好放进同一个问题。几何公平与个人无嫉妒不能由两条定理直接拼出。","source":""},{"from":["cake"],"to":"use_fair","kind":"构想","text":"另一条路是依据团队对各位置的估值分配。若展区必须连成一片，普通无嫉妒协议不保证做到。","source":""},{"from":["f_metric"],"to":"deriv","kind":"依赖","text":"在实数线上用距离描述趋近，还需要差商等实数运算及极限存在。","source":"https://mathworld.wolfram.com/Derivative.html"},{"from":["deriv"],"to":"w_ode","kind":"定义","text":"把未知函数与它对单个自变量的各阶导数联系起来，形成常微分方程。","source":"https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf#page=9"},{"from":["f_projection","f_norm","matrix"],"to":"least","kind":"依赖","text":"对一列非零数据向量，最佳拟合就是向该直线投影。推广到有限维列空间得到通常的最小二乘拟合。","source":"https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-16-projection-matrices-and-least-squares/"},{"from":["f_weighted_inner","f_projection"],"to":"least","kind":"依赖","text":"有限正权下，残差的加权平方和就是加权范数的平方。投影到一条非零方向就得到单参数无截距加权拟合。","source":"https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-16-projection-matrices-and-least-squares/"},{"from":["least"],"to":"w_ar","kind":"依赖","text":"自回归以若干滞后值作解释变量。一种拟合方法是最小化条件预测误差平方和，还可用其他估计方法。","source":"https://otexts.com/fpp2/AR.html"},{"from":["f_relation"],"to":"w_threshold","kind":"依赖","text":"阈值法用次序关系比较测量值与分界值。分界值怎么取还得看具体目标。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=1"},{"from":["f_expectation"],"to":"w_variance","kind":"定义","text":"在有限取值情形，方差是 (X−E[X])² 的期望。推广到其他情形需要相应的矩条件。","source":"https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=2"},{"from":["matrix"],"to":"w_mip","kind":"依赖","text":"在线性模型里，用矩阵记录约束系数，再指定哪些变量必须取整数。","source":"https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=8"},{"from":["f_relation"],"to":"w_greedy","kind":"依赖","text":"一类贪心方法按优先关系逐步选出可行对象。最优性取决于额外结构。","source":"https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=7"},{"from":["f_relation"],"to":"w_local","kind":"依赖","text":"用邻接关系规定一次允许怎样修改方案。目标函数再给出好坏比较。","source":"https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=15"},{"from":["f_random_variable"],"to":"w_poisson","kind":"定义","text":"指定取值为非负整数，质量函数为 exp(−λ)λᵏ/k!，λ>0。","source":"https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"},{"from":["f_random_variable","f_complement"],"to":"w_binomial","kind":"依赖","text":"独立同分布的 n 次成功或失败试验，成功概率 p，失败概率 1−p，成功总数服从二项分布。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=15"},{"from":["f_random_variable"],"to":"w_normal","kind":"定义","text":"对实值变量给出正态密度，用均值和正的标准差确定其位置和尺度。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=10"},{"from":["f_random_variable"],"to":"w_pgf","kind":"定义","text":"对非负整数值 X，以 P(X=k) 作为 zᵏ 的系数，构成函数 G(z)。","source":"https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"},{"from":["deriv"],"to":"w_gaussder","kind":"依赖","text":"利用高斯核的二阶导数对图像的局部变化作出响应，尺度参数决定关注的细节。","source":"https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"},{"from":["sig_fourier"],"to":"w_gabor","kind":"依赖","text":"加上移动的高斯窗，把傅里叶分析限制在每个局部邻域。","source":"https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"},{"from":["matrix"],"to":"w_neural","kind":"依赖","text":"以全连接层为例，一批权重的线性部分写成矩阵乘法，再加偏置并做激活变换。","source":"https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/b66b4601b216993e72b862fc0243281d_MIT18_065S18_ZoomNotes.pdf"},{"from":["w_ode","spectral"],"to":"w_buckling","kind":"依赖","text":"对理想弹性细杆的小挠度方程施加端点条件，临界载荷来自特征值问题。离散化后可用矩阵特征值分析。","source":"https://ocw.mit.edu/courses/16-001-unified-engineering-materials-and-structures-fall-2021/mit16_001_f21_lec33lec34lec35.pdf#page=30"},{"from":["f_graph"],"to":"w_dp","kind":"依赖","text":"有限无环的子问题依赖图可按拓扑次序计算。这里展示这种动态规划写法。","source":"https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/665523227a175e9e9ce26ea8d3e5b51c_MIT6_006S20_lec17.pdf"},{"from":["f_graph"],"to":"w_graph","kind":"依赖","text":"为顶点和边赋予实际含义及权重。无向联系可用双向边表示。","source":"https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=12"},{"from":["w_graph","f_probability"],"to":"w_walk","kind":"依赖","text":"在图的各点给出到相邻点的转移概率，每个点出发的概率总和为 1。还需指定起点分布。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=9"},{"from":["f_random_variable"],"to":"w_quantile","kind":"定义","text":"在 0\u003cp\u003c1 时，取满足 P(X≤x)≥p 的实数 x 的下确界。","source":"https://miis.maths.ox.ac.uk/84/1/water.pdf#page=5"},{"from":["f_probability"],"to":"w_genetic","kind":"依赖","text":"一类遗传算法用概率控制选择、交叉或变异。还需指定编码、评分和停止条件。","source":"https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=3"},{"from":["w_walk","spectral"],"to":"w_diffusion","kind":"依赖","text":"对随机游走的转移矩阵做谱分析，以低维坐标近似扩散距离。","source":"https://arxiv.org/abs/math/0503445"},{"from":["sig_wavelet"],"to":"w_wavelet","kind":"依赖","text":"用较粗尺度或选定的小波系数重建近似曲线。","source":"https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=12"}]}}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const field=code=>data.fields.find(f=>f.code===code).name;
+const src=(url,label)=>'<a href="'+esc(url)+'" target="_blank" rel="noreferrer">'+esc(label)+'</a>';
+let tab='math', stage='', domain='', visible=[], group='fields';
+const svg=(b,w=248,h=104)=>'<svg aria-hidden="true" class="illus" viewBox="0 0 '+w+' '+h+'">'+b+'</svg>';
+const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const line=(p,color='#123f37',w=1.6)=>'<path d="'+p+'" fill="none" stroke="'+color+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"/>';
+const dot=(x,y,r=3,c='#123f37')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+const text=(x,y,v,s=25,c='#143f38')=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" font-family="Georgia,serif" font-size="'+s+'" font-weight="bold" fill="'+c+'">'+v+'</text>';
+const oval=(x,y,rx,ry,a=0,c='#0e604e',w=1.2)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" transform="rotate('+a+' '+x+' '+y+')" stroke="'+c+'" fill="none" stroke-width="'+w+'"/>';
+const green='#006b54', orange='#ff6941', gold='#ffc54a', blue='#6679cb';
+const face=(x,y,r)=>'<g transform="translate('+x+' '+y+') rotate(14) scale('+r/40+')">'+dot(0,0,40,gold)+oval(0,0,40,40,0,'#142d2a',2)+dot(-10,-7,3)+dot(10,-7,3)+line('M-16 6 Q-3 24 15 6','#142d2a',2.8)+'</g>';
+const star=(x,y,r)=>'<g transform="translate('+x+' '+y+') scale('+r/15+')"><path fill="#ff6941" d="M0 -18 Q2 -2 15 0 Q2 2 0 18 Q-2 2 -15 0 Q-2 -2 0 -18"/></g>';
+$('drawing').innerHTML=svg('<g transform="translate(212 114) rotate(-16)">'+repeat(34,i=>{let t=i*Math.PI/17;return oval(111*Math.cos(t),52*Math.sin(t),55,32,Math.atan2(0.55*Math.sin(t),Math.cos(t))*180/Math.PI,green,1.18)})+'</g>'+face(316,55,37)+star(78,31,14)+star(357,169,21)+star(383,145,9)+dot(55,127,7,orange)+dot(216,203,4,green),430,228);
+function art(id){
+const poly=Array.from({length:6},(_,i)=>[125+48*Math.cos(.3+i*1.0472),51+40*Math.sin(.3+i*1.0472)]);
+let a='';
+switch(id){
+case 'hex':a='<polygon points="'+poly.join(' ')+'" fill="#d7efde" stroke="'+green+'" stroke-width="2"/>'+poly.map(([x,y])=>dot(x,y,4,green)).join('')+repeat(24,i=>dot(i%2?188+(i*23%48):12+(i*17%52),10+i*27%87,2.6,i%5?green:orange));break;
+case 'prime':a=repeat(10,i=>text(42+i%5*40,i<5?39:85,i,32,i===7?orange:green))+oval(122,74,17,20,19,orange,2)+line('M104 91L141 54',orange,3);break;
+case 'sort':a=repeat(11,i=>line('M'+repeat(66,j=>(25+j*3)+','+(52+40*Math.sin(j*Math.PI/65+i*.31-1.55))+' '),[green,orange,blue][i%3],1.8));break;
+case 'dedekind':case 'cube':a=repeat(9,i=>{const x=52+(i%5)*35,y=i<5?31:74;return dot(x,y,14,i%3?green:'#bed5cd')+dot(x,y+(i%3?-5:5),6,'white')})+star(192,72,14);break;
+case 'schur':a=repeat(25,i=>dot(48+i%9*19,26+Math.floor(i/9)*25,8,[gold,green,blue,orange,'#bb9bd2'][(i*7+Math.floor(i/4))%5]));break;
+case 'kakeya':case 'lines':a=repeat(26,i=>'<g transform="translate(124 52) rotate('+i*7+')">'+line('M-46 0H46',i%5?green:orange,2)+'</g>')+dot(124,52,6,gold);break;
+case 'telescope':a=repeat(10,i=>oval(57+i*15,53,9+i,14+3*i,-8,i%4?green:orange,1.9));break;
+case 'fair':a=dot(124,52,47,gold)+repeat(6,i=>line('M124 52L'+(124+47*Math.cos(i*Math.PI/3))+' '+(52+47*Math.sin(i*Math.PI/3)),'#fff',3))+star(204,36,13);break;
+case 'torus':a=repeat(48,i=>dot(68+i%8*16,12+Math.floor(i/8)*16,6,[green,'#b2dfcd',orange,green][(i+Math.floor(i/8)**2)%4]));break;
+case 'mobius':a=repeat(16,i=>line('M'+repeat(80,j=>{let t=2*Math.PI*j/79,w=i*3-22;return (124+(70+w*Math.cos(t/2))*Math.cos(t))+','+(52+22*Math.sin(t)+w*Math.sin(t/2))+' '}),i%5?green:orange,1.35));break;
+case 'cake':a=repeat(6,i=>'<rect x="'+(34+30*i)+'" y="25" width="27" height="55" rx="4" fill="'+[green,gold,orange][i%3]+'"/>');break;
+case 'hat':a=repeat(3,i=>'<path transform="translate('+(37+i*63)+' 28) rotate('+(i*40-30)+' 23 24)" d="M1 12L16 3L34 13L34 28L50 38L34 47L17 37L2 46Z" fill="'+[green,gold,orange][i]+'"/>');break;
+case 'match':a=repeat(4,i=>line('M58 '+(16+i*24)+'L190 '+(16+[2,0,3,1][i]*24))+dot(58,16+i*24,8,green)+dot(190,16+i*24,8,orange));break;
+default:a=face(124,52,36)
+}return svg(a)}
+const copy={
+ math:['证明完了，','然后呢？','给数学结论找份工作。新点子、老案例、反例都欢迎。<br><b>“待举例”只表示本站还没收录用途。</b>也许它早就上班了。','搜结论、作者、数学分支或关键词'],
+ world:['现实世界，','出了什么题？','来自 12 个行业的历史问题。先看当时的限制和已有办法。<br>它们可以提供线索，今天的需求仍需核实。','搜行业、机构或现场限制'],
+ fields:['换一个入口，','也许就通了。','数学分支按 MSC 2020 的一级类目整理。现实任务按人们想做的事整理。<br>每个入口都留了一句能用日常话问出的问题。','搜类别、代码或问题']
+};
+let previous='';
+function go(name,code='',action=''){
+ if(name==='net'){net.show();return}
+ $('network').hidden=true;$('catalog').hidden=false;
+ if(location.hash!=='#'+name)history.replaceState(null,'','#'+name);
+ tab=name;stage='';domain=code;group='fields';
+ const [lead,em,intro,placeholder]=copy[tab];
+ $('title').innerHTML=lead+'<em>'+em+svg(line('M5 13Q75 0 167 7',orange,5),173,20)+'</em>';
+ $('intro').innerHTML=intro;$('query').value='';$('query').placeholder=placeholder;
+ $('task').innerHTML='<option value="">所有任务</option>'+data.tasks.map(t=>'<option>'+esc(t.name)+'</option>').join('');
+ $('task').value=action;$('task').hidden=name==='fields';
+ document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('on',b.dataset.tab===name);b.setAttribute('aria-pressed',b.dataset.tab===name)});
+ render();window.scrollTo(0,0)
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.tab));
+$('query').oninput=render;$('task').onchange=render;
+const tag=m=>'<span class="tag s'+data.stages.indexOf(m.stage)+'">'+m.stage+'</span>';
+const foot=(part,act)=>'<div class="row foot"><span>'+esc(part)+'</span><b>'+act+'</b></div>';
+function card(m,i){
+ const start='<button class="card" data-index="'+i+'">';
+ if(tab==='math')return start+'<div class="row">'+tag(m)+'<span class="num">'+m.year+' · MSC '+m.codes[0]+'</span></div>'+art(m.id)+'<h2>'+esc(m.name)+'</h2><p>'+esc(m.question)+'</p>'+foot(field(m.codes[0]),'看条件与用途')+'</button>';
+ if(tab==='world')return start+'<div class="row"><span class="tag s2">'+esc(m.sector)+'</span><span class="num">'+m.year+'</span></div><h2>'+esc(m.title)+'</h2><p>'+esc(m.constraint)+'</p>'+foot(m.task,'看已有做法')+'</button>';
+ const isField=group==='fields',n=data.math.filter(a=>isField?a.codes.includes(m.code):a.task===m.name).length,w=data.world.filter(a=>a.task===m.name).length;
+ return start+'<div class="tile"><span class="num">'+(isField?'MSC '+m.code:'现实任务')+'</span><h2>'+esc(m.name)+'</h2><p>'+esc(m.question)+'</p></div>'+foot(n+' 条成果'+(isField?'':' · '+w+' 条问题'),n||w?'查看收录':'补充线索')+'</button>'
+}
+function render(){
+ const isFields=tab==='fields',terms=$('query').value.trim().toLowerCase().split(/\s+/),a=$('task').value;
+ const collection=isFields?group:tab;
+ const base=data[collection].filter(m=>(!a||a===m.task)&&(!domain||m.codes.includes(domain))&&terms.every(t=>(Object.values(m).join(' ')+(m.codes?.map(field).join(' ')||'')).toLowerCase().includes(t)));
+ visible=base.filter(m=>!stage||stage===m.stage);
+ const chip=(val,label,pressed)=>'<button class="'+(pressed?'active':'')+'" aria-pressed="'+pressed+'" data-chip="'+val+'">'+label+'</button>';
+ let chips='';
+ if(tab==='math')chips=['',...data.stages].map(v=>chip(v,(v||'全部')+' '+base.filter(m=>!v||v===m.stage).length,v===stage)).join('');
+ if(isFields)chips=chip('fields','数学大类 63',group==='fields')+chip('tasks','现实任务 12',group==='tasks');
+ $('filters').hidden=tab==='world';$('filters').innerHTML=chips+'<button class="textbtn meta" onclick="explain()">收录规则</button>';
+ $('filters').querySelectorAll('[data-chip]').forEach(b=>b.onclick=()=>{if(isFields){group=b.dataset.chip;$('query').value=''}else stage=b.dataset.chip;render()});
+ const narrowed=domain||a||stage||$('query').value;
+ $('info').innerHTML=(domain?'当前分类 · '+esc(field(domain))+'　':'')+(tab==='world'?'历史报告　':'')+(narrowed||tab==='world'?'共 '+visible.length+' 条':'')+(narrowed?'<button class="textbtn" onclick="go(tab)">清空筛选</button>':'')+(isFields?group==='fields'?src('https://www.wcupa.edu/sciences-mathematics/mathematics/jMcLaughlin/documents/MSCclassifications2020hl.pdf','分类代码来源'):'任务分类为本项目编辑整理':'');
+ $('info').hidden=!$('info').innerHTML;
+ $('random').disabled=!visible.length;$('random').style.opacity=visible.length?1:.45;
+ $('list').innerHTML=visible.map(card).join('')||'<div class="empty"><h2>这个交叉点还空着。</h2><p>目录只收了一小批样本。没有搜到记录，也可能只是我们还没遇见它。</p><button class="primary" onclick="compose(null)">补一条线索</button>　<button class="btn" onclick="go(tab)">查看全部</button></div>';
+ $('list').querySelectorAll('[data-index]').forEach(b=>b.onclick=()=>detail(visible[b.dataset.index]));
+}
+function pick(){
+ const options=visible.filter(m=>m!==previous);const set=options.length?options:visible;
+ if(set.length)detail(set[Math.floor(Math.random()*set.length)])
+}
+const section=(title,body)=>'<h3>'+esc(title)+'</h3><p>'+esc(body)+'</p>';
+function openBox(name,body,meta=''){
+ $('inside').innerHTML=meta+'<h2 id="dtitle">'+esc(name)+'</h2>'+body;
+ if(!$('dialog').open)$('dialog').showModal();$('dialog').scrollTop=0;
+}
+function closeBox(){$('dialog').close()}
+let current=null;
+function detail(m,mode=tab){
+ previous=m;current=m;
+ if(mode==='fields'){
+ const f=group==='fields',n=data.math.filter(x=>f?x.codes.includes(m.code):x.task===m.name).length,w=data.world.filter(x=>x.task===m.name).length;
+ openBox(m.name,'<p>'+esc(m.question)+'</p>'+(f?'<p class="subtle">MSC '+m.code+' · 分类下的例问仅供探索。</p>':section('先核对',m.constraint)+section('可以比较',m.metric))+
+ (n||w?'':'<p>目前没有对应的条目。欢迎补一项带来源的结果或现实问题。</p>')+'<div class="buttons">'+(n?'<button class="primary" id="tomath">查看 '+n+' 条成果</button>':'')+(w?'<button class="btn" id="toworld">查看 '+w+' 个问题</button>':'')+'<button class="btn" onclick="compose(current)">补充线索</button></div>');
+ if(n)$('tomath').onclick=()=>{closeBox();go('math',f?m.code:'',f?'':m.name)};
+ if(w)$('toworld').onclick=()=>{closeBox();go('world','',m.name)};return
+ }
+ const math=mode==='math';
+ let body=math?'<div class="meta">'+esc(m.author)+' · '+m.year+'<br>'+m.codes.map(field).join(' / ')+'</div>'+section('结论说了什么',m.fact)+section('成立条件与边界',m.limit)+section(m.stage==='待举例'?'现实世界的空位':m.stage==='有设想'?'编辑设想 · 尚待验证':'已找到的证据',m.ask):
+ '<div class="meta">'+esc(m.who)+' · '+m.year+' 年历史报告</div>'+section('当时的限制',m.constraint)+section('已经试过的做法',m.baseline);
+ const t=data.tasks.find(t=>t.name===m.task);
+ body+='<div class="links">'+src(m.source,math?'数学原文':'原始报告')+(m.near?src(m.near,m.label):'')+'</div><p class="subtle">任务 · '+m.task+'　可比较 '+esc(t.metric)+'</p>';
+ const related=(math?data.world:data.math).filter(x=>x.task===m.task);
+ if(related.length)body+='<h3>同类任务，条件可能不同</h3>'+related.map((x,i)=>'<button class="topic" data-rel="'+i+'">'+esc(x.title||x.question)+'</button>').join('<br>');
+ body+='<div class="buttons"><button class="primary" onclick="compose(current)">'+(math?'我想到一个用途':'我想到一种方法')+'</button><button class="btn" onclick="compose(current,1)">补先例或纠错</button><button class="textbtn" onclick="pair(current)">试着配对</button></div>';
+ body+='<div class="buttons"><button id="exploreNet" class="btn">在关系网里探索</button></div>';
+ openBox(m.name||m.title,body,math?tag(m):'<span class="tag s2">'+esc(m.sector)+'</span>');
+ $('exploreNet').onclick=()=>{closeBox();net.focus(m.id)};
+ $('inside').querySelectorAll('[data-rel]').forEach(b=>b.onclick=()=>detail(related[b.dataset.rel],math?'world':'math'));
+}
+const draw=(items,except)=>{const candidates=items.filter(x=>x!==except);return candidates[Math.floor(Math.random()*candidates.length)]||items[0]};
+let pairMath,pairWorld;
+function pair(anchor){
+ pairMath=anchor?.codes?anchor:draw(data.math,pairMath);
+ pairWorld=anchor?.sector?anchor:draw(data.world,pairWorld);
+ const choices=(items,selected)=>items.map((v,i)=>'<option value="'+i+'" '+(v===selected?'selected':'')+'>'+esc(v.name||v.sector)+'</option>').join('');
+ openBox('它俩能搭上吗？','<p class="subtle">两边独立抽取，未评估是否适用。找出一条不成立的条件也值得记下。</p>'+
+ '<label>数学结论<select id="left">'+choices(data.math,pairMath)+'</select></label><div id="leftText"></div>'+
+ '<label>现实问题<select id="right">'+choices(data.world,pairWorld)+'</select></label><div id="rightText"></div>'+
+ '<div class="buttons"><button class="primary" onclick="compose(current)">记录想法</button><button class="btn" onclick="compose(current,2)">记录不合适的理由</button><button class="textbtn" onclick="pair()">再抽一对</button></div>');
+ function update(){
+  const m=pairMath=data.math[$('left').value],w=pairWorld=data.world[$('right').value];
+  $('leftText').innerHTML='<p>'+esc(m.fact)+'</p><p class="subtle">'+esc(m.limit)+'　'+src(m.source,'数学原文')+'</p>';
+  $('rightText').innerHTML='<p><b>'+esc(w.title)+'</b></p><p>'+esc(w.constraint)+'</p><p class="subtle">'+esc(w.baseline)+'　'+src(w.source,'历史报告')+'</p>';
+  current={name:m.name+' × '+w.sector+' · '+w.title,source:m.source+'\n'+w.source};
+ }
+ $('left').onchange=$('right').onchange=update;update()
+}
+const key='math-to-field-notes-v1';
+let notes=[],persist=true;
+try{const saved=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(saved))notes=saved}catch{persist=false}
+function counter(){$('drafts').textContent='我的草稿'+(notes.length?' · '+notes.length:'')}
+function storeNotes(){
+ try{localStorage.setItem(key,JSON.stringify(notes));persist=true}catch{persist=false}
+ counter()
+}
+function compose(m,mode=0,edit=-1){
+ const old=edit<0?{}:notes[edit],topic=old.topic||m?.name||m?.title||$('query').value||(domain?field(domain):'')||$('task').value;
+ const options=['提出用途或方法','补充已有先例','指出条件不符','登记一条数学成果','登记一个现实问题'];
+ openBox(edit<0?'写一条线索':'修改草稿','<p class="subtle">仅保存在本浏览器，不会自动提交。可导出文字与他人讨论。</p><form id="compose"><label>条目或问题<input name="topic" required maxlength="200" value="'+esc(topic)+'"></label><label>想补充什么<select name="type">'+options.map((v,i)=>'<option '+((old.type?v===old.type:i===mode)?'selected':'')+'>'+v+'</option>').join('')+'</select></label><label>有什么联系或需要纠正的地方？<textarea name="idea" rows="3" maxlength="3000" required placeholder="谁遇到了什么问题？结论里的对象对应什么？">'+esc(old.idea)+'</textarea></label><label>什么情况下行不通？<textarea name="limit" rows="2" maxlength="1100" placeholder="例如材料有厚度，模型却把它当成薄片">'+esc(old.limit)+'</textarea></label><label>论文、案例或证据链接<input name="url" type="url" pattern="https?://.+" placeholder="https://" value="'+esc(old.url)+'"></label><button class="primary">保存到我的草稿</button></form>');
+ const form=$('compose');
+ form.onsubmit=e=>{
+  e.preventDefault();
+  const n=Object.fromEntries(new FormData(form));
+  if(!n.topic.trim()||!n.idea.trim()){form.querySelector(!n.topic.trim()?'[name=topic]':'[name=idea]').focus();return}
+  n.date=new Date().toLocaleDateString('zh-CN');n.origin=old.origin||m?.source||'';
+  if(edit<0)notes.unshift(n);else notes[edit]=n;storeNotes();showNotes()
+ }
+}
+function showNotes(){
+ openBox('我的草稿','<p class="subtle">'+(persist?'草稿仅存在本浏览器，清除网站数据会丢失。':'无法使用本地存储，关闭页面前请导出。')+'</p>'+
+ (notes.length?'<div class="buttons"><button class="primary" onclick="download()">导出 Markdown</button><button class="btn" onclick="compose(null)">新增草稿</button></div>':'<p>还没有草稿。看见一条有意思的结论，可以先记下哪怕一个不合适的地方。</p><button class="btn" onclick="compose(null)">写第一条</button>')+
+ notes.map((n,i)=>'<hr style="border:0;border-top:1px solid #cad4ca;margin:22px 0"><span class="subtle">'+esc(n.type)+' · '+esc(n.date)+'</span><h3>'+esc(n.topic)+'</h3><p>'+esc(n.idea)+'</p><p>'+esc(n.limit)+'</p><p class="subtle">'+esc(n.url)+'</p><div class="buttons"><button class="btn" onclick="compose(null,0,'+i+')">编辑</button><button class="textbtn" onclick="discard('+i+')">删除</button></div>').join(''))
+}
+function discard(i){if(confirm('删除这条本地草稿？')){notes.splice(i,1);storeNotes();showNotes()}}
+function download(){
+ const s=notes.map(n=>['## '+n.topic,n.type+' · '+n.date,n.idea,n.limit?'适用边界　'+n.limit:'',n.url?'证据　'+n.url:'',n.origin?'原条目来源　'+n.origin:''].filter(Boolean).join('\n\n')).join('\n\n---\n\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['# 定理待业局 · 未核实草稿\n\n'+s],{type:'text/markdown;charset=utf-8'}));a.download='我的数学线索.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+function explain(){openBox('这里的“待业”是什么意思？','<p>定理不靠实用性证明自己的价值。这里借招聘打个比方，想看看一个领域已经证明的事，能不能帮上另一个领域的忙。</p>'+section('待举例','还没有在本目录登记可核实的数学以外案例。可能早就有人在用，只是我们还没找到。')+section('有设想','编辑提出的例子，仍需核实谁真正需要、条件是否成立。')+section('有应用研究','有人把相关数学对象用于具体任务。研究可以是模型或模拟。')+section('有采用记录','有公开材料证明机构、标准或产品曾实际采用，需注明原方法和变体的区别。')+'<p class="subtle">年份对应所引成果的出版年或预印本首发年。摘要和分类由编辑编写，图形只示意主题。公开问题来自历史报告。草稿不进入公共目录。</p><div class="links">'+src('https://www.wcupa.edu/sciences-mathematics/mathematics/jMcLaughlin/documents/MSCclassifications2020hl.pdf','MSC 2020')+src('https://miis.maths.ox.ac.uk/','产业数学报告库')+src('https://terrytao.wordpress.com/2009/10/25/applications-oriented-periodic-table/','陶哲轩的应用图谱设想')+'</div>')}
+const net=(()=>{
+const g=data.graph, N=new Map(g.nodes.map(n=>[n.id,n]));
+const ax=g.nodes.filter(n=>n.kind==='公理').map(n=>n.id);
+const colors={
+ 公理:['#ffedbd','#825108','#dd9228'],概念:['#e4eafb','#334f8b','#748bca'],
+ 结论:['#ebe5fa','#62408e','#9872c2'],工具:['#d5f1e7','#005a46','#008363'],
+ 现实:['#e4efee','#183f42','#396c70'],构想:['#fbe5d9','#9a4125','#ef784b']
+};
+const palette={'定义':'#8094ba','依赖':'#8094ba','推导':'#506abc','应用研究':'#23947d','实际采用':'#105346','构想':'#a657ac','条件不符':'#d15c37'};
+const lens=[
+ ['信号与观测','sig_enso','f_vector_space f_inner_product f_orthogonal f_projection sig_fourier sig_wavelet prime sig_audio sig_buoy sig_alma sig_enso sig_tsunami sig_mars sig_wsq'],
+ ['公理与推导','f_weighted_inner',g.nodes.filter(n=>n.id.startsWith('f_')).map(n=>n.id).join(' ')],
+ ['概率与计数','case-客流统计','f_probability f_empty_prob f_finite_add f_complement f_random_variable f_expectation w_variance w_poisson w_binomial w_normal w_pgf w_quantile case-水果分选 case-客流统计 case-航空服务'],
+ ['图与决策','w_walk','f_extensionality f_pairing f_singleton f_ordered_pair f_relation f_graph f_probability matrix spectral w_graph w_dp w_walk w_diffusion w_greedy w_local preference match case-物流选址 case-地质勘探 case-线上零售 case-铁路运营 case-生产排程 use_match'],
+ ['几何与构想','fair','convex f_euclidean_distance fair cake hat mobius torus use_archive use_fair use_mobius use_stage use_cake use_camera use_torus use_hat sig_wavelet case-水果分选'],
+ ['全网','sig_fourier','']
+];
+const noteKey='math-to-field-claims-v1';
+let notes=[],persistent=true;
+const isMath=id=>N.has(id)&&!['现实','构想'].includes(N.get(id).kind);
+const custom=m=>m&&typeof m.to==='string'&&/^local-[a-z0-9-]+$/i.test(m.to)&&typeof m.scenario==='string'&&m.scenario.trim()&&m.scenario.length<=16;
+const validNote=m=>m&&typeof m.text==='string'&&m.text.trim()&&Array.isArray(m.from)&&m.from.length&&m.from.every(isMath)&&((N.has(m.to)&&!isMath(m.to))||custom(m));
+try{const entries=JSON.parse(localStorage.getItem(noteKey)||'[]');if(Array.isArray(entries))notes=entries.filter(validNote)}catch{persistent=false}
+let edges=[],active=[],displayed=[],shown=[],selection,mode='lens',li=0,focusId='',direction='',picked=null,reason='',historyStack=[];
+const members=e=>e.from.concat(e.to);
+const title=id=>esc(N.get(id).name);
+const tag=id=>{const k=N.get(id).kind,[bg,fg]=colors[k];return `<span class="nw-pip" style="--bg:${bg};--fg:${fg}">${k}</span>`};
+const relation=e=>`<span class="nw-pill" style="--bg:${palette[e.kind]}15;--fg:${['定义','依赖'].includes(e.kind)?'#475b8b':e.kind==='应用研究'?'#006651':palette[e.kind]}">${e.local?'本机': ''}${e.kind}</span>`;
+const chip=(id,attr='data-focus')=>`<button ${attr}="${esc(id)}">${title(id)}</button>`;
+const joinNames=xs=>xs.map(title).join(' ＋ ');
+const groupName=e=>joinNames(e.from)+'　→　'+title(e.to);
+const endpoints=(nodes,es)=>[...new Set([...nodes,...es.flatMap(members)])];
+const touches=(e,id)=>e.to===id||e.from.includes(id);
+const real=e=>['应用研究','实际采用'].includes(e.kind);
+const filter=$('nw-filter'),surface=$('nw-surface'),canvas=$('nw-svg'),panel=$('nw-panel');
+let compact=false;
+const smallSignal='f_orthogonal f_projection sig_fourier sig_wavelet sig_enso sig_tsunami sig_buoy sig_mars'.split(' ');
+const portrait=()=>compact&&mode==='lens'&&li===0&&filter.value==='all';
+function refresh(){
+ for(const [id,item] of N)if(item.local)N.delete(id);
+ for(const m of notes)if(custom(m))N.set(m.to,{id:m.to,name:m.scenario,kind:'构想',local:true,text:'本机添加的场景，仅用于探索。请核对实际需求与数学前提。',source:''});
+ historyStack=historyStack.filter(id=>N.has(id));
+ if((mode==='focus'&&!N.has(focusId))||(mode==='path'&&(!N.has(start)||!N.has(finish)))){mode='lens';li=0;selection=lens[0][1]}
+ edges=[...g.edges,...notes.map((e,i)=>({from:e.from,to:e.to,text:e.text,source:'',kind:'构想',local:true,note:i}))];
+ $('nw-count').textContent=`${ax.length} 个公理起点 · ${N.size} 节点 · ${edges.length} 关系 · ${edges.filter(e=>e.from.length>1).length} 条含多个输入`;
+ $('nw-private').textContent='本机构想 '+notes.length;
+ active=edges.filter(e=>({all:true,fact:!['构想','条件不符'].includes(e.kind),proof:e.kind==='推导',observed:real(e),idea:['构想','条件不符'].includes(e.kind)})[filter.value]);
+}
+function controls(){
+ $('nw-lenses').innerHTML=lens.map(([label],i)=>`<button data-lens="${i}" aria-pressed="${mode==='lens'&&i===li}">${label}</button>`).join('');
+ $('nw-lenses').querySelectorAll('button').forEach(b=>b.onclick=()=>choose(+b.dataset.lens));
+ const discovery=document.createElement('button');
+ discovery.id='nw-cross';discovery.textContent='跨行业发现';discovery.setAttribute('aria-pressed',String(mode==='cross'));
+ discovery.onclick=crossCases;$('nw-lenses').append(discovery);
+}
+let cross=null;
+function crossCases(){
+ const usage=id=>new Set(g.edges.filter(e=>real(e)&&e.to===id).flatMap(e=>e.from).filter(x=>N.get(x).kind==='工具'));
+ const pairs=[];let same=0,both=0;
+ data.world.forEach((a,i)=>data.world.slice(i+1).forEach(b=>{
+  const right=usage(b.id),common=[...usage(a.id)].filter(x=>right.has(x));
+  if(a.task===b.task){same++;if(common.length)both++}
+  if(common.length)pairs.push({a,b,common})
+ }));
+ pairs.sort((a,b)=>b.common.length-a.common.length);
+ const m=data.world.length;
+ openBox('行业不同，方法在哪里相遇？',
+  '<p>'+m+' 份历史案例共有 '+m*(m-1)/2+' 种配对。按报告直接使用的工具比较，有 '+pairs.length+' 对共用工具。按任务标签比较，有 '+same+' 对同类。两项都符合的有 '+both+' 对。</p>'+
+  '<p class="subtle">只计样本中直接登记的工具。共用方法不保证可以照搬。点一组查看双方的具体用法和限制。</p>'+
+  pairs.map(({a,b,common},i)=>`<button class="nw-link" data-pair="${i}"><span class="nw-label">${esc(a.task)} × ${esc(b.task)}</span><strong>${title(a.id)} 与 ${title(b.id)}</strong><small>共用　${common.map(title).join('、')}</small></button>`).join(''));
+ $('inside').querySelectorAll('[data-pair]').forEach(b=>b.onclick=()=>{
+  cross=pairs[+b.dataset.pair];closeBox();mode='cross';selection=cross.common.at(-1);picked=null;filter.value='all';paint()
+ })
+}
+function activate(){
+ $('catalog').hidden=true;$('network').hidden=false;
+ document.querySelectorAll('nav button').forEach(b=>{const on=b.dataset.tab==='net';b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ if(location.hash!=='#net')history.replaceState(null,'','#net');
+ window.scrollTo(0,0);
+}
+function show(){activate();if(!selection)choose(0);else paint()}
+function choose(i){li=i;mode='lens';reason='';focusId='';filter.value='all';selection=lens[i][1];picked=null;historyStack=[];paint()}
+function walk(id,reverse,pool){
+ const used=new Set([id]),queue=[id],found=new Set();
+ for(const key of queue)for(const e of pool){
+  if(reverse?e.to!==key:!e.from.includes(key))continue;
+  found.add(e);
+  for(const next of reverse?e.from:[e.to])if(!used.has(next)){used.add(next);queue.push(next)}
+ }
+ return {used,found}
+}
+function focus(id,dir='near',reset=true){
+ if(!N.has(id))return;
+ if($('network').hidden)activate();
+ if(mode==='focus'&&focusId&&focusId!==id)historyStack.push(focusId);
+ if(reset)filter.value='all';
+ mode='focus';direction=dir;focusId=id;selection=id;picked=null;paint()
+}
+function paint(){
+ compact=surface.clientWidth<585;refresh();controls();
+ if(mode==='lens'){
+  const ids=portrait()?smallSignal:lens[li][2]?lens[li][2].split(' '):[...N.keys()];
+  displayed=active.filter(e=>members(e).every(id=>ids.includes(id)));
+  shown=endpoints(li===5&&filter.value==='all'?ids:[],displayed);
+  reason=li===5?'总览按数学关系分层。放大查看局部，或搜索任一节点。':li===1?'五个起点来自不同的公理体系。定义会引入结构，只有标为“推导”的线附有短论证。':'';
+ }else if(mode==='focus'){
+  const trail=active.filter(e=>e.kind!=='条件不符');
+  displayed=direction==='near'?active.filter(e=>touches(e,focusId)):[...walk(focusId,direction==='up',trail).found];
+  shown=endpoints([focusId],displayed);
+  reason=({near:'直接相连',up:'向上追溯',down:'向下展开'})[direction]+' · '+N.get(focusId).name+(displayed.length?'　多输入关系会保留其他参与者。':'　这个方向暂时没有符合筛选条件的连接。');
+ }else if(mode==='cross'){
+  const {a,b,common}=cross;
+  displayed=active.filter(e=>real(e)&&[a.id,b.id].includes(e.to)&&e.from.some(id=>common.includes(id)));
+  shown=endpoints([],displayed);
+  reason=a.sector+' 与 '+b.sector+'　·　共同用到 '+common.map(x=>N.get(x).name).join('、')+'。其他节点是各报告中一起出现的工具。'
+ }else if(mode==='path')computePath();
+ if(!shown.includes(selection))selection=shown[0];
+ if(picked&&!displayed.includes(picked))picked=null;
+ const msg=$('nw-message');msg.hidden=!reason;
+ msg.innerHTML=esc(reason)+(mode!=='lens'?'　<button class="textbtn" id="nw-back">返回主题</button>':'');
+ if($('nw-back'))$('nw-back').onclick=()=>choose(li);
+ $('nw-blank').hidden=shown.length>0;
+ $('nw-stats').textContent=`当前视图　${shown.length} 节点 · ${displayed.length} 关系`;
+ drawGraph();explainSelection()
+}
+function chooseNode(id){
+ if(!shown.includes(id))return focus(id);
+ selection=id;picked=null;drawStyle();explainSelection()
+}
+function chooseEdge(e){
+ if(!displayed.includes(e))focus(e.to);
+ if(!displayed.includes(e))return;
+ selection=e.to;picked=e;drawStyle();explainSelection()
+}
+function drawStyle(hover){
+ for(const el of canvas.querySelectorAll('.nw-node')){
+  const id=el.dataset.id,hot=picked?members(picked).includes(id):selection===id,c=colors[N.get(id).kind];
+  el.classList.toggle('focus',hot);
+  el.classList.toggle('fade',hover?!(id===hover||displayed.some(e=>touches(e,id)&&touches(e,hover))):!!picked&&!hot);
+  const face=el.querySelector('.face');
+  face.setAttribute('fill',hot?c[1]:'#ffffff');face.setAttribute('stroke',hot?c[1]:c[2]);
+  el.querySelectorAll('text').forEach(t=>t.setAttribute('fill',hot?'#fff':'#18342d'));
+ }
+ for(const el of canvas.querySelectorAll('.nw-edge')){
+  const e=displayed[+el.dataset.edge],hot=picked===e||(!picked&&touches(e,selection));
+  el.classList.toggle('fade',hover?!touches(e,hover):!!picked&&!hot);
+  el.querySelectorAll('.ink').forEach(path=>{path.setAttribute('stroke-width',(hot?3.2:1.9)+(e.kind==='实际采用'?.7:0));path.setAttribute('opacity',hot?1:.74)});
+ }
+}
+function explainSelection(){
+ if(!selection){panel.innerHTML='<h2>换个范围看看</h2><p>筛选只作用于当前视图。选“全网”可从完整样本重新探索。</p>';return}
+ const n=N.get(selection);
+ const near=active.filter(e=>touches(e,n.id)),related=near.filter(e=>displayed.includes(e));
+ const others=near.filter(e=>!displayed.includes(e));
+ const jump='<div class="nw-chiprow">'+['near','up','down'].map((v,i)=>`<button data-direction="${v}">${['看邻居','追溯来源','展开去向'][i]}</button>`).join('')+(historyStack.length?'<button id="nw-prev">回到上一个</button>':'')+'</div>';
+ const controls=es=>es.map(e=>`<button class="nw-link" data-claim="${edges.indexOf(e)}">${relation(e)}<strong>${groupName(e)}</strong><small>${esc(e.text)}</small></button>`).join('');
+ if(picked){
+  const e=picked;
+  panel.innerHTML=`<div class="row">${relation(e)}<button id="nw-return" class="textbtn">看目标节点</button></div>
+  <h3>${e.from.length>1?'这条记录同时涉及':'从这里出发'}</h3><div class="nw-chiprow">${e.from.map(x=>chip(x)).join('')}</div>
+  <h3>连到</h3><div class="nw-chiprow">${chip(e.to)}</div>
+  <h3>为什么相连</h3><p>${esc(e.text)}</p>
+  <div class="links">${e.source?src(e.source,'核对关系出处'):e.local?'本机未核实构想':'编辑推想，未作实证'}</div>
+  ${e.from.length>1?'<p class="nw-label">菱形将多个输入合为一条记录。各项在这条记录中一起出现，其他路线仍可能使用不同组合。</p>':''}
+  <div class="nw-chiprow"><button id="nw-draft">写下补充或纠错</button></div>`;
+  $('nw-return').onclick=()=>chooseNode(selection);
+  $('nw-draft').onclick=()=>compose({name:groupName(e).replaceAll('&amp;','&'),source:e.source},1)
+ }else{
+  panel.innerHTML=`<div class="row">${tag(n.id)}<span class="nw-label">${near.filter(e=>e.to===n.id).length} 条来路 · ${near.filter(e=>e.from.includes(n.id)).length} 条去向</span></div>
+  <h2>${esc(n.name)}</h2><p>${esc(n.text)}</p>
+  <div class="links" style="margin:10px 0">${n.source?src(n.source,'查看原始材料'):'<span class="nw-label">构想，尚待验证</span>'}${n.ref?'<button class="textbtn" id="nw-entry">查看原条目</button>':''}</div>
+  ${jump}
+  ${n.limit?'<details><summary>适用边界</summary><p>'+esc(n.limit)+'</p></details>':''}
+  ${related.length?'<h3>当前图中的联系</h3>'+controls(related):''}
+  ${others.length?'<h3>视图外的联系 · '+others.length+'</h3>'+controls(others):''}`;
+  if(n.ref)$('nw-entry').onclick=()=>{const math=data.math.find(m=>m.id===n.ref);detail(math||data.world.find(w=>w.id===n.ref),math?'math':'world')};
+  panel.querySelectorAll('[data-direction]').forEach(b=>b.onclick=()=>focus(selection,b.dataset.direction,false));
+  panel.querySelectorAll('[data-claim]').forEach(b=>b.onclick=()=>chooseEdge(edges[+b.dataset.claim]));
+  if($('nw-prev'))$('nw-prev').onclick=()=>{focusId='';focus(historyStack.pop())};
+ }
+ panel.querySelectorAll('[data-focus]').forEach(b=>b.onclick=()=>chooseNode(b.dataset.focus));panel.scrollTop=0
+}
+
+let bounds={x:0,y:0,w:100,h:100},view={...bounds},positions=new Map(),scale=1;
+const rw=154,rh=45;
+function arrange(){
+ const coords=new Map();
+ if(portrait()){
+  smallSignal.forEach((id,i)=>coords.set(id,{x:87+i%2*200,y:33+Math.floor(i/2)*103}));
+  return coords
+ }
+ if(mode==='lens'&&li===0&&filter.value==='all'){
+  const place=(id,x,y)=>coords.set(id,{x,y});
+  place('f_vector_space',90,114);place('f_inner_product',90,286);
+  place('f_orthogonal',303,158);place('f_projection',303,390);
+  place('sig_fourier',535,171);place('sig_wavelet',535,404);
+  ['prime','sig_audio','sig_buoy','sig_alma','sig_enso','sig_tsunami','sig_mars','sig_wsq'].forEach((id,i)=>place(id,804,52+63*i));
+  return coords
+ }
+ const order=new Map(shown.map(id=>[id,0]));
+ const incoming=id=>displayed.filter(e=>e.to===id).flatMap(e=>e.from);
+ const outgoing=id=>displayed.filter(e=>e.from.includes(id)).map(e=>e.to);
+ const items=shown.map(id=>({id,ins:incoming(id),outs:outgoing(id)}));
+ for(let i=0;i<shown.length;i++){
+  let changed=false;
+  for(const {id,ins} of items){
+   const d=Math.max(0,...ins.map(x=>order.get(x)+1));
+   if(d>order.get(id)){order.set(id,d);changed=true}
+  }
+  if(!changed)break;
+ }
+ const high=Math.max(0,...order.values());
+ // Minimize long stubs from shallow sources while preserving direction.
+ for(const {id,ins,outs} of items)if(!ins.length&&outs.length&&N.get(id).kind!=='公理')order.set(id,Math.max(0,Math.min(...outs.map(x=>order.get(x)))-1));
+ const cols=Array.from({length:high+1},()=>[]);
+ for(const row of items)cols[order.get(row.id)].push(row);
+ const y=new Map();
+ function sortCols(reverse){
+  const seq=reverse?[...cols].reverse():cols;
+  for(const c of seq){
+   const mean=row=>{const terms=(reverse?row.outs:row.ins).map(v=>y.get(v)).filter(v=>v!=null);return terms.length?terms.reduce((a,b)=>a+b)/terms.length:y.get(row.id)??.5};
+   c.sort((a,b)=>mean(a)-mean(b));c.forEach(({id},i)=>y.set(id,(i+.5)/c.length))
+  }
+ }
+ for(let k=0;k<5;k++){sortCols(false);sortCols(true)}
+ const maximum=Math.max(...cols.map(c=>c.length));
+ const height=Math.max(150,(maximum-1)*(shown.length>45?76:92));
+ cols.forEach((c,i)=>c.forEach(({id},j)=>coords.set(id,{x:90+i*238,y:55+height/2+(j-(c.length-1)/2)*Math.min(142,height/Math.max(c.length-1,1))})));
+ return coords
+}
+const round=n=>Math.round(n*10)/10;
+function drawGraph(){
+ positions=arrange();
+ if(!positions.size){canvas.innerHTML='';return}
+ const xs=[...positions.values()].map(p=>p.x),ys=[...positions.values()].map(p=>p.y);
+ const minx=Math.min(...xs),miny=Math.min(...ys),maxx=Math.max(...xs),maxy=Math.max(...ys);
+ bounds={x:minx-97,y:miny-44,w:maxx-minx+194,h:maxy-miny+88};
+ const reserved=new Map();
+ // Cross an intermediate column only through a gap. Incoming paths to
+ // unrelated nodes should never look as if they pass through that node.
+ function routed(aX,aY,bX,bY,i){
+  let x=aX,y=aY,d='M'+x+' '+y;
+  const bend=(u,v)=>{
+   const delta=(u-x)*.5;
+   d+=' C'+(x+delta)+' '+y+' '+(u-delta)+' '+v+' '+u+' '+v;
+   x=u;y=v
+  };
+  for(const cx of [...new Set(xs)].sort((a,b)=>a-b)){
+   if(cx<=aX||cx>=bX)continue;
+   const wanted=aY+(bY-aY)*(cx-aX)/(bX-aX);
+   const occupied=[...positions.values()].filter(p=>p.x===cx).map(p=>p.y);
+   if(!reserved.has(cx))reserved.set(cx,[]);
+   const lanes=reserved.get(cx);
+   const candidates=Array.from({length:Math.ceil((maxy-miny+76)/5)},(_,k)=>miny-36+k*5)
+    .filter(z=>occupied.every(h=>Math.abs(h-z)>=30));
+   const score=z=>Math.abs(wanted-z)+lanes.filter(k=>Math.abs(k-z)<4).length*24;
+   const level=candidates.sort((a,b)=>score(a)-score(b))[0]??miny-34;
+   lanes.push(level);bend(cx-80,level);x=cx+80;d+=' H'+x;
+  }
+  bend(bX,bY);return d
+ }
+ function edgeDrawing(e,index){
+  const end=positions.get(e.to),c=palette[e.kind],multi=e.from.length>1;
+  const mark=e.kind==='构想'?'8 6':e.kind==='条件不符'?'3 6':'none';
+  const alternatives=displayed.filter(q=>q.to===e.to);
+  const dy=(alternatives.indexOf(e)-(alternatives.length-1)/2)*Math.min(13,32/alternatives.length);
+  let x=end.x-rw/2,y=end.y+dy;
+  const pen=(d,arrow=false)=>`<path d="${d}" fill="none" stroke="transparent" stroke-width="14"/><path class="ink" d="${d}" fill="none" stroke="${c}" stroke-dasharray="${mark}" stroke-linecap="round" ${arrow?'marker-end="url(#nwArr'+Object.keys(palette).indexOf(e.kind)+')"':''}/>`;
+  let body='';
+  if(portrait()){
+   const tx=end.x+dy*2,ty=end.y-rh/2-(multi?23:2);
+   if(multi)body+=pen('M'+tx+' '+ty+' v21',true);
+   for(const input of e.from){
+    const a=positions.get(input),ay=a.y+rh/2,ax=a.x+Math.sign(tx-a.x)*16;
+    if(end.y-a.y>120){
+     const side=a.x+(a.x<180?-56:56);
+     body+=pen('M'+side+' '+ay+' C'+side+' '+(ay+28)+' '+(a.x<180?-3:377)+' '+(ay+8)+' '+(a.x<180?-3:377)+' '+(ay+65)+' S'+(a.x<180?-3:377)+' '+(ty-5)+' '+(a.x<180?6:368)+' '+(ty+25)+' L'+(a.x<180?9:365)+' '+(ty+25),true);
+    }else body+=pen('M'+ax+' '+ay+' C'+ax+' '+(ay+25)+' '+tx+' '+(ty-23)+' '+tx+' '+ty,!multi);
+   }
+   if(multi)body+='<path d="M'+tx+' '+(ty-7)+'l7 7 -7 7 -7 -7Z" fill="'+c+'" stroke="white"/>';
+  }else{
+  if(multi){
+   const dx=Math.min(40,23+alternatives.indexOf(e)*10);
+   body+=pen(`M${x-dx} ${y} H${x-3}`,true);x-=dx;
+  }
+  for(const input of e.from){
+   const a=positions.get(input);
+   if(a.x===end.x){
+    const sy=Math.sign(end.y-a.y);
+    if(multi){
+     const start=a.x-rw/2;
+     body+=pen(`M${start} ${a.y} C${start-52} ${a.y} ${x-53} ${y} ${x} ${y}`)
+    }else body+=pen(`M${a.x} ${a.y+sy*rh/2} V${end.y-sy*(rh/2+3)}`,true);
+    continue
+   }
+   const outgoing=displayed.filter(q=>q.from.includes(input)).sort((a,b)=>positions.get(a.to).y-positions.get(b.to).y);
+   const aX=a.x+rw/2,aY=a.y+(outgoing.indexOf(e)-(outgoing.length-1)/2)*Math.min(8,26/outgoing.length);
+   const bX=x-(multi?0:3);
+   body+=pen(routed(aX,aY,bX,y,index),!multi)
+  }
+  if(multi)body+=`<path d="M${x} ${y-6.5}l6.5 6.5 -6.5 6.5 -6.5 -6.5 Z" fill="${c}" stroke="white" stroke-width="1.4"/>`;
+  }
+  return `<g class="nw-edge" data-edge="${index}" role="button" tabindex="0" aria-label="${e.kind} ${groupName(e)}"><title>${e.kind} · ${groupName(e)}&#10;${esc(e.text)}</title>${body}</g>`
+ }
+ const defs='<defs>'+Object.values(palette).map((c,i)=>`<marker id="nwArr${i}" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L7 3.5L0 7Z" fill="${c}"/></marker>`).join('')+'</defs>';
+ function nodeDrawing(id){
+  const n=N.get(id),p=positions.get(id),c=colors[n.kind];
+  const length=[...n.name].length;
+  const lines=length>8?[n.name.slice(0,Math.ceil(length/2)),n.name.slice(Math.ceil(length/2))]:[n.name];
+  let glyph={公理:'M0 -7L7 6H-7Z',概念:'M0 -7L7 0L0 7L-7 0Z',工具:'M-7 0L-3.5 -6H3.5L7 0L3.5 6H-3.5Z',结论:'M-6 -6H6V6H-6Z',现实:'M-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0',构想:'M0 -9 Q1 -1 8 0Q1 1 0 9Q-1 1 -8 0Q-1 -1 0 -9'}[n.kind];
+  const font=lines.length===1?Math.min(16.5,118/length):Math.min(14.8,118/lines[0].length);
+  const labels=lines.map((s,i)=>`<text x="9" y="${(i-(lines.length-1)/2)*17.5+font*.35}" text-anchor="middle" font-weight="650" font-size="${font}">${esc(s)}</text>`).join('');
+  return `<g data-id="${esc(id)}" tabindex="0" role="button" aria-label="${n.kind} ${esc(n.name)}" class="nw-node" transform="translate(${p.x} ${p.y})"><title>${n.kind} · ${esc(n.name)}</title>
+  <rect class="face" x="-77" y="-22.5" width="154" height="45" rx="${n.kind==='现实'?22:10}" stroke-width="1.45" ${n.kind==='构想'?'stroke-dasharray="6 3"':''}/>
+  <path transform="translate(-61 0)" d="${glyph}" fill="${c[2]}" stroke="white" stroke-width=".8"/>${labels}</g>`
+ }
+ canvas.innerHTML=defs+displayed.map(edgeDrawing).join('')+[...positions.keys()].map(nodeDrawing).join('');
+ drawStyle();fit()
+}
+function setView(){canvas.setAttribute('viewBox',[view.x,view.y,view.w,view.h].map(round).join(' '))}
+function fit(){
+ const w=surface.clientWidth||900,h=surface.clientHeight||520;
+ scale=Math.min((w-10)/bounds.w,(h-68)/bounds.h,1.26);
+ view={x:bounds.x+bounds.w/2-w/scale/2,y:bounds.y+bounds.h/2-h/scale/2,w:w/scale,h:h/scale};setView()
+}
+function zoom(amount,x=.5,y=.5){
+ const factor=scale/Math.max(.055,Math.min(3.6,scale*amount));
+ view.x+=x*view.w*(1-factor);view.y+=y*view.h*(1-factor);view.w*=factor;view.h*=factor;scale/=factor;setView()
+}
+function coordinate(e){
+ const r=surface.getBoundingClientRect();return [(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height]
+}
+canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(Math.max(-.45,Math.min(.45,-e.deltaY*.0018))),...coordinate(e))},{passive:false});
+$('nw-in').onclick=()=>zoom(1.4);$('nw-out').onclick=()=>zoom(1/1.4);$('nw-fit').onclick=fit;
+new ResizeObserver(()=>{if(!$('network').hidden){if(compact!==(surface.clientWidth<585))paint();else if(positions.size)fit()}}).observe(surface);
+const fingers=new Map();let drag=false,press=null;
+const pinch=()=>{const [a,b]=[...fingers.values()];return Math.hypot(a.x-b.x,a.y-b.y)};
+canvas.onpointerdown=e=>{
+ if(e.button!==0)return;
+ fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(fingers.size===1){press={el:e.target.closest('.nw-node,.nw-edge'),x:e.clientX,y:e.clientY};drag=false}else drag=true;
+ canvas.setPointerCapture(e.pointerId)
+};
+canvas.onpointermove=e=>{
+ const last=fingers.get(e.pointerId);
+ if(!last){const el=e.target.closest('.nw-node');if(el)drawStyle(el.dataset.id);else drawStyle();return}
+ const gap=fingers.size===2?pinch():0;
+ fingers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(gap>1&&fingers.size===2){const [a,b]=[...fingers.values()];zoom(pinch()/gap,...coordinate({clientX:(a.x+b.x)/2,clientY:(a.y+b.y)/2}));return}
+ if(press&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>4)drag=true;
+ if(drag){view.x-=(e.clientX-last.x)/scale;view.y-=(e.clientY-last.y)/scale;setView()}
+};
+function selectElement(el){
+ if(!el)return;
+ if(el.dataset.id)chooseNode(el.dataset.id);else chooseEdge(displayed[+el.dataset.edge]);
+ if(window.innerWidth<981)panel.scrollIntoView({block:'nearest'})
+}
+canvas.onpointerup=e=>{
+ fingers.delete(e.pointerId);if(!fingers.size&&!drag&&press)selectElement(press.el);
+ if(!fingers.size)press=null
+};
+canvas.onpointercancel=e=>{fingers.delete(e.pointerId);drag=true;press=null};
+canvas.onpointerleave=()=>drawStyle();
+canvas.onkeydown=e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();selectElement(e.target.closest('.nw-edge,.nw-node'))}};
+
+const search=$('nw-search'),matches=$('nw-results');
+function searchNodes(){
+ const words=search.value.trim().toLowerCase().split(/\s+/);
+ const rows=[...N.values()].map(n=>({n,score:words.reduce((v,w)=>v+(n.name.toLowerCase().includes(w)?2:0),0)})).filter(({n})=>words.every(w=>([n.name,n.text,n.kind,...(n.tags||[])].join(' ')).toLowerCase().includes(w))).sort((a,b)=>b.score-a.score);
+ matches.innerHTML=rows.map(({n})=>`<button data-pick="${esc(n.id)}">${tag(n.id)} ${title(n.id)}</button>`).join('')||'<p style="padding:10px">当前样本里没有找到。</p>';
+ matches.hidden=false;
+ matches.querySelectorAll('button').forEach(b=>b.onclick=()=>{focus(b.dataset.pick);search.value='';matches.hidden=true})
+}
+search.oninput=searchNodes;search.onfocus=searchNodes;
+search.onkeydown=e=>{if(e.isComposing)return;if(e.key==='Escape')matches.hidden=true;if(e.key==='Enter')matches.querySelector('button')?.click();if(e.key==='ArrowDown'){e.preventDefault();matches.querySelector('button')?.focus()}};
+document.addEventListener('click',e=>{if(!e.target.closest('.nw-search'))matches.hidden=true});
+matches.addEventListener('focusout',e=>{if(!e.relatedTarget?.closest('.nw-search'))matches.hidden=true});
+$('nw-reset').onclick=()=>{filter.value='all';paint()};
+filter.onchange=()=>{picked=null;paint()};
+function options(nodes,initial){
+ return Object.keys(colors).map(k=>{
+  const items=nodes.filter(n=>n.kind===k);
+  return items.length?`<optgroup label="${k}">${items.map(n=>`<option value="${esc(n.id)}" ${initial===n.id?'selected':''}>${title(n.id)}</option>`).join('')}</optgroup>`:''
+ }).join('')
+}
+let start='f_vector_space',finish='sig_mars';
+function showRoutes(a,b){mode='path';start=a;finish=b;selection=b;picked=null;filter.value='all';paint()}
+$('nw-trace').onclick=()=>{
+ const a=mode==='path'?start:isMath(selection)?selection:'f_vector_space',b=mode==='path'?finish:isMath(selection)?'sig_mars':selection;
+ openBox('找两点的联系',`<p>沿箭头找已收录的路线。如果两端没有直接的上下游关系，再找最近的共同来源。条件不符的线不参与寻路。</p>
+ <label>第一点<select id="nw-a">${options([...N.values()],a)}</select></label>
+ <label>第二点<select id="nw-b">${options([...N.values()],b)}</select></label>
+ <button class="primary" id="nw-connect">查找联系</button>
+ <h3>也可以从这些例子开始</h3><div class="nw-chiprow"><button data-demo="f_vector_space sig_mars">向量空间与火星照片</button>
+ <button data-demo="sig_enso sig_tsunami">厄尔尼诺与海啸</button><button data-demo="case-线上零售 case-地质勘探">零售推荐与岩芯分析</button>
+ <button data-demo="f_probability case-客流统计">概率公理与客流统计</button></div>`);
+ $('nw-connect').onclick=()=>{const x=$('nw-a').value,y=$('nw-b').value;closeBox();showRoutes(x,y)};
+ $('inside').querySelectorAll('[data-demo]').forEach(b=>b.onclick=()=>{closeBox();showRoutes(...b.dataset.demo.split(' '))})
+};
+function computePath(){
+ const pool=active.filter(e=>e.kind!=='条件不符');
+ const route=(a,b)=>{
+  const forward=walk(a,false,pool),back=walk(b,true,pool);
+  return [...forward.found].filter(e=>back.found.has(e))
+ };
+ const result=new Set();
+ let label='',ids=[];
+ if(start===finish)label='两次选中了同一个节点。';
+ else{
+  const f=route(start,finish),r=route(finish,start);
+  if(f.length||r.length){
+   (f.length?f:r).forEach(e=>result.add(e));
+   label=(f.length?'顺向联系':'反向联系')+' · '+(f.length?[start,finish]:[finish,start]).map(id=>N.get(id).name).join(' → ');
+  }else{
+   const a=walk(start,true,pool).used,b=walk(finish,true,pool).used;
+   const common=[...a].filter(x=>b.has(x));
+   ids=common.filter(x=>!common.some(y=>x!==y&&walk(y,true,pool).used.has(x)));
+   for(const c of ids)for(const dest of [start,finish])route(c,dest).forEach(e=>result.add(e));
+   label=ids.length?'最近的共同上游 · '+ids.map(x=>N.get(x).name).join('、'):'当前样本和筛选下没有查到路线或共同上游。这不表示两者无关。';
+  }
+ }
+ displayed=[...result];shown=endpoints([start,finish,...ids],displayed);
+ reason=label+(displayed.length?'　图中保留各步的共同输入。沿线可读到哪些方法被用到，不能据此认定一端必然推出另一端。':'')
+}
+function persist(){
+ try{localStorage.setItem(noteKey,JSON.stringify(notes));persistent=true}catch{persistent=false}
+ refresh()
+}
+function writeNote(){
+ const n=N.get(selection),isTarget=n&&!isMath(selection),dest=isTarget?selection:'';
+ const choices=g.nodes.filter(x=>isMath(x.id)).sort((a,b)=>Number(b.id===selection)-Number(a.id===selection));
+ openBox('把构想接到网上',`<p class="subtle">可同时选几项数学输入。本机新增的关系用虚线显示，不进入公开证据。</p>
+ <form id="nw-form"><h3>用到了哪些数学？</h3>
+ <input id="nw-filterfrom" type="search" placeholder="筛选数学节点" aria-label="筛选输入节点" style="width:100%">
+ <div class="nw-many">${choices.map(x=>`<label><input type="checkbox" name="inputs" value="${esc(x.id)}" ${selection===x.id?'checked':''}>${title(x.id)}</label>`).join('')}</div>
+ <div id="nw-summary" class="subtle"></div>
+ <label>想用在哪个场景？<select name="dest"><option value="">自建一个新场景</option>${options([...N.values()].filter(x=>!isMath(x.id)),dest)}</select></label>
+ <label id="nw-custom">新场景名称<input name="scenario" maxlength="16" placeholder="例如，多人舞台灯光同步"></label>
+ <label>怎么用，哪一步可能不成立？<textarea name="note" rows="3" required maxlength="1500" placeholder="例如，分别用哪种方法处理哪个困难，如何与现有方法比较。"></textarea></label>
+ <p id="nw-error" role="alert"></p><button class="primary">保存并在图上查看</button></form>`);
+ const form=$('nw-form'),inputs=()=>new FormData(form).getAll('inputs');
+ function selected(){const ids=inputs();$('nw-summary').innerHTML=ids.length?'已选　'+joinNames(ids):'至少选一项数学输入。';$('nw-custom').hidden=!!form.elements.dest.value}
+ form.onchange=selected;selected();
+ $('nw-filterfrom').oninput=e=>form.querySelectorAll('.nw-many label').forEach(l=>l.hidden=!l.textContent.toLowerCase().includes(e.target.value.trim().toLowerCase()));
+ form.onsubmit=e=>{
+  e.preventDefault();const values=new FormData(form);
+  const entry={from:inputs(),to:values.get('dest'),text:values.get('note').trim()};
+  if(!entry.to){
+   entry.scenario=values.get('scenario').trim();entry.to='local-'+crypto.randomUUID();
+   if(!entry.scenario){$('nw-error').textContent='请写下新场景的名称。';return}
+  }else if(N.get(entry.to).local)entry.scenario=N.get(entry.to).name;
+  if(!validNote(entry)){$('nw-error').textContent='请选择至少一项数学输入，并补上具体想法。';return}
+  notes.push(entry);persist();closeBox();focus(entry.to);chooseEdge(edges.at(-1));
+  if(!persistent)reason='本浏览器无法保存本地数据，请在离开前导出。';
+  if(!persistent){$('nw-message').textContent=reason;$('nw-message').hidden=false}
+ }
+}
+$('nw-create').onclick=writeNote;
+function myNotes(){
+ openBox('本机的构想',`<p class="subtle">${persistent?'只保存在这个浏览器。清理本地数据可能导致丢失。':'本地存储不可用。关闭前请导出。'}普通文字草稿在“我的草稿”中。</p>`+
+ (notes.length?notes.map((e,i)=>`<h3>${groupName(e)}</h3><p>${esc(e.text)}</p><div class="nw-chiprow"><button data-note="${i}">在图中定位</button><button data-remove="${i}">删除</button></div>`).join(''):'<p>还没有本机构想。</p>')+
+ '<div class="buttons"><button class="primary" id="nw-new">添加构想</button><button class="btn" id="nw-save">导出含构想的关系数据</button></div>');
+ $('nw-new').onclick=writeNote;$('nw-save').onclick=saveGraph;
+ $('inside').querySelectorAll('[data-note]').forEach(b=>b.onclick=()=>{const i=+b.dataset.note;closeBox();focus(notes[i].to);chooseEdge(edges.find(e=>e.note===i))});
+ $('inside').querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('删除这条本机构想？')){notes.splice(+b.dataset.remove,1);persist();picked=null;paint();myNotes()}})
+}
+$('nw-private').onclick=myNotes;
+function saveGraph(){
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({nodes:[...N.values()],edges},null,2)],{type:'application/json;charset=utf-8'}));
+ a.download='数学关系网'+(notes.length?'_含本机构想':'')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+$('nw-json').onclick=saveGraph;
+$('nw-help').onclick=()=>openBox('一条线能说明什么？',
+ section('从多个起点读','本图选了集合论中的配对、外延，以及概率、实向量空间、度量的公理或公理组。还有经典逻辑和代数 K 理论两处暂未向前展开。五项起点无法单独推出整张网。')+
+ section('数学联系','定义说明如何构造对象。推导附有在给定背景下的短论证。依赖只记录一个工具、证明或模型用了什么，可能还需要其他条件。')+
+ section('菱形表示合用','多条线在菱形汇合时，输入属于同一条记录。多条线分别到达同一节点时，它们是独立登记的用法，可能互补，也可能是替代方案。')+
+ section('现实证据','应用研究来自论文或报告，实际采用来自有记录的设备、软件、机构或标准。紫色虚线是构想，橙色点线指出前提不合。图中的距离和位置只为阅读服务。')+
+ section('路线与边界','每个主题只显示部分节点。找两点联系会遍历全网，保留沿途其他输入。最近共同上游按有向依赖偏序选取，排除有更近共同后继的祖先。结果只表示目录的结构联系。')+
+ section('样本不能证明普遍规律','这里刻意选了有用和暂未找到用途的样本。不能据此估计一条新定理将来获用的概率。'));
+return {show,focus}
+})();
+
+function visitTab(){
+ const name=location.hash.slice(1);
+ go(['math','world','fields'].includes(name)?name:'net');
+}
+counter();visitTab();
+window.addEventListener('hashchange',visitTab);
+</script>
+</html>
