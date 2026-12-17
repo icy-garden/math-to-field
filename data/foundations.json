@@ -1,0 +1,361 @@
+{
+  "nodes": [
+    {
+      "id": "f_extensionality",
+      "name": "外延公理",
+      "kind": "公理",
+      "text": "两个集合只要元素完全相同，就是同一个集合。",
+      "source": "https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=1"
+    },
+    {
+      "id": "f_pairing",
+      "name": "配对公理",
+      "kind": "公理",
+      "text": "给定集合 a、b，存在一个恰好以 a 和 b 为元素的集合 {a,b}。允许 a=b，这里采用强形式。",
+      "source": "https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"
+    },
+    {
+      "id": "f_singleton",
+      "name": "单元素集的存在与唯一性",
+      "kind": "结论",
+      "text": "给定任意集合 a，恰好存在一个只含 a 的集合，记作 {a}。",
+      "source": "https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"
+    },
+    {
+      "id": "f_ordered_pair",
+      "name": "有序对",
+      "kind": "概念",
+      "text": "用 (a,b)={{a},{a,b}} 记录先后次序。两个有序对相等，当且仅当它们的第一项、第二项分别相等。",
+      "source": "https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"
+    },
+    {
+      "id": "f_relation",
+      "name": "二元关系",
+      "kind": "概念",
+      "text": "给定集合 A、B，从 A 到 B 的二元关系 R 是笛卡尔积 A×B 的一个子集。(a,b)∈R 表示 a 与 b 满足这个关系。",
+      "source": "https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=1"
+    },
+    {
+      "id": "f_graph",
+      "name": "有向图",
+      "kind": "概念",
+      "text": "顶点集为 V，边集 E⊆V×V。(u,v)∈E 表示有一条从 u 指向 v 的边。这里允许自环，同方向的相同边只记一次。",
+      "source": "https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=2"
+    },
+    {
+      "id": "f_probability",
+      "name": "概率三公理",
+      "kind": "公理",
+      "text": "在样本空间 Ω 的事件族（σ 代数）上，概率 P 非负，P(Ω)=1。对两两互斥的事件序列，P(⋃ᵢ Aᵢ)=∑ᵢ P(Aᵢ)。",
+      "source": "https://www.randomservices.org/random/prob/Probability.html"
+    },
+    {
+      "id": "f_empty_prob",
+      "name": "空事件的概率",
+      "kind": "结论",
+      "text": "不可能发生的事件概率为零，即 P(∅)=0。",
+      "source": "https://www.probabilitycourse.com/chapter1/1_3_3_finding_probabilities.php"
+    },
+    {
+      "id": "f_finite_add",
+      "name": "有限可加性",
+      "kind": "结论",
+      "text": "有限个两两互斥的事件，至少一个发生的概率等于各自概率之和。",
+      "source": "https://www.probabilitycourse.com/chapter1/1_3_2_probability.php"
+    },
+    {
+      "id": "f_complement",
+      "name": "补事件公式",
+      "kind": "结论",
+      "text": "事件 A 不发生的概率是 P(Ω∖A)=1−P(A)。",
+      "source": "https://www.randomservices.org/random/prob/Probability.html"
+    },
+    {
+      "id": "f_random_variable",
+      "name": "实值随机变量",
+      "kind": "概念",
+      "text": "用函数 X 给每个实验结果赋一个实数。对任意实数 t，满足 X≤t 的结果要组成一个可以计算概率的事件。",
+      "source": "https://www.randomservices.org/random/foundations/Spaces.html"
+    },
+    {
+      "id": "f_expectation",
+      "name": "有限取值的期望",
+      "kind": "概念",
+      "text": "若 X 只取有限个值，它的期望为 E[X]=∑ₓ x·P(X=x)。每个不同的取值只算一次。",
+      "source": "https://www.randomservices.org/random/expect/Properties.html"
+    },
+    {
+      "id": "f_linearity",
+      "name": "期望的线性性",
+      "kind": "结论",
+      "text": "同一概率空间内的有限取值随机变量 X、Y 和实数 a、b 满足 E[aX+bY]=aE[X]+bE[Y]，无需独立。",
+      "source": "https://www.probabilitycourse.com/chapter5/5_1_4_functions_two_variables.php"
+    },
+    {
+      "id": "f_vector_space",
+      "name": "实向量空间公理",
+      "kind": "公理",
+      "text": "向量加法满足交换律、结合律，有零向量和加法逆元。实数乘向量满足 1v=v、a(bv)=(ab)v、a(u+v)=au+av、(a+b)v=av+bv。",
+      "source": "https://linear.axler.net/LADR4e.pdf#page=26"
+    },
+    {
+      "id": "f_inner_product",
+      "name": "实内积",
+      "kind": "概念",
+      "text": "在实向量空间上给每对向量赋一个实数 ⟨u,v⟩。它关于两个变量分别线性，交换变量值不变，且 v≠0 时 ⟨v,v⟩>0。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=4"
+    },
+    {
+      "id": "f_orthogonal",
+      "name": "向量正交",
+      "kind": "概念",
+      "text": "如果 ⟨u,v⟩=0，就称 u 与 v 正交，记作 u⊥v。零向量和任何向量都正交。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=7"
+    },
+    {
+      "id": "f_norm",
+      "name": "内积诱导的范数",
+      "kind": "概念",
+      "text": "由内积定义向量长度 ‖v‖=√⟨v,v⟩。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=6"
+    },
+    {
+      "id": "f_projection",
+      "name": "直线正交投影公式",
+      "kind": "结论",
+      "text": "给定 v≠0，在 v 张成的直线上，唯一使 u−p 与 v 正交的点是 p=(⟨u,v⟩/⟨v,v⟩)v。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=9"
+    },
+    {
+      "id": "f_pythagoras",
+      "name": "勾股恒等式",
+      "kind": "结论",
+      "text": "若向量 u 与 v 正交，则 ‖u+v‖²=‖u‖²+‖v‖²。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=8"
+    },
+    {
+      "id": "f_cauchy",
+      "name": "柯西–施瓦茨不等式",
+      "kind": "结论",
+      "text": "内积的绝对值不超过两个向量长度的乘积，即 |⟨u,v⟩|≤‖u‖·‖v‖。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=10"
+    },
+    {
+      "id": "f_weighted_inner",
+      "name": "概率加权内积",
+      "kind": "结论",
+      "text": "设样本空间有限，每个单点都是事件且概率 pᵢ>0。实值随机变量可视作向量，此时 ⟨X,Y⟩=E[XY]=∑ᵢ pᵢXᵢYᵢ 是内积。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=4"
+    },
+    {
+      "id": "f_metric",
+      "name": "度量公理",
+      "kind": "公理",
+      "text": "距离 d(x,y) 是非负实数，只在 x=y 时为零且 d(x,x)=0。它满足对称性 d(x,y)=d(y,x) 和三角不等式 d(x,z)≤d(x,y)+d(y,z)。",
+      "source": "https://pages.uoregon.edu/adding/courses/431/431notes.pdf#page=3"
+    },
+    {
+      "id": "f_reverse_triangle",
+      "name": "反三角不等式",
+      "kind": "结论",
+      "text": "任取三点都有 |d(x,z)−d(y,z)|≤d(x,y)。两点到同一参照点的距离差，给出两点距离的下界。",
+      "source": "https://pages.uoregon.edu/adding/courses/431/431notes.pdf#page=11"
+    },
+    {
+      "id": "f_euclidean_distance",
+      "name": "内积诱导的距离",
+      "kind": "结论",
+      "text": "在实内积空间中，d(x,y)=‖x−y‖ 满足度量公理。在实坐标空间取通常的点积，就得到欧氏距离。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=11"
+    }
+  ],
+  "edges": [
+    {
+      "from": [
+        "f_pairing",
+        "f_extensionality"
+      ],
+      "to": "f_singleton",
+      "kind": "推导",
+      "text": "对 a 和 a 使用配对公理，所得集合只含 a。任何两个这样的集合元素完全相同，由外延公理知它们相等。",
+      "source": "https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"
+    },
+    {
+      "from": [
+        "f_singleton",
+        "f_pairing",
+        "f_extensionality"
+      ],
+      "to": "f_ordered_pair",
+      "kind": "定义",
+      "text": "先取 {a} 和 {a,b}，再把这两个集合配成一对。外延公理保证每次配对所得的集合唯一。",
+      "source": "https://spot.colorado.edu/~szendrei/ST_S21/lec-axioms.pdf#page=4"
+    },
+    {
+      "from": [
+        "f_ordered_pair"
+      ],
+      "to": "f_relation",
+      "kind": "定义",
+      "text": "在通常的集合论中，给定 A×B 后，选出满足条件的有序对组成 R。构造整个笛卡尔积还需其他集合论公理。",
+      "source": "https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=1"
+    },
+    {
+      "from": [
+        "f_relation"
+      ],
+      "to": "f_graph",
+      "kind": "定义",
+      "text": "把关系的两端都取为顶点集 V，把每个成立的有序对画成一支箭头。保留 V，才能记录没有任何连边的顶点。",
+      "source": "https://people.cs.vt.edu/~irchen/4004/pdf/discreteMath/chapt61.pdf#page=2"
+    },
+    {
+      "from": [
+        "f_probability"
+      ],
+      "to": "f_empty_prob",
+      "kind": "推导",
+      "text": "Ω、∅、∅、… 两两互斥，且并集为 Ω。可列可加性给出 1=1+P(∅)+P(∅)+…，由非负性知 P(∅)=0。",
+      "source": "https://www.probabilitycourse.com/chapter1/1_3_3_finding_probabilities.php"
+    },
+    {
+      "from": [
+        "f_probability",
+        "f_empty_prob"
+      ],
+      "to": "f_finite_add",
+      "kind": "推导",
+      "text": "在有限列两两互斥的事件后不断补入空事件，再用可列可加性。并集不变，新增项的概率全为零。",
+      "source": "https://www.probabilitycourse.com/chapter1/1_3_2_probability.php"
+    },
+    {
+      "from": [
+        "f_probability",
+        "f_finite_add"
+      ],
+      "to": "f_complement",
+      "kind": "推导",
+      "text": "A 与 Ω∖A 互斥且并集为 Ω。因此 P(A)+P(Ω∖A)=P(Ω)=1，移项即得。",
+      "source": "https://www.randomservices.org/random/prob/Probability.html"
+    },
+    {
+      "from": [
+        "f_probability"
+      ],
+      "to": "f_random_variable",
+      "kind": "依赖",
+      "text": "概率空间指定哪些结果集合算作事件。随机变量的可测性要求每个阈值对应的集合 {ω∈Ω | X(ω)≤t} 都是事件。",
+      "source": "https://www.randomservices.org/random/foundations/Spaces.html"
+    },
+    {
+      "from": [
+        "f_random_variable",
+        "f_probability"
+      ],
+      "to": "f_expectation",
+      "kind": "定义",
+      "text": "随机变量提供各个可能取值，概率给事件 {X=x} 赋权。把每个值乘以相应的权重后相加。",
+      "source": "https://www.randomservices.org/random/expect/Properties.html"
+    },
+    {
+      "from": [
+        "f_finite_add",
+        "f_expectation"
+      ],
+      "to": "f_linearity",
+      "kind": "推导",
+      "text": "把样本空间按 (X,Y)=(x,y) 分成互斥的块，令 p(x,y) 为各块的概率。则 E[aX+bY]=∑ₓ∑ᵧ(ax+by)p(x,y)，拆开后按 x 和 y 分别合并，有限可加性给出 aE[X]+bE[Y]。",
+      "source": "https://www.probabilitycourse.com/chapter5/5_1_4_functions_two_variables.php"
+    },
+    {
+      "from": [
+        "f_vector_space"
+      ],
+      "to": "f_inner_product",
+      "kind": "定义",
+      "text": "在实向量空间上另选一个对称、正定的双线性函数。向量加法和数乘使我们能说明它在哪些运算下保持线性。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=4"
+    },
+    {
+      "from": [
+        "f_inner_product"
+      ],
+      "to": "f_orthogonal",
+      "kind": "定义",
+      "text": "以两个向量的内积是否为零，给出判断正交的条件。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=7"
+    },
+    {
+      "from": [
+        "f_inner_product"
+      ],
+      "to": "f_norm",
+      "kind": "定义",
+      "text": "把向量与自身做内积，再取非负平方根。正定性和线性性保证根号下非负，且只有零向量长度为零。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=6"
+    },
+    {
+      "from": [
+        "f_inner_product",
+        "f_orthogonal"
+      ],
+      "to": "f_projection",
+      "kind": "推导",
+      "text": "直线上的点可写成 p=tv。正交条件给出 0=⟨u−tv,v⟩=⟨u,v⟩−t⟨v,v⟩，因 ⟨v,v⟩>0，解出的 t 唯一。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=9"
+    },
+    {
+      "from": [
+        "f_inner_product",
+        "f_norm",
+        "f_orthogonal"
+      ],
+      "to": "f_pythagoras",
+      "kind": "推导",
+      "text": "展开 ‖u+v‖²=⟨u+v,u+v⟩=‖u‖²+2⟨u,v⟩+‖v‖²。正交时中间项消失。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=8"
+    },
+    {
+      "from": [
+        "f_projection",
+        "f_pythagoras",
+        "f_norm"
+      ],
+      "to": "f_cauchy",
+      "kind": "推导",
+      "text": "v=0 时两边都是零，否则将 u 写成投影 p 与正交余量 u−p 之和。勾股恒等式给出 ‖u‖²≥‖p‖²=⟨u,v⟩²/‖v‖²，乘以 ‖v‖² 再开方。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=10"
+    },
+    {
+      "from": [
+        "f_expectation",
+        "f_linearity",
+        "f_inner_product"
+      ],
+      "to": "f_weighted_inner",
+      "kind": "推导",
+      "text": "实数乘法可交换，期望具有线性性，所以 E[XY] 对称且对两个变量分别线性。每个 pᵢ 都为正，只要 X 有一个分量非零，就有 E[X²]=∑ᵢ pᵢXᵢ²>0。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=4"
+    },
+    {
+      "from": [
+        "f_metric"
+      ],
+      "to": "f_reverse_triangle",
+      "kind": "推导",
+      "text": "由三角不等式得 d(x,z)−d(y,z)≤d(x,y)。交换 x 和 y 并利用对称性，得到另一方向的不等式。",
+      "source": "https://pages.uoregon.edu/adding/courses/431/431notes.pdf#page=11"
+    },
+    {
+      "from": [
+        "f_metric",
+        "f_norm",
+        "f_cauchy"
+      ],
+      "to": "f_euclidean_distance",
+      "kind": "推导",
+      "text": "内积的正定性和 ‖−u‖=‖u‖ 给出非负性、零距离条件和对称性。取 u=x−y、v=y−z，展开并用柯西–施瓦茨不等式得 ‖u+v‖²≤(‖u‖+‖v‖)²，开方即为三角不等式。",
+      "source": "https://linear.axler.net/InnerProduct.pdf#page=11"
+    }
+  ]
+}

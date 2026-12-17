@@ -1,0 +1,369 @@
+{
+  "nodes": [
+    {
+      "id": "w_threshold",
+      "name": "阈值划分",
+      "kind": "工具",
+      "text": "把测量值或综合得分与一条或多条分界线比较，按它落入的区间做决定。",
+      "source": "https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=1"
+    },
+    {
+      "id": "w_variance",
+      "name": "方差",
+      "kind": "工具",
+      "text": "衡量一组数偏离平均值的程度。把每个偏差平方再取平均，较大的偏差会更显眼。",
+      "source": "https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=2"
+    },
+    {
+      "id": "w_mip",
+      "name": "混合整数规划",
+      "kind": "工具",
+      "text": "把选不选、排第几等整数决策和时间、数量等连续决策放进同一个有约束的优化模型。",
+      "source": "https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=8"
+    },
+    {
+      "id": "w_greedy",
+      "name": "贪心算法",
+      "kind": "工具",
+      "text": "每一步按当前规则选一个看起来最有利的可行选项。通常很快，但未必得到整体最优解。",
+      "source": "https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=7"
+    },
+    {
+      "id": "w_local",
+      "name": "局部搜索",
+      "kind": "工具",
+      "text": "从可行方案出发，只做小范围改动，例如交换两道工序。反复寻找能改善目标的邻近方案。",
+      "source": "https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=15"
+    },
+    {
+      "id": "w_poisson",
+      "name": "泊松分布",
+      "kind": "工具",
+      "text": "描述固定时段内的非负整数计数。模型由平均次数 λ 决定，方差也等于 λ。",
+      "source": "https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"
+    },
+    {
+      "id": "w_binomial",
+      "name": "二项分布",
+      "kind": "工具",
+      "text": "把成功概率相同、彼此独立的重复试验中成功的次数看成一个随机数。",
+      "source": "https://miis.maths.ox.ac.uk/84/1/water.pdf#page=15"
+    },
+    {
+      "id": "w_normal",
+      "name": "正态分布",
+      "kind": "工具",
+      "text": "用均值确定钟形曲线的中心，用标准差描述宽度。适合近似某些由许多小因素叠加形成的量。",
+      "source": "https://miis.maths.ox.ac.uk/84/1/water.pdf#page=10"
+    },
+    {
+      "id": "w_pgf",
+      "name": "概率生成函数",
+      "kind": "工具",
+      "text": "把每个计数 k 的概率放在幂级数里 x 的 k 次项前。独立计数相加时，对应的函数相乘。",
+      "source": "https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"
+    },
+    {
+      "id": "w_gaussder",
+      "name": "高斯二阶导数滤波",
+      "kind": "工具",
+      "text": "用高斯函数平滑图像，再看亮度沿指定方向弯曲得有多明显。平滑尺度会影响检测到的细节大小。",
+      "source": "https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"
+    },
+    {
+      "id": "w_gabor",
+      "name": "Gabor 变换",
+      "kind": "工具",
+      "text": "用一个随位置移动的高斯窗口做局部傅里叶分析，同时得到振荡出现在哪里、频率有多高。",
+      "source": "https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"
+    },
+    {
+      "id": "w_ar",
+      "name": "自回归模型",
+      "kind": "工具",
+      "text": "把同一个量过去几期的数值按权重组合，预测它接下来的数值。",
+      "source": "https://miis.maths.ox.ac.uk/miis/729/index.html"
+    },
+    {
+      "id": "w_neural",
+      "name": "人工神经网络",
+      "kind": "工具",
+      "text": "用相连的计算单元对输入做加权组合和变换，再从样本中学习各条连接的权重。",
+      "source": "https://miis.maths.ox.ac.uk/miis/729/index.html"
+    },
+    {
+      "id": "w_buckling",
+      "name": "欧拉屈曲模型",
+      "kind": "工具",
+      "text": "把细长部件受压后从平直变为弯曲的现象写成方程，分析长度、抗弯刚度和端点约束何时会让它失稳。",
+      "source": "https://miis.maths.ox.ac.uk/288/1/mainbeer3.pdf#page=14"
+    },
+    {
+      "id": "w_dp",
+      "name": "动态规划",
+      "kind": "工具",
+      "text": "把连续决策拆成若干阶段。到达同一状态的不同路径只保留有用的最优记录，供后续阶段复用。",
+      "source": "https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=1"
+    },
+    {
+      "id": "w_graph",
+      "name": "图模型",
+      "kind": "工具",
+      "text": "用点表示对象，用边表示联系。边上还可以记录距离、强度或成本。",
+      "source": "https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=12"
+    },
+    {
+      "id": "w_walk",
+      "name": "随机游走",
+      "kind": "工具",
+      "text": "从当前位置按给定概率走向相邻节点。也可以直接计算经过若干步后概率会分布在哪里。",
+      "source": "https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=9"
+    },
+    {
+      "id": "w_quantile",
+      "name": "分位数",
+      "kind": "工具",
+      "text": "给定概率 p，找出累计概率第一次达到或超过 p 的数值，用它表达需要覆盖到哪一档需求。",
+      "source": "https://miis.maths.ox.ac.uk/84/1/water.pdf#page=5"
+    },
+    {
+      "id": "w_genetic",
+      "name": "遗传算法",
+      "kind": "工具",
+      "text": "同时保留多套候选方案，用评分筛选，再组合、随机修改其中的部分决策，逐代寻找更好的方案。",
+      "source": "https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=3"
+    },
+    {
+      "id": "w_diffusion",
+      "name": "扩散映射",
+      "kind": "工具",
+      "text": "比较从不同点出发、随机走若干步后的分布，再用转移矩阵的少量特征向量给每个点生成低维坐标。",
+      "source": "https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=10"
+    },
+    {
+      "id": "w_wavelet",
+      "name": "小波近似",
+      "kind": "工具",
+      "text": "把曲线分解成粗略轮廓和不同尺度的局部细节，保留部分系数来近似原曲线。",
+      "source": "https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=12"
+    },
+    {
+      "id": "w_ode",
+      "name": "常微分方程",
+      "kind": "工具",
+      "text": "用一个自变量及未知函数对它的导数描述变化。配合初始值或边界条件，可以求运动轨迹或弯曲形状。",
+      "source": "https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf#page=9"
+    }
+  ],
+  "edges": [
+    {
+      "from": [
+        "w_threshold"
+      ],
+      "to": "case-水果分选",
+      "kind": "应用研究",
+      "text": "按重量分界线决定水果进入哪个出口。报告在不记住以前分流结果的简化情形下，按来果重量分布调整分界线。",
+      "source": "https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=1"
+    },
+    {
+      "from": [
+        "w_variance"
+      ],
+      "to": "case-水果分选",
+      "kind": "应用研究",
+      "text": "另一套方法利用先前分流信息估计重量波动，给每箱平均果重留余量。报告还试过配对选果，额外信息的收益尚未充分量化。",
+      "source": "https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf#page=2"
+    },
+    {
+      "from": [
+        "w_mip"
+      ],
+      "to": "case-生产排程",
+      "kind": "应用研究",
+      "text": "用二元变量记录工序和机器的安排，用连续变量记录完工和延期时间，把前后顺序与换产用时写入约束。",
+      "source": "https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=12"
+    },
+    {
+      "from": [
+        "w_greedy",
+        "w_local"
+      ],
+      "to": "case-生产排程",
+      "kind": "应用研究",
+      "text": "先按优先级把每道工序交给排序靠前的可用机器，再交换不违反先后约束的工序，尝试减少换产时间或空档。",
+      "source": "https://miis.maths.ox.ac.uk/739/1/problem-3-optimization-of-production-planning.pdf#page=14"
+    },
+    {
+      "from": [
+        "w_poisson",
+        "w_binomial",
+        "w_pgf"
+      ],
+      "to": "case-客流统计",
+      "kind": "应用研究",
+      "text": "假设真实客流服从泊松分布，每人独立地以固定概率被漏数。用生成函数推出，单人观测的均值只反映真实均值与记对概率的乘积，不能单独确定漏数率。",
+      "source": "https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=27"
+    },
+    {
+      "from": [
+        "w_normal",
+        "w_variance"
+      ],
+      "to": "case-客流统计",
+      "kind": "应用研究",
+      "text": "另一条路线把人工和机器误差近似为均值为零、可能相关的正态变量，分析两种计数之差的波动。真实计数是离散的，近似需要检验。",
+      "source": "https://miis.maths.ox.ac.uk/miis/755/1/esgi-crowdvision-draft-v1.pdf#page=31"
+    },
+    {
+      "from": [
+        "w_gaussder",
+        "w_threshold"
+      ],
+      "to": "case-钢材质检",
+      "kind": "应用研究",
+      "text": "用高斯二阶导数提取波纹强度，另测尾端长度。报告在这两个特征构成的平面上画一条直线，对样本进行分类。",
+      "source": "https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=8"
+    },
+    {
+      "from": [
+        "w_gabor"
+      ],
+      "to": "case-钢材质检",
+      "kind": "应用研究",
+      "text": "作为另一种波纹检测办法，沿图像竖向寻找局部高频成分。报告比较了两种检测办法，最终分类试验采用高斯导数。",
+      "source": "https://miis.maths.ox.ac.uk/miis/661/1/p2.pdf#page=6"
+    },
+    {
+      "from": [
+        "w_ar"
+      ],
+      "to": "case-海上风电",
+      "kind": "应用研究",
+      "text": "用已有风速记录中的时间关联做短时预测。研究组按不同提前时长，把预测风速与现场实测值比较。",
+      "source": "https://miis.maths.ox.ac.uk/miis/729/index.html"
+    },
+    {
+      "from": [
+        "w_neural"
+      ],
+      "to": "case-海上风电",
+      "kind": "应用研究",
+      "text": "研究组也测试了神经网络预测风速的能力。该报告比较的是风速预测，不能直接推算发电量的误差。",
+      "source": "https://miis.maths.ox.ac.uk/miis/729/index.html"
+    },
+    {
+      "from": [
+        "w_buckling",
+        "w_ode"
+      ],
+      "to": "case-饮料包装",
+      "kind": "应用研究",
+      "text": "把两条胶之间的纸片近似成受压细杆，用两端贴在瓶面的边界条件解弯曲方程，估计胶条相隔多远容易起皱。",
+      "source": "https://miis.maths.ox.ac.uk/288/1/mainbeer3.pdf#page=14"
+    },
+    {
+      "from": [
+        "w_greedy"
+      ],
+      "to": "case-铁路运营",
+      "kind": "应用研究",
+      "text": "从出发需求往回安排，按当前可用的停放股道和车组情况逐步匹配，优先寻找能快速执行的方案。",
+      "source": "https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=7"
+    },
+    {
+      "from": [
+        "w_dp"
+      ],
+      "to": "case-铁路运营",
+      "kind": "应用研究",
+      "text": "报告另给出动态规划精确算法，把到发匹配与临时停放的决策结合起来，目标是减少调车动作。",
+      "source": "https://miis.maths.ox.ac.uk/264/2/ns-report.pdf#page=1"
+    },
+    {
+      "from": [
+        "w_graph",
+        "w_walk"
+      ],
+      "to": "case-线上零售",
+      "kind": "应用研究",
+      "text": "顾客与商品构成二分图。把购物篮中的分数从商品均分给买过它的人，再分回商品，相当于走两步。相似度可以提前算好。",
+      "source": "https://miis.maths.ox.ac.uk/242/1/Unilever_OvercomingDataSparsity.pdf#page=8"
+    },
+    {
+      "from": [
+        "w_quantile"
+      ],
+      "to": "case-航空服务",
+      "kind": "应用研究",
+      "text": "先用历史记录拟合用水量分布，再找出能达到目标供水概率的最低装水档位。这一路线不预设固定的分布形状。",
+      "source": "https://miis.maths.ox.ac.uk/84/1/water.pdf#page=7"
+    },
+    {
+      "from": [
+        "w_normal",
+        "w_quantile"
+      ],
+      "to": "case-航空服务",
+      "kind": "应用研究",
+      "text": "另一种模型用正态分布近似全机用水量，按乘客人数估计分布参数，再由服务概率确定应装多少水。",
+      "source": "https://miis.maths.ox.ac.uk/84/1/water.pdf#page=10"
+    },
+    {
+      "from": [
+        "w_binomial",
+        "w_quantile"
+      ],
+      "to": "case-航空服务",
+      "kind": "应用研究",
+      "text": "第三种模型把每位乘客的用水量简化为高低两档。按高用水人数的二项分布，寻找能达到服务概率的最低水位。",
+      "source": "https://miis.maths.ox.ac.uk/84/1/water.pdf#page=15"
+    },
+    {
+      "from": [
+        "w_genetic"
+      ],
+      "to": "case-物流选址",
+      "kind": "应用研究",
+      "text": "把仓库、中转点等候选安排编码，比较总成本，再筛选和组合方案。报告讨论了这种搜索不能保证最优的限制。",
+      "source": "https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=3"
+    },
+    {
+      "from": [
+        "w_graph"
+      ],
+      "to": "case-物流选址",
+      "kind": "应用研究",
+      "text": "另一份子报告把地区画成点、道路距离记在边上。先选仓库并按最近仓库划区，再在各区寻找中转点。",
+      "source": "https://miis.maths.ox.ac.uk/640/1/infora_all.pdf#page=12"
+    },
+    {
+      "from": [
+        "w_graph",
+        "w_walk",
+        "w_diffusion"
+      ],
+      "to": "case-地质勘探",
+      "kind": "应用研究",
+      "text": "用光谱相似度连接样本，转成随机游走概率。报告把数据映射到 20 维后再做聚类，并指出构造相似度矩阵的成本较高。",
+      "source": "https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=11"
+    },
+    {
+      "from": [
+        "w_wavelet"
+      ],
+      "to": "case-地质勘探",
+      "kind": "应用研究",
+      "text": "另一条路线逐个像素分解光谱，用少量近似系数代替整条曲线。报告还指出，直接拿小波平滑会干扰原先的特征提取。",
+      "source": "https://miis.maths.ox.ac.uk/287/1/Investigation1.pdf#page=12"
+    },
+    {
+      "from": [
+        "w_ode"
+      ],
+      "to": "case-体育科研",
+      "kind": "应用研究",
+      "text": "把重力、空气阻力和旋转引起的马格努斯力写入运动方程，比较不同初始条件下的轨迹，研究球路突然改变的可能原因。",
+      "source": "https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf#page=9"
+    }
+  ]
+}

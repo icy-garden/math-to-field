@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "sig_fourier",
+      "name": "傅里叶分析",
+      "kind": "工具",
+      "text": "把声音、波浪或图像拆成不同频率的波，测出各自的强弱和相位。反过来，也可以从这些信息重建信号。",
+      "source": "https://www.mathworks.com/help/wavelet/gs/from-fourier-analysis-to-wavelet-analysis.html"
+    },
+    {
+      "id": "sig_wavelet",
+      "name": "小波分析",
+      "kind": "工具",
+      "text": "把一小段波伸缩、移动，和信号的各个局部比较。这样既能找到短促的变化，也能看清缓慢的起伏。",
+      "source": "https://www.mathworks.com/help/wavelet/gs/from-fourier-analysis-to-wavelet-analysis.html"
+    },
+    {
+      "id": "sig_audio",
+      "name": "录音频谱",
+      "kind": "现实",
+      "text": "一段录音里混着许多声音。音频编辑器怎样找出其中最突出的几个频率？",
+      "source": "https://manual.audacityteam.org/man/plot_spectrum.html"
+    },
+    {
+      "id": "sig_buoy",
+      "name": "浮标测浪",
+      "kind": "现实",
+      "text": "浮标传感器记下的是自身的上下运动。海洋观测站要据此估算有效波高和主导波周期。",
+      "source": "https://www.ndbc.noaa.gov/faq/wave.shtml"
+    },
+    {
+      "id": "sig_alma",
+      "name": "射电望远镜成像",
+      "kind": "现实",
+      "text": "阿塔卡马大型毫米波与亚毫米波阵列（ALMA）的多副天线共同观测一片天空。怎样把天线对的测量结果合成一幅图？",
+      "source": "https://almascience.nrao.edu/proposing/about-alma/alma-basics"
+    },
+    {
+      "id": "sig_mars",
+      "name": "火星照片回传",
+      "kind": "现实",
+      "text": "火星车传回地球的数据量有限。怎样在发回更多照片和保留单张照片的细节之间取舍？",
+      "source": "https://tda.jpl.nasa.gov/progress_report/42-156/156I.pdf"
+    },
+    {
+      "id": "sig_wsq",
+      "name": "指纹图像交换",
+      "kind": "现实",
+      "text": "不同设备之间交换每英寸 500 像素的 8 位灰度指纹图时，接收方需要能解开不同厂商压缩的图像。",
+      "source": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-289.pdf#page=4"
+    },
+    {
+      "id": "sig_enso",
+      "name": "厄尔尼诺强弱变化",
+      "kind": "现实",
+      "text": "在一百多年的热带太平洋海温记录中，哪些周期的起伏最突出？这些起伏在哪些年代更强？",
+      "source": "https://psl.noaa.gov/people/gilbert.p.compo/Torrence_compo1998.pdf"
+    },
+    {
+      "id": "sig_tsunami",
+      "name": "两次海啸的叠加",
+      "kind": "现实",
+      "text": "2021 年克马德克群岛附近两次地震相隔约两小时。第二次海啸到达时，第一次引起的海面振荡还在吗？",
+      "source": "https://nhess.copernicus.org/articles/22/1073/2022/"
+    }
+  ],
+  "edges": [
+    {
+      "from": ["sig_fourier"],
+      "to": "sig_audio",
+      "kind": "实际采用",
+      "text": "Audacity 把选中的录音分段，分别做快速傅里叶变换，再把结果取平均。频谱上的峰值显示突出的频率。",
+      "source": "https://manual.audacityteam.org/man/plot_spectrum.html"
+    },
+    {
+      "from": ["sig_fourier"],
+      "to": "sig_buoy",
+      "kind": "实际采用",
+      "text": "美国国家数据浮标中心的浮标在海上做快速傅里叶变换，校正浮标自身响应和电子噪声后，按频率估算波浪能量。",
+      "source": "https://www.ndbc.noaa.gov/faq/wave.shtml"
+    },
+    {
+      "from": ["sig_fourier"],
+      "to": "sig_alma",
+      "kind": "实际采用",
+      "text": "ALMA 的天线对采集天空亮度在不同空间频率上的信息。成像软件用傅里叶逆变换生成初步图像，再处理采样不完整带来的影响。",
+      "source": "https://almascience.nrao.edu/proposing/about-alma/alma-basics"
+    },
+    {
+      "from": ["sig_wavelet"],
+      "to": "sig_mars",
+      "kind": "实际采用",
+      "text": "据 NASA 喷气推进实验室的早期报告，勇气号和机遇号用小波压缩软件 ICER 处理了大部分照片，可按回传数据量的上限调整压缩程度。",
+      "source": "https://tda.jpl.nasa.gov/progress_report/42-156/156I.pdf"
+    },
+    {
+      "from": ["sig_wavelet"],
+      "to": "sig_wsq",
+      "kind": "实际采用",
+      "text": "美国国家标准与技术研究院的报告记录，小波标量量化（WSQ）是每英寸 500 像素指纹图像的有损压缩标准。这里的小波用于图像压缩。",
+      "source": "https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.500-289.pdf#page=4"
+    },
+    {
+      "from": ["sig_fourier"],
+      "to": "sig_enso",
+      "kind": "应用研究",
+      "text": "Torrence 和 Compo 对 Niño 3 区海表温度序列计算傅里叶功率谱，发现 2 至 8 年周期的波动突出。图 3 展示整段记录的频谱。",
+      "source": "https://psl.noaa.gov/people/gilbert.p.compo/Torrence_compo1998.pdf#page=6"
+    },
+    {
+      "from": ["sig_wavelet"],
+      "to": "sig_enso",
+      "kind": "应用研究",
+      "text": "研究者用小波追踪同一频段随时间的变化。海温记录在 1880 至 1920 年及 1960 至 1990 年间的波动比中间几十年更强。",
+      "source": "https://psl.noaa.gov/people/gilbert.p.compo/Torrence_compo1998.pdf"
+    },
+    {
+      "from": ["sig_fourier"],
+      "to": "sig_tsunami",
+      "kind": "应用研究",
+      "text": "研究者分析验潮站记录，发现两次海啸的能量主要集中在不同的周期范围。第一次为 5 至 17 分钟，第二次为 8 至 32 分钟。",
+      "source": "https://nhess.copernicus.org/articles/22/1073/2022/"
+    },
+    {
+      "from": ["sig_wavelet"],
+      "to": "sig_tsunami",
+      "kind": "应用研究",
+      "text": "研究者用小波分析了 7 个验潮站的记录。在新西兰东角站，第二次海啸到达后，长短两种周期的振荡又共存了数小时。",
+      "source": "https://nhess.copernicus.org/articles/22/1073/2022/"
+    }
+  ]
+}

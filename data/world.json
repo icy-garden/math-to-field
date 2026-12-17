@@ -1,0 +1,122 @@
+[
+  {
+    "sector": "水果分选",
+    "title": "水果到达第一个出口前，怎么决定该进哪一箱？",
+    "who": "Compac Sorting Equipment",
+    "year": 2004,
+    "constraint": "每箱有固定个数、最低重量和欠重容差。决策只有几秒，机器还不完全知道之前哪些水果进了哪箱。",
+    "task": "匹配分配",
+    "source": "https://miis.maths.ox.ac.uk/miis/45/3/misg2004sorting_efs.pdf",
+    "baseline": "机器原先按固定重量分界线分流。报告按来果重量分布优化分界线，并用模拟比较。"
+  },
+  {
+    "sector": "生产排程",
+    "title": "订单优先级不一样，怎么在十分钟内排好各台机器的活？",
+    "who": "PRIMAVERA BSS",
+    "year": 2016,
+    "constraint": "同一道工序可以选不同机器，换产准备时间还取决于前后顺序。算法要能适应家具、纺织等不同工厂。",
+    "task": "排序调度",
+    "source": "https://miis.maths.ox.ac.uk/739/index.html",
+    "baseline": "建立两种数学模型，另用启发式方法先排出可行方案，再逐步改进，供求解器继续优化。"
+  },
+  {
+    "sector": "客流统计",
+    "title": "人工复核也会数错，怎么判断自动客流统计有多准？",
+    "who": "CrowdVision",
+    "year": 2018,
+    "constraint": "行人互相遮挡，鱼眼镜头也让画面变形。即使反复看录像，人工计数也不能直接当作真实人数。",
+    "task": "比较评估",
+    "source": "https://miis.maths.ox.ac.uk/miis/755/",
+    "baseline": "分析遮挡和镜头畸变，给人工计数误差建立统计模型，再在简化假设下比较人与机器的准确度。"
+  },
+  {
+    "sector": "钢材质检",
+    "title": "只看灰度照片，能看出钢带尾端被轧变形了吗？",
+    "who": "Tata Steel",
+    "year": 2012,
+    "constraint": "钢带尾端可能既有细小波纹，又出现整体变尖。两类变化要从同一张二维图像中辨认。",
+    "task": "检测异常",
+    "source": "https://miis.maths.ox.ac.uk/miis/661/index.html",
+    "baseline": "分别用高斯二阶导数和 Gabor 变换检测波纹，再结合尾端偏离矩形的程度对样本分类。"
+  },
+  {
+    "sector": "海上风电",
+    "title": "天气预报加上风场实测，能把短时风速预报做得多准？",
+    "who": "英国布里斯托 ESGI 91 研究组",
+    "year": 2013,
+    "constraint": "要把数值天气预报与风场现场观测结合起来，还要分别核对不同提前时长的预报表现。",
+    "task": "预测变化",
+    "source": "https://miis.maths.ox.ac.uk/miis/729/index.html",
+    "baseline": "测试自回归、数据同化和神经网络等方法，用现场实测风速比较预报结果。"
+  },
+  {
+    "sector": "饮料包装",
+    "title": "瓶贴的胶条怎么排，纸才不易起皱又容易揭下？",
+    "who": "South African Breweries",
+    "year": 2008,
+    "constraint": "起皱可能发生在贴标时，也可能源于纸张受潮后沿不同方向膨胀。胶条间距还影响揭标。",
+    "task": "设计构造",
+    "source": "https://miis.maths.ox.ac.uk/288/index.html",
+    "baseline": "分析贴标速度、胶条间距与纸纤维方向，报告提出让胶条垂直于纸纤维。"
+  },
+  {
+    "sector": "铁路运营",
+    "title": "到站车厢该接哪趟出发列车，才能少挪几次车？",
+    "who": "荷兰铁路 Nederlandse Spoorwegen",
+    "year": 2008,
+    "constraint": "列车到发时刻已确定，部分车组需临时停放。既要分配到发车组，也要排出完成分配的调车动作。",
+    "task": "匹配分配",
+    "source": "https://miis.maths.ox.ac.uk/miis/264/index.html",
+    "baseline": "给出贪心近似办法和基于动态规划的精确求解法，都可以加入实际调车规则。"
+  },
+  {
+    "sector": "线上零售",
+    "title": "很少有人买的商品，怎样也能出现在实时推荐里？",
+    "who": "Unilever UK",
+    "year": 2008,
+    "constraint": "在报告数据里，约八成商品只占两成购买记录。排序要结合顾客和当前购物篮，还要排除已选商品。",
+    "task": "排序调度",
+    "source": "https://miis.maths.ox.ac.uk/242/index.html",
+    "baseline": "利用顾客与商品组成的二分网络，离线计算相似度矩阵，在线为各商品打分。"
+  },
+  {
+    "sector": "航空服务",
+    "title": "用水记录粗到只能读出八分之一箱，航班该装多少水？",
+    "who": "荷兰皇家航空 KLM",
+    "year": 2005,
+    "constraint": "有些宽体飞机的八分之一箱约为 200 升。目标是在达到供水充足的预定概率下，少带多余的水以减少油耗。",
+    "task": "预测变化",
+    "source": "https://miis.maths.ox.ac.uk/miis/84/index.html",
+    "baseline": "比较不预设分布形状的拟合、正态分布和二项分布三种用水量模型，并进行了数值验证。"
+  },
+  {
+    "sector": "物流选址",
+    "title": "仓库和货物直接换车的中转点建在哪儿，总配送成本更低？",
+    "who": "Infora Research Group",
+    "year": 2014,
+    "constraint": "需要把生产商与分销商之间的库存和运输一起计算，选址会同时改变两类成本。",
+    "task": "布局覆盖",
+    "source": "https://miis.maths.ox.ac.uk/miis/640/index.html",
+    "baseline": "建立联合优化模型，探索用遗传算法和图论中的网络方法选择站点。"
+  },
+  {
+    "sector": "地质勘探",
+    "title": "一块岩芯拍出很多波段的图像，怎么压缩后再分析？",
+    "who": "南非 MISGSA 研究组",
+    "year": 2008,
+    "constraint": "研究对象是 AngloGold Ashanti 提供的真实岩芯高光谱图像。需要把大量波段的信息变成便于计算的特征。",
+    "task": "压缩传输",
+    "source": "https://miis.maths.ox.ac.uk/287/index.html",
+    "baseline": "在岩芯数据上研究了特征提取、扩散映射非线性降维和小波近似。"
+  },
+  {
+    "sector": "体育科研",
+    "title": "高速旋转的足球为什么有时会突然拐弯？",
+    "who": "土耳其卡拉代尼兹技术大学数学系",
+    "year": 2010,
+    "constraint": "当时的模型假设靠近球面的空气随球旋转。模型能说明一般弯曲，却难解释短时间内的轨迹突变。",
+    "task": "预测变化",
+    "source": "https://miis.maths.ox.ac.uk/497/1/soccerballson.pdf",
+    "baseline": "已有模型由球体两侧气流速度差推算压强差，再用马格努斯力描述侧向偏转。"
+  }
+]
