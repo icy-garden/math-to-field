@@ -42,8 +42,11 @@ const films = require('../videos/index.json');
       assert.equal(await shown(),n);
       const t = await p('video').evaluate(v=>v.paused && v.currentTime);
       assert.ok(t>=start && t<f.lines[n][0]);
-      await p('#continue').click();
+      assert.equal(await p('video').evaluate(v=>v.controls),false);
+      if(f===films[0])await p('#continue').click();
+      else await p('video').click();
       await p('#prompt').waitFor({state:'hidden'});
+      assert.equal(await p('video').evaluate(v=>v.controls),true);
       await page.waitForFunction(t=>document.querySelector('video').currentTime>t,f.lines[n][0]);
       assert.equal(await p('#prompt').isVisible(),false);
     }

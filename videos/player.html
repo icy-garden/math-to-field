@@ -26,6 +26,7 @@ h3{padding:14px 16px 7px;color:var(--muted);font-size:13px;font-weight:600;margi
 #lines button[hidden],#prompt[hidden]{display:none}
 #toggle{font-size:14px;color:var(--green);background:white;padding:4px 12px}
 #prompt{display:flex;align-items:center;flex-wrap:wrap;gap:12px;background:#fff0cc;padding:12px 16px;border-radius:10px;margin:12px 0}
+video:not([controls]){cursor:pointer}
 #prompt b{font-size:17px;flex:1;min-width:190px}
 #continue{background:var(--ink);color:white;white-space:nowrap}
 label{cursor:pointer;display:flex;align-items:center;gap:6px}
@@ -38,7 +39,7 @@ label{cursor:pointer;display:flex;align-items:center;gap:6px}
 <section>
 <p id="desc"></p><h1></h1>
 <video id="screen" controls playsinline preload="metadata" aria-label="中文讲解视频"></video>
-<div id="prompt" hidden><b id="question"></b><button id="continue">想好了，继续播放 →</button></div>
+<div id="prompt" hidden aria-live="polite"><b id="question"></b><button id="continue">想好了，继续播放 →</button></div>
 <nav><button id="again">重听这句</button><button id="back">退 10 秒</button>
 <select id="speed" aria-label="播放速度"><option value=".75">0.75 倍</option><option value="1" selected>正常速度</option><option value="1.25">1.25 倍</option><option value="1.5">1.5 倍</option></select>
 <label><input id="hold" type="checkbox">提问时暂停</label><button id="next">下一集 →</button></nav>
@@ -60,6 +61,7 @@ function transcript(){
   $('toggle').setAttribute('aria-expanded',String(all));
 }
 function dismiss(){
+  film.controls=true;
   $('prompt').hidden=true;
   $('question').textContent='';
 }
@@ -71,7 +73,16 @@ function predict(){
   film.pause();
   $('question').textContent=f.lines[cur][1];
   $('prompt').hidden=false;
+  // Keep native controls away from the diagram while it is frozen.
+  // Fullscreen video still needs its own controls to resume playback.
+  if(!document.fullscreenElement&&!film.webkitDisplayingFullscreen)film.controls=false;
 }
+film.onclick=()=>{if(!film.controls)film.play().catch(()=>{film.controls=true})};
+film.onkeydown=e=>{
+  if(!film.controls&&(e.key===' '||e.key==='Enter')){
+    e.preventDefault();film.play().catch(()=>{film.controls=true});
+  }
+};
 $('toggle').onclick=()=>{all=!all;transcript()};
 $('continue').onclick=()=>film.play().catch(()=>{});
 film.onplay=dismiss;
