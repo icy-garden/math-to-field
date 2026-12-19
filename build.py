@@ -59,6 +59,8 @@ def markdown(data):
     lines = [
         "# 定理待业局 · 数学与现实分类清单",
         "",
+        "[▶ 看中文讲解](videos/mp4/catalog.mp4?raw=true)　·　[全部视频](videos/README.md)",
+        "",
         "![展板可以切开平分，五个苹果如果必须保留整颗就无法按数量平分。](research/catalog.svg)",
         "",
         "2026-12-17　｜　63 个数学大类　·　12 类现实任务　·　"
@@ -88,6 +90,7 @@ def markdown(data):
     for m in math:
         ref = f" · [{m['label']}]({m['near']})" if m["near"] else ""
         lines += ["", f"### {m['name']}　·　{m['stage']}", "",
+                  f"[▶ 看中文讲解](videos/mp4/{m['id']}.mp4?raw=true)", "",
                   f"![{m['question']} {m['fact']}](illustrations/plates/{m['id']}.svg)", "",
                   f"**{m['question']}** {m['fact']}", "", f"**适用边界**　{m['limit']}", "",
                   f"**用途线索**　{m['ask']}", "",
@@ -121,7 +124,8 @@ def deductions(graph):
         if len(lines) > 2:
             lines.extend([f"## {node['name']}", ""])
         alt = node["text"].replace("[", "［").replace("]", "］")
-        lines += [f"![{alt}](../illustrations/plates/{key}.svg)", "",
+        lines += [f"[▶ 看中文讲解](../videos/mp4/{key}.mp4?raw=true)", "",
+                  f"![{alt}](../illustrations/plates/{key}.svg)", "",
                   f"**{node['name']}**　{node['text']}", ""]
         for edge in graph["edges"]:
             if edge["to"] == key and edge["kind"] == "推导":

@@ -1,5 +1,7 @@
 # Math to Field · 数学能解决什么？
 
+[▶ 看中文讲解](videos/mp4/overview.mp4?raw=true)　·　[全部视频](videos/README.md)
+
 ![同样的两份清单能对应 300 或 372 盏灯。换种问法读头从 3 个变成 45 个。单车少放 26 辆的方案换周后只够用 3 天。](research/overview.svg)
 
 [路灯到底有多少](research/coverage/README.md)　·　[转盘为什么要装 45 个读头](research/identifiability/README.md)　·　[单车为什么不够用](research/bike-menus/README.md)
@@ -11,6 +13,8 @@ Math to Field is a research graph and a collection of reproducible experiments. 
 [研究日志](research/README.md) · [数学成果图解](分类清单.md#从具体结论出发) · [基础结论图解](notes/基础结论.md) · [数学与现实分类](分类清单.md) · [关系数据](data/network.json) · [贡献与复核](CONTRIBUTING.md) · [需求与已有工作](notes/需求与先例.md)
 
 ## 同样是二选一，为什么成本相差 15 倍？
+
+[▶ 看中文讲解](videos/mp4/identifiability.mp4?raw=true)　·　[全部视频](videos/README.md)
 
 ![同一个转盘，判断前后半圈只在两处换色，3 个读头就够。判断奇偶每一格都换色，要装 45 个。](research/identifiability/intro.svg)
 
@@ -47,7 +51,7 @@ python -X utf8 verify.py
 python -X utf8 obsidian.py ../math-to-field-vault
 ```
 
-第一条命令检查开篇图解、数据、笔记链接、研究索引与实验。第二条把笔记和图解一同导出到新文件夹。用 Obsidian 打开该目录，从「00 从这里开始」进入。图解可以离线查看，已有文件夹不会被覆盖。多前提关系有单独的笔记，研究也有独立的证据边界。
+第一条命令检查开篇图解、数据、笔记链接、研究索引与实验。第二条把笔记、讲解视频和图解一同导出到新文件夹。用 Obsidian 打开该目录，从「00 从这里开始」进入。图解可以离线查看，已有文件夹不会被覆盖。多前提关系有单独的笔记，研究也有独立的证据边界。
 
 [原有离线浏览器](site/dist/index.html)下载后可直接打开。它只是数据的一种阅读方式。草稿和自建连线只保存在本机。
 

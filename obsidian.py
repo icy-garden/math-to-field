@@ -175,6 +175,19 @@ def _render(graph, research):
         "不同关系分开记录，方向以笔记正文为准。\n\n"
         "“应用研究”有公开研究记录，“实际采用”另有使用记录。“构想”仍待验证。"
         "“条件不符”指出直接套用的障碍。数学反例有单独的陈述和来源。本仓库研究的结果和假设单独列出。"])
+    # Portable embedded lessons. Keep the original diagram as a quick reference.
+    def video_link(match):
+        embedded, prefix, diagram = match.groups()
+        source = figures[diagram]
+        key = source.parent.name if source.stem == "intro" else source.stem
+        movie = f"视频/{key}.mp4"
+        figures[movie] = ROOT / "videos" / "mp4" / (key + ".mp4")
+        video = f"{embedded}[中文讲解视频]({prefix}{movie})"
+        return (video + "\n\n" + match[0]) if embedded else (match[0] + " · " + video)
+
+    pattern = r"(!?)\[[^\]\n]+\]\(((?:\.\./)?)(图解/[^)\n]+\.svg)\)"
+    for key, body in pages.items():
+        pages[key] = re.sub(pattern, video_link, body)
     return pages, figures
 
 
@@ -192,6 +205,7 @@ def export(destination):
     attachments = {name: source.read_bytes() for name, source in figures.items()}
     target.mkdir(parents=True, exist_ok=False)
     (target / "图解").mkdir()
+    (target / "视频").mkdir()
     for name, data in attachments.items():
         with (target / name).open("xb") as out:
             out.write(data)

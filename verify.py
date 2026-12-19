@@ -9,6 +9,7 @@ from xml.etree import ElementTree
 import build
 import figures
 import obsidian
+from videos import playlist
 
 ROOT = Path(__file__).resolve().parent
 
@@ -24,13 +25,15 @@ def run(*args):
 
 
 def opening_diagrams():
-    """The first block after each title must be an accessible local illustration."""
+    """A film and its local illustration precede the body of every lesson."""
     folder = ROOT / "research"
     docs = [ROOT / "README.md", ROOT / "分类清单.md", *(ROOT / "notes").glob("*.md"),
             *folder.rglob("*.md")]
     for doc in docs:
         body = doc.read_text(encoding="utf-8-sig")
-        first = re.match(r"# [^\n]+\n\s*!\[([^\]\n]+)\]\(([^)\s]+\.svg)\)", body)
+        film = re.match(r"# [^\n]+\n\s*\[▶ 看中文讲解\]\(([^)\s]+\.mp4)\?raw=true\)[^\n]*\n\s*", body)
+        check(film, f"{doc}: 标题下需要中文视频")
+        first = re.match(r"!\[([^\]\n]+)\]\(([^)\s]+\.svg)\)", body[film.end():])
         check(first and re.search(r"[\u4e00-\u9fff]", first[1]), f"{doc}: 标题下需要中文图解")
         if doc.is_relative_to(folder):
             if doc == folder / "README.md":
@@ -42,6 +45,10 @@ def opening_diagrams():
             check(first[2] == expected, f"{doc}: 首图应为 {expected}")
         path = (doc.parent / first[2]).resolve()
         check(path.is_relative_to(ROOT) and path.is_file(), f"{doc}: 首图不可用 {first[2]}")
+        video = (doc.parent / film[1]).resolve()
+        key = path.parent.name if path.stem == "intro" else path.stem
+        check(video == ROOT / "videos" / "mp4" / (key + ".mp4") and video.is_file(),
+              f"{doc}: 查找匹配的视频 {key}")
         svg = ElementTree.parse(path).getroot()
         check(svg.tag == "{http://www.w3.org/2000/svg}svg" and svg.get("viewBox")
               and svg.findtext("{*}title"), f"{path}: SVG 需要画幅和标题")
@@ -50,6 +57,7 @@ def opening_diagrams():
 
 def repository():
     build.build(check=True)
+    playlist.build(check=True)
     opening_diagrams()
     figures.build(check=True)
     graph = json.loads((ROOT / "data/network.json").read_text(encoding="utf-8"))
@@ -69,11 +77,12 @@ def repository():
         doc = directory / study["id"] / "README.md"
         check(doc.is_file() and doc.stat().st_size, f"Missing study {doc}")
     for doc in [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "分类清单.md",
+                ROOT / "videos/README.md",
                 *(ROOT / "notes").glob("*.md"), *directory.rglob("*.md")]:
         for target in re.findall(r'\]\(([^)\s]+)\)', doc.read_text(encoding="utf-8")):
             if target.startswith(("https://", "http://", "#")):
                 continue
-            path = (doc.parent / target.split("#")[0]).resolve()
+            path = (doc.parent / target.split("#")[0].removesuffix("?raw=true")).resolve()
             check(path.is_relative_to(ROOT) and path.exists(), f"{doc}: bad link to {target}")
     print(f"{len(pages)} linked notes, {len(studies)} registered studies.", flush=True)
     return studies

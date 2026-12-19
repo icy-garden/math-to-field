@@ -68,7 +68,16 @@ class ObsidianChecks(unittest.TestCase):
                 matches = list(re.finditer(r"(!?)\[([^\]\n]*)\]\(([^)\s]+\.svg)\)", text))
                 self.assertEqual(len(matches), len(diagrams), key)
                 self.assertEqual(matches[0][1], "!")
-                self.assertRegex(text[:matches[0].start()], r"\n# [^\n]+\n\n\Z")
+                movies = list(re.finditer(r"(!?)\[中文讲解视频\]\(([^)]+\.mp4)\)", text))
+                self.assertEqual(len(movies), len(diagrams))
+                self.assertEqual(movies[0][1], "!")
+                self.assertRegex(text[:movies[0].start()], r"\n# [^\n]+\n\n\Z")
+                for movie, image in zip(movies, diagrams):
+                    video = (note.parent / movie[2]).resolve()
+                    self.assertTrue(video.is_relative_to(target))
+                    name = image.parent.name if image.stem == "intro" else image.stem
+                    self.assertEqual(video.name, name + ".mp4")
+                    self.assertEqual(video.stat().st_size, (obsidian.ROOT / "videos/mp4" / video.name).stat().st_size)
                 for match, image in zip(matches, diagrams):
                     self.assertRegex(match[2], r"[\u4e00-\u9fff]{2,}")
                     self.assertFalse(Path(match[3]).is_absolute())
