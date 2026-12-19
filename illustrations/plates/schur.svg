@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">给数字上色，怎么躲开同色加法？</title>
+<desc id="desc">两个同色数相加，结果不能也同色。一个数也可以加自己。 用五种颜色，从 1 能排到 160。排到 161 一定会撞色。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">给数字上色，怎么躲开同色加法？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">两个同色数相加，结果不能也同色。一个数也可以加自己。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">用五种颜色，从 1 能排到 160。排到 161 一定会撞色。</text>
+<text x="236" y="187" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">先用两种颜色</text>
+<circle cx="94.00" cy="281.00" r="39" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="94" y="295" font-size="40" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="188.00" cy="281.00" r="39" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="188" y="295" font-size="40" font-weight="700" text-anchor="middle" fill="#122f42">2</text>
+<circle cx="282.00" cy="281.00" r="39" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="282" y="295" font-size="40" font-weight="700" text-anchor="middle" fill="#122f42">3</text>
+<circle cx="376.00" cy="281.00" r="39" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="376" y="295" font-size="40" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="236" y="394" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">排到 4 没有同色加法</text>
+<path d="M469 158 L469 426" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="706" y="187" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">5 涂哪种颜色都会撞</text>
+<circle cx="548.00" cy="266.00" r="36" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="548" y="279" font-size="38" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="689.00" cy="266.00" r="36" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="689" y="279" font-size="38" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<circle cx="830.00" cy="266.00" r="36" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="830" y="279" font-size="38" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<text x="619" y="279" font-size="41" font-weight="700" text-anchor="middle" fill="#122f42">+</text>
+<text x="759" y="279" font-size="41" font-weight="700" text-anchor="middle" fill="#122f42">=</text>
+<circle cx="912.00" cy="266.00" r="18" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M906 260 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<circle cx="548.00" cy="381.00" r="36" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="548" y="394" font-size="38" font-weight="700" text-anchor="middle" fill="#122f42">2</text>
+<circle cx="689.00" cy="381.00" r="36" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="689" y="394" font-size="38" font-weight="700" text-anchor="middle" fill="#122f42">3</text>
+<circle cx="830.00" cy="381.00" r="36" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="830" y="394" font-size="38" font-weight="700" text-anchor="middle" fill="#122f42">5</text>
+<text x="619" y="394" font-size="41" font-weight="700" text-anchor="middle" fill="#122f42">+</text>
+<text x="759" y="394" font-size="41" font-weight="700" text-anchor="middle" fill="#122f42">=</text>
+<circle cx="912.00" cy="381.00" r="18" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M906 375 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</svg>

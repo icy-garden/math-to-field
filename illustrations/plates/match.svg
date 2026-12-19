@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">两人都想去甲校，谁去乙校？</title>
+<desc id="desc">每校一个名额。两人都先选甲校，甲校更想录取小林。 小夏想换，甲校却不想换。这组配对就稳定了。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">两人都想去甲校，谁去乙校？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">每校一个名额。两人都先选甲校，甲校更想录取小林。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">小夏想换，甲校却不想换。这组配对就稳定了。</text>
+<text x="228" y="179" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">第一轮</text>
+<text x="723" y="179" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">第二轮</text>
+<path d="M478 160 L478 426" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="48" y="210" width="120" height="64" rx="11" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="108" y="253" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">小林</text>
+<rect x="48" y="306" width="120" height="64" rx="11" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="108" y="349" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">小夏</text>
+<rect x="288" y="210" width="120" height="64" rx="11" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="348" y="253" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">甲校</text>
+<rect x="288" y="306" width="120" height="64" rx="11" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="348" y="349" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">乙校</text>
+<path d="M183 242 L272 242" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M259 230 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<rect x="542" y="210" width="120" height="64" rx="11" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="602" y="253" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">小林</text>
+<rect x="542" y="306" width="120" height="64" rx="11" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="602" y="349" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">小夏</text>
+<rect x="782" y="210" width="120" height="64" rx="11" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="842" y="253" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">甲校</text>
+<rect x="782" y="306" width="120" height="64" rx="11" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="842" y="349" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">乙校</text>
+<path d="M677 242 L766 242" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M753 230 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M183 338 L272 268 l-5 18 M272 268 l-18 0" fill="none" stroke="#b33c28" stroke-width="5"/>
+<circle cx="223.00" cy="307.00" r="16" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M217 301 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<path d="M677 338 L766 338" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M753 326 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<text x="228" y="429" font-size="30" font-weight="700" text-anchor="middle" fill="#122f42">甲校暂留小林</text>
+<text x="723" y="429" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">小夏改投乙校，被录取</text>
+</g>
+</svg>

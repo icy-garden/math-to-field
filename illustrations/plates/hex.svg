@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">撒下 30 个点，能圈出空六边形吗？</title>
+<desc id="desc">在平面上放 30 个不同的点，任何三个都不在一条直线上。 满足这个条件，就一定能找到内部空着的凸六边形。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">撒下 30 个点，能圈出空六边形吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">在平面上放 30 个不同的点，任何三个都不在一条直线上。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">满足这个条件，就一定能找到内部空着的凸六边形。</text>
+<circle cx="145.00" cy="223.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="204.00" cy="172.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="307.00" cy="209.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="325.00" cy="307.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="267.00" cy="353.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="158.00" cy="321.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="388.00" cy="373.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="109.00" cy="379.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="171.00" cy="382.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="364.00" cy="312.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="341.00" cy="260.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="371.00" cy="173.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="107.00" cy="268.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="62.00" cy="361.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="96.00" cy="338.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="312.00" cy="375.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="69.00" cy="300.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="399.00" cy="231.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="388.00" cy="281.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="73.00" cy="191.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="302.00" cy="169.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="104.00" cy="153.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="261.00" cy="161.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="145.00" cy="164.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="70.00" cy="243.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="350.00" cy="355.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="106.00" cy="213.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="368.00" cy="208.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="206.00" cy="362.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="395.00" cy="336.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="230" y="435" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">先看这 30 个点</text>
+<path d="M645 223 L704 172 L807 209 L825 307 L767 353 L658 321 Z" fill="#d6f0e7" stroke="#006e64" stroke-width="5"/>
+<circle cx="645.00" cy="223.00" r="11" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="704.00" cy="172.00" r="11" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="807.00" cy="209.00" r="11" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="825.00" cy="307.00" r="11" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="767.00" cy="353.00" r="11" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="658.00" cy="321.00" r="11" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="888.00" cy="373.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="609.00" cy="379.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="671.00" cy="382.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="864.00" cy="312.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="841.00" cy="260.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="871.00" cy="173.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="607.00" cy="268.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="562.00" cy="361.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="596.00" cy="338.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="812.00" cy="375.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="569.00" cy="300.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="899.00" cy="231.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="888.00" cy="281.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="573.00" cy="191.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="802.00" cy="169.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="604.00" cy="153.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="761.00" cy="161.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="645.00" cy="164.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="570.00" cy="243.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="850.00" cy="355.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="606.00" cy="213.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="868.00" cy="208.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="706.00" cy="362.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="895.00" cy="336.00" r="7" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="730" y="435" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">连起 6 点，里面 0 点</text>
+<path d="M435 268 L519 268" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M506 256 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+</g>
+</svg>

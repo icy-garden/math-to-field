@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">手里的线索，够不够做决定？</title>
+<desc id="desc">同一份清单能有两种答案。同一个转盘，换个问法就得多装读头。 前两项是数学模型。单车用真实借还记录回放。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">手里的线索，够不够做决定？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">同一份清单能有两种答案。同一个转盘，换个问法就得多装读头。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">前两项是数学模型。单车用真实借还记录回放。</text>
+<path d="M320 163 L320 425" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M634 163 L634 425" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<g transform="translate(166 307) scale(1.28)">
+<path d="M-14 -74 L-51 -2 H51 L14 -74 Z" fill="#ffebbc" stroke="none" stroke-width="0"/>
+<path d="M-39 0 L-39 -77" fill="none" stroke="#122f42" stroke-width="7"/>
+<path d="M-39 -77 Q-39 -98 -18 -98 H-7 Q0 -98 0 -87" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="0.00" cy="-76.00" r="10" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M-22 -76 L-12 -90 H12 L22 -76Z" fill="#006e64" stroke="#122f42" stroke-width="3"/>
+<path d="M-50 0 L-28 0" fill="none" stroke="#122f42" stroke-width="6"/>
+</g>
+<path d="M476.99 180.01 A73 73 0 0 1 490.20 181.40 L485.34 205.92 A48 48 0 0 0 476.65 205.00 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M492.15 181.81 A73 73 0 0 1 504.78 185.91 L494.92 208.89 A48 48 0 0 0 486.62 206.19 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M506.60 186.72 A73 73 0 0 1 518.10 193.36 L503.68 213.79 A48 48 0 0 0 496.12 209.42 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M519.71 194.53 A73 73 0 0 1 529.58 203.42 L511.23 220.40 A48 48 0 0 0 504.74 214.55 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M530.91 204.90 A73 73 0 0 1 538.72 215.64 L517.24 228.44 A48 48 0 0 0 512.10 221.37 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M539.71 217.36 A73 73 0 0 1 545.11 229.50 L521.44 237.55 A48 48 0 0 0 517.89 229.57 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M545.73 231.39 A73 73 0 0 1 548.49 244.38 L523.66 247.33 A48 48 0 0 0 521.85 238.79 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M548.70 246.36 A73 73 0 0 1 548.70 259.64 L523.80 257.37 A48 48 0 0 0 523.80 248.63 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M548.49 261.62 A73 73 0 0 1 545.73 274.61 L521.85 267.21 A48 48 0 0 0 523.66 258.67 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M545.11 276.50 A73 73 0 0 1 539.71 288.64 L517.89 276.43 A48 48 0 0 0 521.44 268.45 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M538.72 290.36 A73 73 0 0 1 530.91 301.10 L512.10 284.63 A48 48 0 0 0 517.24 277.56 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M529.58 302.58 A73 73 0 0 1 519.71 311.47 L504.74 291.45 A48 48 0 0 0 511.23 285.60 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M518.10 312.64 A73 73 0 0 1 506.60 319.28 L496.12 296.58 A48 48 0 0 0 503.68 292.21 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M504.78 320.09 A73 73 0 0 1 492.15 324.19 L486.62 299.81 A48 48 0 0 0 494.92 297.11 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M490.20 324.60 A73 73 0 0 1 476.99 325.99 L476.65 301.00 A48 48 0 0 0 485.34 300.08 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M475.01 325.99 A73 73 0 0 1 461.80 324.60 L466.66 300.08 A48 48 0 0 0 475.35 301.00 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M459.85 324.19 A73 73 0 0 1 447.22 320.09 L457.08 297.11 A48 48 0 0 0 465.38 299.81 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M445.40 319.28 A73 73 0 0 1 433.90 312.64 L448.32 292.21 A48 48 0 0 0 455.88 296.58 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M432.29 311.47 A73 73 0 0 1 422.42 302.58 L440.77 285.60 A48 48 0 0 0 447.26 291.45 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M421.09 301.10 A73 73 0 0 1 413.28 290.36 L434.76 277.56 A48 48 0 0 0 439.90 284.63 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M412.29 288.64 A73 73 0 0 1 406.89 276.50 L430.56 268.45 A48 48 0 0 0 434.11 276.43 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M406.27 274.61 A73 73 0 0 1 403.51 261.62 L428.34 258.67 A48 48 0 0 0 430.15 267.21 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M403.30 259.64 A73 73 0 0 1 403.30 246.36 L428.20 248.63 A48 48 0 0 0 428.20 257.37 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M403.51 244.38 A73 73 0 0 1 406.27 231.39 L430.15 238.79 A48 48 0 0 0 428.34 247.33 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M406.89 229.50 A73 73 0 0 1 412.29 217.36 L434.11 229.57 A48 48 0 0 0 430.56 237.55 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M413.28 215.64 A73 73 0 0 1 421.09 204.90 L439.90 221.37 A48 48 0 0 0 434.76 228.44 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M422.42 203.42 A73 73 0 0 1 432.29 194.53 L447.26 214.55 A48 48 0 0 0 440.77 220.40 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M433.90 193.36 A73 73 0 0 1 445.40 186.72 L455.88 209.42 A48 48 0 0 0 448.32 213.79 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M447.22 185.91 A73 73 0 0 1 459.85 181.81 L465.38 206.19 A48 48 0 0 0 457.08 208.89 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M461.80 181.40 A73 73 0 0 1 475.01 180.01 L475.35 205.00 A48 48 0 0 0 466.66 205.92 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<g transform="translate(794 263) scale(1.05)">
+<circle cx="-57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M-57 0 L-23 -46 L-6 0 Z M-6 0 L35 -48 H-23 M57 0 L26 -68 H47" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M-23 -46 L-28 -60 M-39 -60 H-15" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-6.00" cy="0.00" r="9" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M47 -56 H81 L76 -34 H54Z" fill="#ffca61" stroke="#122f42" stroke-width="4"/>
+</g>
+<text x="163" y="164" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">清单里有 144 盏</text>
+<text x="163" y="364" font-size="28" font-weight="400" text-anchor="middle" fill="#405e69">总数可能是</text>
+<text x="476" y="164" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">转盘换个问法</text>
+<text x="476" y="364" font-size="28" font-weight="400" text-anchor="middle" fill="#405e69">读头用量从</text>
+<text x="795" y="164" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">单车少摆 26 辆</text>
+<text x="795" y="364" font-size="28" font-weight="400" text-anchor="middle" fill="#405e69">沿用到后两周</text>
+<text x="163" y="416" font-size="34" font-weight="700" text-anchor="middle" fill="#006e64">300 或 372 盏</text>
+<text x="476" y="416" font-size="34" font-weight="700" text-anchor="middle" fill="#006e64">3 个变成 45 个</text>
+<text x="795" y="416" font-size="34" font-weight="700" text-anchor="middle" fill="#006e64">只够用 3 天</text>
+</g>
+</svg>

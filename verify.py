@@ -7,6 +7,7 @@ import sys
 from xml.etree import ElementTree
 
 import build
+import figures
 import obsidian
 
 ROOT = Path(__file__).resolve().parent
@@ -22,8 +23,35 @@ def run(*args):
     subprocess.run([sys.executable, "-X", "utf8", "-B", *args], cwd=ROOT, check=True)
 
 
+def opening_diagrams():
+    """The first block after each title must be an accessible local illustration."""
+    folder = ROOT / "research"
+    docs = [ROOT / "README.md", ROOT / "分类清单.md", *(ROOT / "notes").glob("*.md"),
+            *folder.rglob("*.md")]
+    for doc in docs:
+        body = doc.read_text(encoding="utf-8-sig")
+        first = re.match(r"# [^\n]+\n\s*!\[([^\]\n]+)\]\(([^)\s]+\.svg)\)", body)
+        check(first and re.search(r"[\u4e00-\u9fff]", first[1]), f"{doc}: 标题下需要中文图解")
+        if doc.is_relative_to(folder):
+            if doc == folder / "README.md":
+                expected = "overview.svg"
+            elif doc.name == "README.md":
+                expected = "intro.svg"
+            else:
+                expected = doc.stem + ".svg"
+            check(first[2] == expected, f"{doc}: 首图应为 {expected}")
+        path = (doc.parent / first[2]).resolve()
+        check(path.is_relative_to(ROOT) and path.is_file(), f"{doc}: 首图不可用 {first[2]}")
+        svg = ElementTree.parse(path).getroot()
+        check(svg.tag == "{http://www.w3.org/2000/svg}svg" and svg.get("viewBox")
+              and svg.findtext("{*}title"), f"{path}: SVG 需要画幅和标题")
+    print(f"{len(docs)} illustrated introductions checked.", flush=True)
+
+
 def repository():
     build.build(check=True)
+    opening_diagrams()
+    figures.build(check=True)
     graph = json.loads((ROOT / "data/network.json").read_text(encoding="utf-8"))
     studies = json.loads((ROOT / "research/index.json").read_text(encoding="utf-8"))
     pages = obsidian.render(graph, studies)
@@ -40,7 +68,8 @@ def repository():
     for study in studies:
         doc = directory / study["id"] / "README.md"
         check(doc.is_file() and doc.stat().st_size, f"Missing study {doc}")
-    for doc in [ROOT / "README.md", ROOT / "CONTRIBUTING.md", *directory.rglob("*.md")]:
+    for doc in [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "分类清单.md",
+                *(ROOT / "notes").glob("*.md"), *directory.rglob("*.md")]:
         for target in re.findall(r'\]\(([^)\s]+)\)', doc.read_text(encoding="utf-8")):
             if target.startswith(("https://", "http://", "#")):
                 continue

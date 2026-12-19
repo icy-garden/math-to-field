@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">从小屋到笔直的河岸，哪条路最短？</title>
+<desc id="desc">在平地上可以沿直线走。比较斜着走和垂直走的距离。 从小屋向岸边作垂线，落点就是最近的那个点。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">从小屋到笔直的河岸，哪条路最短？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">在平地上可以沿直线走。比较斜着走和垂直走的距离。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">从小屋向岸边作垂线，落点就是最近的那个点。</text>
+<rect x="45" y="361" width="870" height="67" rx="8" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M45 361 L915 361" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M150 361 L455 215 L806 361" fill="none" stroke="#b6c9c9" stroke-width="5"/>
+<path d="M455 215 L455 361" fill="none" stroke="#b33c28" stroke-width="7"/>
+<path d="M455 331 h30 v30" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M421 174 L455 145 L489 174 V215 H421 Z" fill="#ffca61" stroke="#122f42" stroke-width="5"/>
+<text x="524" y="191" font-size="28" font-weight="700" text-anchor="middle" fill="#122f42">小屋</text>
+<text x="316" y="239" font-size="28" font-weight="700" text-anchor="middle" fill="#405e69">较远</text>
+<text x="663" y="244" font-size="28" font-weight="700" text-anchor="middle" fill="#405e69">较远</text>
+<text x="510" y="304" font-size="30" font-weight="700" text-anchor="middle" fill="#b33c28">最近</text>
+<text x="455" y="407" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">河岸</text>
+</g>
+</svg>

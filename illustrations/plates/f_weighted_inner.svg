@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">晴天比雨天多，怎么算平均？</title>
+<desc id="desc">假设晴天占四分之三。把每天两项读数相乘，再按天气算平均。 每种天气都可能出现，概率就能用作内积的权重。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">晴天比雨天多，怎么算平均？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">假设晴天占四分之三。把每天两项读数相乘，再按天气算平均。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">每种天气都可能出现，概率就能用作内积的权重。</text>
+<rect x="54" y="166" width="639" height="151" rx="4" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="373.5" y="220" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">晴天   3 / 4</text>
+<text x="373.5" y="282" font-size="37" font-weight="700" text-anchor="middle" fill="#ffffff">2 × 4 = 8</text>
+<rect x="693" y="166" width="213" height="151" rx="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="799.5" y="220" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">雨天   1 / 4</text>
+<text x="799.5" y="282" font-size="37" font-weight="700" text-anchor="middle" fill="#ffffff">1 × 4 = 4</text>
+<text x="480" y="407" font-size="42" font-weight="700" text-anchor="middle" fill="#122f42">8 × 3 / 4    +    4 × 1 / 4    =    7</text>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">三个问号随便涂，还能认出位置吗？</title>
+<desc id="desc">这张循环图有 64 行 8 列。方向固定，每次准确读 3 行 4 列。 全图有 512 个起点，每种读数只匹配其中一个。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">三个问号随便涂，还能认出位置吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">这张循环图有 64 行 8 列。方向固定，每次准确读 3 行 4 列。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">全图有 512 个起点，每种读数只匹配其中一个。</text>
+<text x="152" y="172" font-size="30" font-weight="700" text-anchor="middle" fill="#122f42">问号可以改</text>
+<rect x="47" y="194" width="47" height="47" rx="4" fill="#ffca61" stroke="#ffca61" stroke-width="4"/>
+<text x="70" y="229" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">?</text>
+<rect x="101" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="155" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="209" y="194" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="47" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="101" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="155" y="248" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="209" y="248" width="47" height="47" rx="4" fill="#ffca61" stroke="#ffca61" stroke-width="4"/>
+<text x="232" y="283" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">?</text>
+<rect x="47" y="302" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="101" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="155" y="302" width="47" height="47" rx="4" fill="#ffca61" stroke="#ffca61" stroke-width="4"/>
+<text x="178" y="337" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">?</text>
+<rect x="209" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="475" y="172" font-size="30" font-weight="700" text-anchor="middle" fill="#122f42">问号都涂白</text>
+<rect x="370" y="194" width="47" height="47" rx="4" fill="#ffffff" stroke="#ffca61" stroke-width="4"/>
+<rect x="424" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="478" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="532" y="194" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="370" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="424" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="478" y="248" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="532" y="248" width="47" height="47" rx="4" fill="#ffffff" stroke="#ffca61" stroke-width="4"/>
+<rect x="370" y="302" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="424" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="478" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#ffca61" stroke-width="4"/>
+<rect x="532" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="804" y="172" font-size="30" font-weight="700" text-anchor="middle" fill="#122f42">问号都涂黑</text>
+<rect x="699" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#ffca61" stroke-width="4"/>
+<rect x="753" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="807" y="194" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="861" y="194" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="699" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="753" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="807" y="248" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="861" y="248" width="47" height="47" rx="4" fill="#122f42" stroke="#ffca61" stroke-width="4"/>
+<rect x="699" y="302" width="47" height="47" rx="4" fill="#122f42" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="753" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="807" y="302" width="47" height="47" rx="4" fill="#122f42" stroke="#ffca61" stroke-width="4"/>
+<rect x="861" y="302" width="47" height="47" rx="4" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M285 272 L339 272" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M326 260 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<text x="638" y="283" font-size="33" font-weight="700" text-anchor="middle" fill="#405e69">或</text>
+<text x="480" y="421" font-size="31" font-weight="700" text-anchor="middle" fill="#006e64">8 种填法都指向同一处，行 15、列 0（从 0 数）</text>
+</g>
+</svg>

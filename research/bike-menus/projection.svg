@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">三个站都要车，以前的两套摆法够吗？</title>
+<desc id="desc">假设每天有两个站各借一辆车。两套摆法能应付下面三天。 有一套得管两天，三个站就都必须放车。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">三个站都要车，以前的两套摆法够吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">假设每天有两个站各借一辆车。两套摆法能应付下面三天。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">有一套得管两天，三个站就都必须放车。</text>
+<text x="242" y="182" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">三天的借车记录</text>
+<text x="116" y="247" font-size="28" font-weight="700" text-anchor="middle" fill="#405e69">第 1 天</text>
+<circle cx="229.00" cy="236.00" r="31" fill="#006e64" stroke="#b6c9c9" stroke-width="1"/>
+<text x="229" y="247" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">A</text>
+<circle cx="309.00" cy="236.00" r="31" fill="#006e64" stroke="#b6c9c9" stroke-width="1"/>
+<text x="309" y="247" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">B</text>
+<circle cx="389.00" cy="236.00" r="31" fill="#ffffff" stroke="#b6c9c9" stroke-width="1"/>
+<text x="389" y="247" font-size="32" font-weight="700" text-anchor="middle" fill="#405e69">–</text>
+<text x="116" y="324" font-size="28" font-weight="700" text-anchor="middle" fill="#405e69">第 2 天</text>
+<circle cx="229.00" cy="313.00" r="31" fill="#006e64" stroke="#b6c9c9" stroke-width="1"/>
+<text x="229" y="324" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">A</text>
+<circle cx="309.00" cy="313.00" r="31" fill="#ffffff" stroke="#b6c9c9" stroke-width="1"/>
+<text x="309" y="324" font-size="32" font-weight="700" text-anchor="middle" fill="#405e69">–</text>
+<circle cx="389.00" cy="313.00" r="31" fill="#006e64" stroke="#b6c9c9" stroke-width="1"/>
+<text x="389" y="324" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">C</text>
+<text x="116" y="401" font-size="28" font-weight="700" text-anchor="middle" fill="#405e69">第 3 天</text>
+<circle cx="229.00" cy="390.00" r="31" fill="#ffffff" stroke="#b6c9c9" stroke-width="1"/>
+<text x="229" y="401" font-size="32" font-weight="700" text-anchor="middle" fill="#405e69">–</text>
+<circle cx="309.00" cy="390.00" r="31" fill="#006e64" stroke="#b6c9c9" stroke-width="1"/>
+<text x="309" y="401" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">B</text>
+<circle cx="389.00" cy="390.00" r="31" fill="#006e64" stroke="#b6c9c9" stroke-width="1"/>
+<text x="389" y="401" font-size="32" font-weight="700" text-anchor="middle" fill="#ffffff">C</text>
+<path d="M440 236 H464 V313 H440" fill="none" stroke="#122f42" stroke-width="4"/>
+<path d="M464 274 L523 274" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M510 262 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<text x="730" y="183" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">假如前两天用同一套</text>
+<g transform="translate(596 279) scale(0.55)">
+<circle cx="-57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M-57 0 L-23 -46 L-6 0 Z M-6 0 L35 -48 H-23 M57 0 L26 -68 H47" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M-23 -46 L-28 -60 M-39 -60 H-15" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-6.00" cy="0.00" r="9" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M47 -56 H81 L76 -34 H54Z" fill="#ffca61" stroke="#122f42" stroke-width="4"/>
+</g>
+<text x="596" y="348" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">A</text>
+<g transform="translate(728 279) scale(0.55)">
+<circle cx="-57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M-57 0 L-23 -46 L-6 0 Z M-6 0 L35 -48 H-23 M57 0 L26 -68 H47" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M-23 -46 L-28 -60 M-39 -60 H-15" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-6.00" cy="0.00" r="9" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M47 -56 H81 L76 -34 H54Z" fill="#ffca61" stroke="#122f42" stroke-width="4"/>
+</g>
+<text x="728" y="348" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">B</text>
+<g transform="translate(860 279) scale(0.55)">
+<circle cx="-57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M-57 0 L-23 -46 L-6 0 Z M-6 0 L35 -48 H-23 M57 0 L26 -68 H47" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M-23 -46 L-28 -60 M-39 -60 H-15" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-6.00" cy="0.00" r="9" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M47 -56 H81 L76 -34 H54Z" fill="#ffca61" stroke="#122f42" stroke-width="4"/>
+</g>
+<text x="860" y="348" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">C</text>
+<text x="730" y="417" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">三个站同时借也够</text>
+</g>
+</svg>

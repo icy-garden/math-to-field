@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">两两相交都成 60°，能摆几条线？</title>
+<desc id="desc">平面上的直线都要经过同一个点。每一对只看较小的夹角。 固定一个锐角后，维数足够高时的精确上限也已知。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">两两相交都成 60°，能摆几条线？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">平面上的直线都要经过同一个点。每一对只看较小的夹角。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">固定一个锐角后，维数足够高时的精确上限也已知。</text>
+<path d="M480 158 L480 424" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M105 264 L369 264" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M171 149.685 L303 378.315" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M303 149.685 L171 378.315" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M289.00 264.00 A52 52 0 0 0 263.00 218.97" fill="none" stroke="#006e64" stroke-width="5"/>
+<text x="326.201" y="222.5" font-size="28" font-weight="700" text-anchor="middle" fill="#006e64">60°</text>
+<path d="M263.00 218.97 A52 52 0 0 0 211.00 218.97" fill="none" stroke="#006e64" stroke-width="5"/>
+<text x="237" y="171" font-size="28" font-weight="700" text-anchor="middle" fill="#006e64">60°</text>
+<path d="M211.00 218.97 A52 52 0 0 0 185.00 264.00" fill="none" stroke="#006e64" stroke-width="5"/>
+<text x="147.799" y="222.5" font-size="28" font-weight="700" text-anchor="middle" fill="#006e64">60°</text>
+<circle cx="237.00" cy="264.00" r="7" fill="#ffffff" stroke="#122f42" stroke-width="3"/>
+<path d="M585 264 L849 264" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M651 149.685 L783 378.315" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M783 149.685 L651 378.315" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M602.68 330 L831.32 198" fill="none" stroke="#b33c28" stroke-width="6"/>
+<path d="M800 264 A83 83 0 0 0 788.88 222.5" fill="none" stroke="#b33c28" stroke-width="5"/>
+<text x="851" y="240" font-size="31" font-weight="700" text-anchor="middle" fill="#b33c28">30°</text>
+<circle cx="717.00" cy="264.00" r="7" fill="#ffffff" stroke="#122f42" stroke-width="3"/>
+<text x="237" y="426" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">三条线，夹角都一样</text>
+<text x="717" y="426" font-size="32" font-weight="700" text-anchor="middle" fill="#b33c28">加上红线，夹角变小了</text>
+</g>
+</svg>

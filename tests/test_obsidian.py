@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import obsidian
 
@@ -43,6 +44,53 @@ class ObsidianChecks(unittest.TestCase):
                 self.assertEqual(text.count("[["), len(links(text)))
                 self.assertFalse(set(links(text)) - files.keys(), path)
             self.assertEqual(len({p.casefold() for p in files}), expected)
+
+    def test_diagrams_are_local_and_survive_moving_the_vault(self):
+        source = obsidian.ROOT / "research"
+        home = ("overview", "mixed", "network-cut", "catalog", "methods", "evidence")
+        expected = {"home": [source / (name + ".svg") for name in home]}
+        for node in self.graph["nodes"]:
+            if node["kind"] == "结论" or (node["kind"] == "工具" and node.get("ref")):
+                expected[node["id"]] = [obsidian.ROOT / "illustrations/plates" / (node["id"] + ".svg")]
+        for study in self.studies:
+            key = study["id"]
+            expected[key] = [source / key / "intro.svg"]
+            expected[key].extend(sorted(p for p in (source / key).glob("*.svg") if p.name != "intro.svg"))
+
+        with tempfile.TemporaryDirectory() as work:
+            original = Path(work) / "导出"
+            self.assertEqual(obsidian.export(original), len(self.notes))
+            target = original.rename(Path(work) / "移动后的资料库").resolve()
+            seen = set()
+            for key, diagrams in expected.items():
+                note = target / (self.path[key] + ".md")
+                text = note.read_text(encoding="utf-8")
+                matches = list(re.finditer(r"(!?)\[([^\]\n]*)\]\(([^)\s]+\.svg)\)", text))
+                self.assertEqual(len(matches), len(diagrams), key)
+                self.assertEqual(matches[0][1], "!")
+                self.assertRegex(text[:matches[0].start()], r"\n# [^\n]+\n\n\Z")
+                for match, image in zip(matches, diagrams):
+                    self.assertRegex(match[2], r"[\u4e00-\u9fff]{2,}")
+                    self.assertFalse(Path(match[3]).is_absolute())
+                    copy = (note.parent / match[3]).resolve()
+                    self.assertTrue(copy.is_relative_to(target))
+                    self.assertEqual(copy.read_bytes(), image.read_bytes())
+                    self.assertNotIn(copy, seen)
+                    seen.add(copy)
+            self.assertEqual(seen, set(target.rglob("*.svg")))
+
+    def test_missing_overview_creates_no_partial_vault(self):
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work)
+            (root / "data").mkdir()
+            (root / "research").mkdir()
+            (root / "data/network.json").write_text(json.dumps(self.graph), encoding="utf-8")
+            (root / "research/index.json").write_text("[]", encoding="utf-8")
+            (root / "research/README.md").write_text("# 研究\n\n![图解](overview.svg)", encoding="utf-8")
+            target = root / "新库"
+            with patch.object(obsidian, "ROOT", root), self.assertRaises(FileNotFoundError):
+                obsidian.export(target)
+            self.assertFalse(target.exists())
 
     def test_all_notes_are_reachable_from_entry(self):
         pending, visited = [obsidian.HOME], set()

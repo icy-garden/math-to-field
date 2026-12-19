@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">只拨一个开关，还能正常工作吗？</title>
+<desc id="desc">三个开关有八种状态。绿点表示可用，沿一条线走只拨一个开关。 八种里超过一半可用，必有一个绿点连着至少两个绿点。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">只拨一个开关，还能正常工作吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">三个开关有八种状态。绿点表示可用，沿一条线走只拨一个开关。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">八种里超过一半可用，必有一个绿点连着至少两个绿点。</text>
+<path d="M480 158 L480 424" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M124 224 L273 224" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M124 224 L124 365" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M124 224 L201 159" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M273 224 L273 365" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M273 224 L350 159" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M124 365 L273 365" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M124 365 L201 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M273 365 L350 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M201 159 L350 159" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M201 159 L201 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M350 159 L350 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M201 300 L350 300" fill="none" stroke="#faf8f1" stroke-width="16"/>
+<path d="M201 300 L350 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<circle cx="124.00" cy="224.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="273.00" cy="224.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<circle cx="124.00" cy="365.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<circle cx="273.00" cy="365.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="201.00" cy="159.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<circle cx="350.00" cy="159.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="201.00" cy="300.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="350.00" cy="300.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<path d="M604 224 L753 224" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M604 224 L604 365" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M604 224 L681 159" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M753 224 L753 365" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M753 224 L830 159" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M604 365 L753 365" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M604 365 L681 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M753 365 L830 300" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M681 159 L830 159" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M681 159 L681 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M830 159 L830 300" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M681 300 L830 300" fill="none" stroke="#faf8f1" stroke-width="16"/>
+<path d="M681 300 L830 300" fill="none" stroke="#006e64" stroke-width="8"/>
+<circle cx="604.00" cy="224.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="753.00" cy="224.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="604.00" cy="365.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<circle cx="753.00" cy="365.00" r="25" fill="#ffca61" stroke="none" stroke-width="0"/>
+<circle cx="753.00" cy="365.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="681.00" cy="159.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<circle cx="830.00" cy="159.00" r="14" fill="#faf8f1" stroke="#405e69" stroke-width="3"/>
+<circle cx="681.00" cy="300.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<circle cx="830.00" cy="300.00" r="14" fill="#006e64" stroke="#ffffff" stroke-width="3"/>
+<text x="237" y="428" font-size="30" font-weight="700" text-anchor="middle" fill="#b33c28">4 种可用，却无路可走</text>
+<text x="717" y="428" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">5 种可用，从圈中能走两条路</text>
+</g>
+</svg>

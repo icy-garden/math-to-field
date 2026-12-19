@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">多开一个开关，灯不能反而灭掉</title>
+<desc id="desc">哪些亮灯规则符合这个要求？先用两个开关试一试。 两个开关共有 6 种合格规则。九个开关的总数也已算清。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">多开一个开关，灯不能反而灭掉</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">哪些亮灯规则符合这个要求？先用两个开关试一试。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">两个开关共有 6 种合格规则。九个开关的总数也已算清。</text>
+<text x="357" y="177" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">全关</text>
+<rect x="297" y="195" width="55" height="31" rx="15" fill="#b6c9c9" stroke="none" stroke-width="0"/>
+<circle cx="313.00" cy="210.00" r="11" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="362" y="195" width="55" height="31" rx="15" fill="#b6c9c9" stroke="none" stroke-width="0"/>
+<circle cx="378.00" cy="210.00" r="11" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="550" y="177" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">打开一个</text>
+<rect x="490" y="195" width="55" height="31" rx="15" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="529.00" cy="210.00" r="11" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="555" y="195" width="55" height="31" rx="15" fill="#b6c9c9" stroke="none" stroke-width="0"/>
+<circle cx="571.00" cy="210.00" r="11" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="743" y="177" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">再开一个</text>
+<rect x="683" y="195" width="55" height="31" rx="15" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="722.00" cy="210.00" r="11" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="748" y="195" width="55" height="31" rx="15" fill="#006e64" stroke="none" stroke-width="0"/>
+<circle cx="787.00" cy="210.00" r="11" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="150" y="293" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">至少开一个就亮</text>
+<circle cx="357.00" cy="282.00" r="35" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="357" y="292" font-size="29" font-weight="700" text-anchor="middle" fill="#ffffff">灭</text>
+<path d="M413 282 L494 282" fill="none" stroke="#405e69" stroke-width="6"/>
+<path d="M481 270 l13 12 -13 12" fill="none" stroke="#405e69" stroke-width="6"/>
+<circle cx="550.00" cy="282.00" r="35" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="550" y="292" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">亮</text>
+<path d="M606 282 L687 282" fill="none" stroke="#405e69" stroke-width="6"/>
+<path d="M674 270 l13 12 -13 12" fill="none" stroke="#405e69" stroke-width="6"/>
+<circle cx="743.00" cy="282.00" r="35" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="743" y="292" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">亮</text>
+<circle cx="874.00" cy="282.00" r="23" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M866 282 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="150" y="402" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">只开一个才亮</text>
+<circle cx="357.00" cy="391.00" r="35" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="357" y="401" font-size="29" font-weight="700" text-anchor="middle" fill="#ffffff">灭</text>
+<path d="M413 391 L494 391" fill="none" stroke="#405e69" stroke-width="6"/>
+<path d="M481 379 l13 12 -13 12" fill="none" stroke="#405e69" stroke-width="6"/>
+<circle cx="550.00" cy="391.00" r="35" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="550" y="401" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">亮</text>
+<path d="M606 391 L687 391" fill="none" stroke="#b33c28" stroke-width="6"/>
+<path d="M674 379 l13 12 -13 12" fill="none" stroke="#b33c28" stroke-width="6"/>
+<circle cx="743.00" cy="391.00" r="35" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="743" y="401" font-size="29" font-weight="700" text-anchor="middle" fill="#ffffff">灭</text>
+<circle cx="874.00" cy="391.00" r="23" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M868 385 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</svg>

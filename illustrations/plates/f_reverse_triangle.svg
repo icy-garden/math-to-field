@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">两个人离车站不同远，至少相隔多远？</title>
+<desc id="desc">小林离车站 2 公里，小周离车站 5 公里，只知道直线距离。 即使不知道方向，两人也至少相隔 5 − 2 = 3 公里。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">两个人离车站不同远，至少相隔多远？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">小林离车站 2 公里，小周离车站 5 公里，只知道直线距离。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">即使不知道方向，两人也至少相隔 5 − 2 = 3 公里。</text>
+<path d="M55 225 L580 225" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M355 225 L580 225" fill="none" stroke="#006e64" stroke-width="6"/>
+<circle cx="205.00" cy="225.00" r="14" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="205" y="194" font-size="27" font-weight="700" text-anchor="middle" fill="#122f42">车站</text>
+<circle cx="355.00" cy="225.00" r="14" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="355" y="194" font-size="27" font-weight="700" text-anchor="middle" fill="#006e64">小林</text>
+<circle cx="580.00" cy="225.00" r="14" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="580" y="194" font-size="27" font-weight="700" text-anchor="middle" fill="#006e64">小周</text>
+<text x="784" y="236" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">同侧相距 3 公里</text>
+<text x="467.5" y="278" font-size="28" font-weight="700" text-anchor="middle" fill="#006e64">3 公里</text>
+<path d="M55 368 L580 368" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<path d="M55 368 L580 368" fill="none" stroke="#006e64" stroke-width="6"/>
+<circle cx="205.00" cy="368.00" r="14" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="205" y="337" font-size="27" font-weight="700" text-anchor="middle" fill="#122f42">车站</text>
+<circle cx="55.00" cy="368.00" r="14" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="55" y="337" font-size="27" font-weight="700" text-anchor="middle" fill="#006e64">小林</text>
+<circle cx="580.00" cy="368.00" r="14" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="580" y="337" font-size="27" font-weight="700" text-anchor="middle" fill="#006e64">小周</text>
+<text x="784" y="379" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">两侧相距 7 公里</text>
+<text x="317.5" y="421" font-size="28" font-weight="700" text-anchor="middle" fill="#006e64">7 公里</text>
+</g>
+</svg>

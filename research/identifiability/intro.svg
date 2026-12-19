@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">同一个转盘，为什么有时要装 15 倍的读头？</title>
+<desc id="desc">30 个槽里放一个零件。读头看半圈，可重复装，允许一个读错。 这里问奇偶要分清每一对邻槽，读头就多了。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">同一个转盘，为什么有时要装 15 倍的读头？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">30 个槽里放一个零件。读头看半圈，可重复装，允许一个读错。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">这里问奇偶要分清每一对邻槽，读头就多了。</text>
+<text x="245" y="173" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">在哪一半？</text>
+<path d="M246.43 190.01 A105 105 0 0 1 265.43 192.01 L259.59 221.43 A75 75 0 0 0 246.02 220.01 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M268.23 192.60 A105 105 0 0 1 286.40 198.51 L274.57 226.08 A75 75 0 0 0 261.59 221.86 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M289.01 199.67 A105 105 0 0 1 305.56 209.22 L288.25 233.73 A75 75 0 0 0 276.44 226.91 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M307.87 210.90 A105 105 0 0 1 322.07 223.69 L300.05 244.06 A75 75 0 0 0 289.91 234.93 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M323.98 225.81 A105 105 0 0 1 335.21 241.27 L309.44 256.62 A75 75 0 0 0 301.41 245.58 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M336.64 243.74 A105 105 0 0 1 344.41 261.20 L316.01 270.85 A75 75 0 0 0 310.46 258.39 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M345.29 263.92 A105 105 0 0 1 349.27 282.60 L319.48 286.15 A75 75 0 0 0 316.64 272.80 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M349.56 285.45 A105 105 0 0 1 349.56 304.55 L319.69 301.82 A75 75 0 0 0 319.69 288.18 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M349.27 307.40 A105 105 0 0 1 345.29 326.08 L316.64 317.20 A75 75 0 0 0 319.48 303.85 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M344.41 328.80 A105 105 0 0 1 336.64 346.26 L310.46 331.61 A75 75 0 0 0 316.01 319.15 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M335.21 348.73 A105 105 0 0 1 323.98 364.19 L301.41 344.42 A75 75 0 0 0 309.44 333.38 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M322.07 366.31 A105 105 0 0 1 307.87 379.10 L289.91 355.07 A75 75 0 0 0 300.05 345.94 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M305.56 380.78 A105 105 0 0 1 289.01 390.33 L276.44 363.09 A75 75 0 0 0 288.25 356.27 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M286.40 391.49 A105 105 0 0 1 268.23 397.40 L261.59 368.14 A75 75 0 0 0 274.57 363.92 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M265.43 397.99 A105 105 0 0 1 246.43 399.99 L246.02 369.99 A75 75 0 0 0 259.59 368.57 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M243.57 399.99 A105 105 0 0 1 224.57 397.99 L230.41 368.57 A75 75 0 0 0 243.98 369.99 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M221.77 397.40 A105 105 0 0 1 203.60 391.49 L215.43 363.92 A75 75 0 0 0 228.41 368.14 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M200.99 390.33 A105 105 0 0 1 184.44 380.78 L201.75 356.27 A75 75 0 0 0 213.56 363.09 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M182.13 379.10 A105 105 0 0 1 167.93 366.31 L189.95 345.94 A75 75 0 0 0 200.09 355.07 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M166.02 364.19 A105 105 0 0 1 154.79 348.73 L180.56 333.38 A75 75 0 0 0 188.59 344.42 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M153.36 346.26 A105 105 0 0 1 145.59 328.80 L173.99 319.15 A75 75 0 0 0 179.54 331.61 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M144.71 326.08 A105 105 0 0 1 140.73 307.40 L170.52 303.85 A75 75 0 0 0 173.36 317.20 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M140.44 304.55 A105 105 0 0 1 140.44 285.45 L170.31 288.18 A75 75 0 0 0 170.31 301.82 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M140.73 282.60 A105 105 0 0 1 144.71 263.92 L173.36 272.80 A75 75 0 0 0 170.52 286.15 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M145.59 261.20 A105 105 0 0 1 153.36 243.74 L179.54 258.39 A75 75 0 0 0 173.99 270.85 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M154.79 241.27 A105 105 0 0 1 166.02 225.81 L188.59 245.58 A75 75 0 0 0 180.56 256.62 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M167.93 223.69 A105 105 0 0 1 182.13 210.90 L200.09 234.93 A75 75 0 0 0 189.95 244.06 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M184.44 209.22 A105 105 0 0 1 200.99 199.67 L213.56 226.91 A75 75 0 0 0 201.75 233.73 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M203.60 198.51 A105 105 0 0 1 221.77 192.60 L228.41 221.86 A75 75 0 0 0 215.43 226.08 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M224.57 192.01 A105 105 0 0 1 243.57 190.01 L243.98 220.01 A75 75 0 0 0 230.41 221.43 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="245" y="302" font-size="57" font-weight="700" text-anchor="middle" fill="#122f42">3</text>
+<text x="245" y="342" font-size="25" font-weight="700" text-anchor="middle" fill="#405e69">个读头</text>
+<text x="245" y="436" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">2 处换色</text>
+<text x="715" y="173" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">槽号是奇数还是偶数？</text>
+<path d="M716.43 190.01 A105 105 0 0 1 735.43 192.01 L729.59 221.43 A75 75 0 0 0 716.02 220.01 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M738.23 192.60 A105 105 0 0 1 756.40 198.51 L744.57 226.08 A75 75 0 0 0 731.59 221.86 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M759.01 199.67 A105 105 0 0 1 775.56 209.22 L758.25 233.73 A75 75 0 0 0 746.44 226.91 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M777.87 210.90 A105 105 0 0 1 792.07 223.69 L770.05 244.06 A75 75 0 0 0 759.91 234.93 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M793.98 225.81 A105 105 0 0 1 805.21 241.27 L779.44 256.62 A75 75 0 0 0 771.41 245.58 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M806.64 243.74 A105 105 0 0 1 814.41 261.20 L786.01 270.85 A75 75 0 0 0 780.46 258.39 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M815.29 263.92 A105 105 0 0 1 819.27 282.60 L789.48 286.15 A75 75 0 0 0 786.64 272.80 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M819.56 285.45 A105 105 0 0 1 819.56 304.55 L789.69 301.82 A75 75 0 0 0 789.69 288.18 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M819.27 307.40 A105 105 0 0 1 815.29 326.08 L786.64 317.20 A75 75 0 0 0 789.48 303.85 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M814.41 328.80 A105 105 0 0 1 806.64 346.26 L780.46 331.61 A75 75 0 0 0 786.01 319.15 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M805.21 348.73 A105 105 0 0 1 793.98 364.19 L771.41 344.42 A75 75 0 0 0 779.44 333.38 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M792.07 366.31 A105 105 0 0 1 777.87 379.10 L759.91 355.07 A75 75 0 0 0 770.05 345.94 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M775.56 380.78 A105 105 0 0 1 759.01 390.33 L746.44 363.09 A75 75 0 0 0 758.25 356.27 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M756.40 391.49 A105 105 0 0 1 738.23 397.40 L731.59 368.14 A75 75 0 0 0 744.57 363.92 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M735.43 397.99 A105 105 0 0 1 716.43 399.99 L716.02 369.99 A75 75 0 0 0 729.59 368.57 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M713.57 399.99 A105 105 0 0 1 694.57 397.99 L700.41 368.57 A75 75 0 0 0 713.98 369.99 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M691.77 397.40 A105 105 0 0 1 673.60 391.49 L685.43 363.92 A75 75 0 0 0 698.41 368.14 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M670.99 390.33 A105 105 0 0 1 654.44 380.78 L671.75 356.27 A75 75 0 0 0 683.56 363.09 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M652.13 379.10 A105 105 0 0 1 637.93 366.31 L659.95 345.94 A75 75 0 0 0 670.09 355.07 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M636.02 364.19 A105 105 0 0 1 624.79 348.73 L650.56 333.38 A75 75 0 0 0 658.59 344.42 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M623.36 346.26 A105 105 0 0 1 615.59 328.80 L643.99 319.15 A75 75 0 0 0 649.54 331.61 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M614.71 326.08 A105 105 0 0 1 610.73 307.40 L640.52 303.85 A75 75 0 0 0 643.36 317.20 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M610.44 304.55 A105 105 0 0 1 610.44 285.45 L640.31 288.18 A75 75 0 0 0 640.31 301.82 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M610.73 282.60 A105 105 0 0 1 614.71 263.92 L643.36 272.80 A75 75 0 0 0 640.52 286.15 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M615.59 261.20 A105 105 0 0 1 623.36 243.74 L649.54 258.39 A75 75 0 0 0 643.99 270.85 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M624.79 241.27 A105 105 0 0 1 636.02 225.81 L658.59 245.58 A75 75 0 0 0 650.56 256.62 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M637.93 223.69 A105 105 0 0 1 652.13 210.90 L670.09 234.93 A75 75 0 0 0 659.95 244.06 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M654.44 209.22 A105 105 0 0 1 670.99 199.67 L683.56 226.91 A75 75 0 0 0 671.75 233.73 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M673.60 198.51 A105 105 0 0 1 691.77 192.60 L698.41 221.86 A75 75 0 0 0 685.43 226.08 Z" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M694.57 192.01 A105 105 0 0 1 713.57 190.01 L713.98 220.01 A75 75 0 0 0 700.41 221.43 Z" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="715" y="302" font-size="57" font-weight="700" text-anchor="middle" fill="#122f42">45</text>
+<text x="715" y="342" font-size="25" font-weight="700" text-anchor="middle" fill="#405e69">个读头</text>
+<text x="715" y="436" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">30 处换色</text>
+<path d="M480 160 L480 424" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+</g>
+</svg>

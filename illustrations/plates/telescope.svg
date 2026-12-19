@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">同一个对象，两种简化总能对上吗？</title>
+<desc id="desc">在拓扑学中，任选一个素数，把高度定在 2 或更高。 每组这样的参数都能找到反例。两种简化不能随意互换。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">同一个对象，两种简化总能对上吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">在拓扑学中，任选一个素数，把高度定在 2 或更高。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">每组这样的参数都能找到反例。两种简化不能随意互换。</text>
+<rect x="48" y="229" width="205" height="126" rx="15" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="150" y="284" font-size="36" font-weight="700" text-anchor="middle" fill="#ffffff">同一个谱</text>
+<text x="150" y="327" font-size="26" font-weight="400" text-anchor="middle" fill="#9ae4c7">数学对象</text>
+<path d="M253 292 H300 M300 203 V381" fill="none" stroke="#122f42" stroke-width="5"/>
+<path d="M300 203 L350 203" fill="none" stroke="#122f42" stroke-width="6"/>
+<path d="M337 191 l13 12 -13 12" fill="none" stroke="#122f42" stroke-width="6"/>
+<rect x="370" y="157" width="264" height="92" rx="12" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="502" y="214" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">望远镜局部化</text>
+<path d="M655 203 L710 203" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M697 191 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<rect x="730" y="157" width="171" height="92" rx="12" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="815" y="215" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">结果甲</text>
+<path d="M300 381 L350 381" fill="none" stroke="#122f42" stroke-width="6"/>
+<path d="M337 369 l13 12 -13 12" fill="none" stroke="#122f42" stroke-width="6"/>
+<rect x="370" y="335" width="264" height="92" rx="12" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<text x="502" y="392" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">色局部化</text>
+<path d="M655 381 L710 381" fill="none" stroke="#b33c28" stroke-width="6"/>
+<path d="M697 369 l13 12 -13 12" fill="none" stroke="#b33c28" stroke-width="6"/>
+<rect x="730" y="335" width="171" height="92" rx="12" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="815" y="393" font-size="35" font-weight="700" text-anchor="middle" fill="#b33c28">结果乙</text>
+<text x="815" y="309" font-size="52" font-weight="700" text-anchor="middle" fill="#122f42">≠</text>
+</g>
+</svg>

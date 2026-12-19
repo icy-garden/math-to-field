@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">哪几天用来想办法，哪几天用来考试？</title>
+<desc id="desc">把 2021 年 6 月的前 28 天分成四周，用同样的十个站作比较。 先选好站点，再看后两周重新摆车能否各省一成。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">哪几天用来想办法，哪几天用来考试？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">把 2021 年 6 月的前 28 天分成四周，用同样的十个站作比较。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">先选好站点，再看后两周重新摆车能否各省一成。</text>
+<rect x="36" y="182" width="207" height="168" rx="13" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="36" y="182" width="207" height="53" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="36" y="217" width="207" height="17" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M75 168 L75 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<path d="M204 168 L204 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<text x="139" y="222" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">第 1 周</text>
+<text x="139" y="307" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">1—7 日</text>
+<text x="139" y="411" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">选十个站</text>
+<rect x="263" y="182" width="207" height="168" rx="13" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="263" y="182" width="207" height="53" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="263" y="217" width="207" height="17" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M302 168 L302 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<path d="M431 168 L431 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<text x="366" y="222" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">第 2 周</text>
+<text x="366" y="307" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">8—14 日</text>
+<text x="366" y="411" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">挑两套摆法</text>
+<rect x="490" y="182" width="207" height="168" rx="13" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="490" y="182" width="207" height="53" rx="10" fill="#006e64" stroke="none" stroke-width="0"/>
+<rect x="490" y="217" width="207" height="17" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M529 168 L529 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<path d="M658 168 L658 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<text x="593" y="222" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">第 3 周</text>
+<text x="593" y="307" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">15—21 日</text>
+<text x="593" y="411" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">第一次检验</text>
+<rect x="717" y="182" width="207" height="168" rx="13" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="717" y="182" width="207" height="53" rx="10" fill="#006e64" stroke="none" stroke-width="0"/>
+<rect x="717" y="217" width="207" height="17" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M756 168 L756 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<path d="M885 168 L885 195" fill="none" stroke="#ffca61" stroke-width="11"/>
+<text x="820" y="222" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">第 4 周</text>
+<text x="820" y="307" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">22—28 日</text>
+<text x="820" y="411" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">第二次检验</text>
+</g>
+</svg>

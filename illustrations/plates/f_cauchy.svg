@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">同一根杆，朝哪个方向能投得最长？</title>
+<desc id="desc">三根杆都长 5 米。光从正上方照下，比较地面上的影子。 投影的长度不会超过杆长。平行时刚好相等。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">同一根杆，朝哪个方向能投得最长？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">三根杆都长 5 米。光从正上方照下，比较地面上的影子。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">投影的长度不会超过杆长。平行时刚好相等。</text>
+<path d="M41 344 L278 344" fill="none" stroke="#b6c9c9" stroke-width="3"/>
+<path d="M157 153 L157 344" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M157 331 L157 156" fill="none" stroke="#122f42" stroke-width="11"/>
+<path d="M157 346 L157 346" fill="none" stroke="#006e64" stroke-width="10"/>
+<circle cx="157.00" cy="346.00" r="6" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="157" y="413" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">影长 0 米</text>
+<path d="M348 344 L585 344" fill="none" stroke="#b6c9c9" stroke-width="3"/>
+<path d="M394 153 L394 344" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M534 153 L534 344" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M394 331 L534 226" fill="none" stroke="#122f42" stroke-width="11"/>
+<path d="M394 346 L534 346" fill="none" stroke="#006e64" stroke-width="10"/>
+<circle cx="394.00" cy="346.00" r="6" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="464" y="413" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">影长 4 米</text>
+<path d="M655 344 L892 344" fill="none" stroke="#b6c9c9" stroke-width="3"/>
+<path d="M683.5 153 L683.5 344" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M858.5 153 L858.5 344" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M683.5 331 L858.5 331" fill="none" stroke="#122f42" stroke-width="11"/>
+<path d="M683.5 346 L858.5 346" fill="none" stroke="#006e64" stroke-width="10"/>
+<circle cx="683.50" cy="346.00" r="6" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="771" y="413" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">影长 5 米</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">写法不同，就有两个集合吗？</title>
+<desc id="desc">甲和乙各写下一张清单，都只收录同一个对象 a。 只要成员完全相同，两个名字就指向同一个集合。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">写法不同，就有两个集合吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">甲和乙各写下一张清单，都只收录同一个对象 a。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">只要成员完全相同，两个名字就指向同一个集合。</text>
+<text x="262" y="176" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">清单甲</text>
+<rect x="128" y="201" width="268" height="169" rx="19" fill="#ffffff" stroke="#b6c9c9" stroke-width="3"/>
+<circle cx="262.00" cy="285.00" r="57" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="262" y="303" font-size="61" font-weight="700" text-anchor="middle" fill="#ffffff">a</text>
+<text x="262" y="419" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">只有一个成员</text>
+<text x="698" y="176" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">清单乙</text>
+<rect x="564" y="201" width="268" height="169" rx="19" fill="#ffffff" stroke="#b6c9c9" stroke-width="3"/>
+<circle cx="698.00" cy="285.00" r="57" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="698" y="303" font-size="61" font-weight="700" text-anchor="middle" fill="#ffffff">a</text>
+<text x="698" y="419" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">只有一个成员</text>
+<text x="480" y="305" font-size="75" font-weight="700" text-anchor="middle" fill="#122f42">=</text>
+</g>
+</svg>

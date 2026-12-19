@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">只看地板上的斜线，能认出自己在哪吗？</title>
+<desc id="desc">两个地方的 5 × 5 窗口只差三笔。橙色格里，斜线的方向相反。 这块特制方格板上，错一笔也能认出位置与朝向。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">只看地板上的斜线，能认出自己在哪吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">两个地方的 5 × 5 窗口只差三笔。橙色格里，斜线的方向相反。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">这块特制方格板上，错一笔也能认出位置与朝向。</text>
+<rect x="65" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M73 184 L101 156" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="112" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M120 156 L148 184" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="159" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M167 156 L195 184" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="206" y="148" width="44" height="44" rx="3" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M214 156 L242 184" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="253" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M261 156 L289 184" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="65" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M73 231 L101 203" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="112" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M120 203 L148 231" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="159" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M167 203 L195 231" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="206" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M214 231 L242 203" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="253" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M261 231 L289 203" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="65" y="242" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M73 250 L101 278" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="112" y="242" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M120 278 L148 250" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="159" y="242" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M167 278 L195 250" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="206" y="242" width="44" height="44" rx="3" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M214 278 L242 250" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="253" y="242" width="44" height="44" rx="3" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M261 250 L289 278" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="65" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M73 325 L101 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="112" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M120 325 L148 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="159" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M167 325 L195 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="206" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M214 325 L242 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="253" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M261 325 L289 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="65" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M73 344 L101 372" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="112" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M120 344 L148 372" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="159" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M167 372 L195 344" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="206" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M214 372 L242 344" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="253" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M261 372 L289 344" fill="none" stroke="#122f42" stroke-width="5"/>
+<text x="180" y="426" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">第一处</text>
+<rect x="389" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M397 184 L425 156" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="436" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M444 156 L472 184" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="483" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M491 156 L519 184" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="530" y="148" width="44" height="44" rx="3" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M538 184 L566 156" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="577" y="148" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M585 156 L613 184" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="389" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M397 231 L425 203" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="436" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M444 203 L472 231" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="483" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M491 203 L519 231" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="530" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M538 231 L566 203" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="577" y="195" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M585 231 L613 203" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="389" y="242" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M397 250 L425 278" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="436" y="242" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M444 278 L472 250" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="483" y="242" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M491 278 L519 250" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="530" y="242" width="44" height="44" rx="3" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M538 250 L566 278" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="577" y="242" width="44" height="44" rx="3" fill="#ffca61" stroke="none" stroke-width="0"/>
+<path d="M585 278 L613 250" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="389" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M397 325 L425 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="436" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M444 325 L472 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="483" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M491 325 L519 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="530" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M538 325 L566 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="577" y="289" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M585 325 L613 297" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="389" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M397 344 L425 372" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="436" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M444 344 L472 372" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="483" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M491 372 L519 344" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="530" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M538 372 L566 344" fill="none" stroke="#122f42" stroke-width="5"/>
+<rect x="577" y="336" width="44" height="44" rx="3" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<path d="M585 372 L613 344" fill="none" stroke="#122f42" stroke-width="5"/>
+<text x="504" y="426" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">第二处</text>
+<text x="786" y="214" font-size="34" font-weight="700" text-anchor="middle" fill="#006e64">400 个位置</text>
+<text x="786" y="275" font-size="34" font-weight="700" text-anchor="middle" fill="#006e64">4 种朝向</text>
+<path d="M662 315 L905 315" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="786" y="372" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">每格一条斜线</text>
+<text x="786" y="413" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">共画 576 条</text>
+</g>
+</svg>

@@ -11,6 +11,8 @@ import network
 ROOT = Path(__file__).resolve().parent
 REPO = "https://github.com/icy-garden/math-to-field/tree/main/research/"
 HOME = "00 从这里开始"
+# Relative diagrams within each study are portable. Skip cross-study embeds in the log.
+DIAGRAM = re.compile(r"!\[([^\]\n]+)\]\((?:\./)?([a-z0-9-]+\.svg)\)")
 # Windows reserved punctuation plus Obsidian link delimiters.
 # https://help.obsidian.md/links
 INVALID = re.compile(r'[\\/:*?"<>|#^%\[\]\x00-\x1f]')
@@ -45,6 +47,11 @@ def evidence(item):
 
 def render(graph, research):
     """Return Markdown keyed by vault-relative paths without an extension."""
+    return _render(graph, research)[0]
+
+
+def _render(graph, research):
+    """Build notes and their local figure manifest together."""
     network.validate(graph)
     nodes = {n["id"]: n for n in graph["nodes"]}
     studies = set()
@@ -71,6 +78,24 @@ def render(graph, research):
 
     def link(path):
         return f'[[{path}|{path.split("/")[-1]}]]'
+
+    figures = {}
+
+    def diagrams(key):
+        folder = ROOT / "research" / key
+        docs = [folder / "README.md", *sorted(p for p in folder.glob("*.md") if p.name != "README.md")]
+        prefix = "../" if key else ""
+        images = {}
+        for doc in docs:
+            for alt, name in DIAGRAM.findall(doc.read_text(encoding="utf-8-sig")):
+                dest = f"图解/{key}.{name}" if key else f"图解/{name}"
+                figures[dest] = folder / name
+                images.setdefault(name, f"[{alt}]({prefix}{dest})")
+        first = "intro.svg" if key else "overview.svg"
+        if first not in images:
+            raise ValueError(f"{folder / 'README.md'} 缺少开篇图解 {first}")
+        cover = "!" + images.pop(first)
+        return cover, section("延伸图解", list(images.values()))
 
     paths = {k: allocate(n["kind"], n["name"]) for k,n in nodes.items()}
     pages, incoming, outgoing, related = {}, defaultdict(list), defaultdict(list), defaultdict(list)
@@ -100,17 +125,28 @@ def render(graph, research):
         key, title = row["id"], row["title"]
         path = allocate("本仓库研究", title)
         featured.append(f'{link(path)}　{row["finding"]}')
+        cover, extras = diagrams(key)
         pages[path] = note(title, "本仓库研究", key, [
+            cover,
             row["finding"], "## 适用边界\n\n" + row["limit"],
             section("相关条目", [link(paths[s]) for s in row["nodes"]]),
-            f"[研究说明与复核材料]({REPO}{key})"])
+            f"[研究说明与复核材料]({REPO}{key})",
+            extras])
         for s in row["nodes"]:
             related[s].append(link(path))
 
     for key, n in nodes.items():
         metadata = " · ".join(map(str, n.get("tags", ())))
+        cover = ""
+        if n["kind"] == "结论" or (n["kind"] == "工具" and n.get("ref")):
+            if not re.fullmatch(r"[a-z0-9_-]+", key):
+                raise ValueError(f"图解编号无效 {key}")
+            image = f"图解/{key}.svg"
+            figures[image] = ROOT / "illustrations" / "plates" / (key + ".svg")
+            alt = n["text"].replace("[", "［").replace("]", "］")
+            cover = f"![{alt}](../{image})"
         pages[paths[key]] = note(n["name"], n["kind"], key, [
-            metadata, n["text"], "适用边界　" + n["limit"] if n.get("limit") else "",
+            cover, metadata, n["text"], "适用边界　" + n["limit"] if n.get("limit") else "",
             evidence(n), section("从哪里来", incoming[key]),
             section("通向哪里", outgoing[key]), section("本仓库研究", related[key])])
 
@@ -121,16 +157,25 @@ def render(graph, research):
         ("f_singleton", "为什么证明唯一性时还需要另一条公理？"),
         ("telescope", "这个拓扑学反例为什么不能直接拿来解释光学？"),
         ("use_camera", "方向未知时，定位保证还能成立吗？")]
+    cover, extras = diagrams("")
+    # The other entry-point diagrams are not in the study log.
+    guides = []
+    for name, label in [("catalog", "怎么分展板和苹果"), ("methods", "同一段海温记录能问什么"),
+                        ("evidence", "浏览量能推算长期投稿人数吗")]:
+        image = f"图解/{name}.svg"
+        figures[image] = ROOT / "research" / (name + ".svg")
+        guides.append(f"[{label}]({image})")
     pages[HOME] = note("定理待业局", "入口", "home", [
+        cover,
         "同一个问题可能有多种做法，同一个工具也可能服务于不同问题。",
         section("从一个问题开始", [f"{link(paths[k])}　{q}" for k,q in topics if k in paths]),
-        section("本仓库研究", featured),
+        section("本仓库研究", featured), extras, section("读图入门", guides),
         section("从公理开始", [link(paths[k]) for k,n in nodes.items() if n["kind"]=="公理"]),
         "## 怎样读这些关系\n\n箭头从输入指向目标。带有加号的联合关系需要同时查看各项输入。"
         "不同关系分开记录，方向以笔记正文为准。\n\n"
         "“应用研究”有公开研究记录，“实际采用”另有使用记录。“构想”仍待验证。"
         "“条件不符”指出直接套用的障碍。数学反例有单独的陈述和来源。本仓库研究的结果和假设单独列出。"])
-    return pages
+    return pages, figures
 
 
 def export(destination):
@@ -142,9 +187,14 @@ def export(destination):
         raise ValueError("目标位于已有 Obsidian 库内，请使用库外的新文件夹。")
     graph = json.loads((ROOT/"data/network.json").read_text(encoding="utf-8-sig"))
     research = json.loads((ROOT/"research/index.json").read_text(encoding="utf-8-sig"))
-    pages = render(graph, research)
+    pages, figures = _render(graph, research)
     # Validate and render everything before creating the destination.
+    attachments = {name: source.read_bytes() for name, source in figures.items()}
     target.mkdir(parents=True, exist_ok=False)
+    (target / "图解").mkdir()
+    for name, data in attachments.items():
+        with (target / name).open("xb") as out:
+            out.write(data)
     for path, contents in pages.items():
         file = target / (path + ".md")
         file.parent.mkdir(exist_ok=True)

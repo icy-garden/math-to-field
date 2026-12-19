@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">纸条宽 10 厘米，长 17 厘米够吗？</title>
+<desc id="desc">要扭半圈，把同色端点接起来。纸面要光滑，不能拉伸或穿过自己。 长度必须大于宽度的 √3 倍。刚好等于也不行。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">纸条宽 10 厘米，长 17 厘米够吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">要扭半圈，把同色端点接起来。纸面要光滑，不能拉伸或穿过自己。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">长度必须大于宽度的 √3 倍。刚好等于也不行。</text>
+<rect x="89" y="212" width="306" height="180" rx="0" fill="#d6f0e7" stroke="#006e64" stroke-width="3"/>
+<path d="M89 212 L89 392" fill="none" stroke="#122f42" stroke-width="3"/>
+<circle cx="89.00" cy="212.00" r="10" fill="#b33c28" stroke="none" stroke-width="0"/>
+<circle cx="89.00" cy="392.00" r="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M79 302 l10 14 10 -14" fill="none" stroke="#122f42" stroke-width="4"/>
+<path d="M395 392 L395 212" fill="none" stroke="#122f42" stroke-width="3"/>
+<circle cx="395.00" cy="392.00" r="10" fill="#b33c28" stroke="none" stroke-width="0"/>
+<circle cx="395.00" cy="212.00" r="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M385 302 l10 -14 10 14" fill="none" stroke="#122f42" stroke-width="4"/>
+<path d="M89 188 v-6 H395 v6" fill="none" stroke="#405e69" stroke-width="2"/>
+<text x="242" y="169" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">长 17 厘米</text>
+<text x="46" y="313" font-size="30" font-weight="700" text-anchor="middle" fill="#122f42">10</text>
+<text x="242" y="314" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">扭半圈</text>
+<path d="M464 160 L464 418" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="702" y="188" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">长度要超过</text>
+<text x="702" y="257" font-size="42" font-weight="700" text-anchor="middle" fill="#006e64">10 × √3 厘米</text>
+<text x="702" y="308" font-size="30" font-weight="400" text-anchor="middle" fill="#405e69">约 17.32 厘米</text>
+<rect x="530" y="345" width="344" height="70" rx="12" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<circle cx="580.00" cy="380.00" r="20" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M574 374 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="730" y="392" font-size="34" font-weight="700" text-anchor="middle" fill="#b33c28">17 厘米不够</text>
+</g>
+</svg>

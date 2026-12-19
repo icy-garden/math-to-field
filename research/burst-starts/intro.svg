@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">同样 60 条通道，为什么一套会认错？</title>
+<desc id="desc">一次故障会波及相邻两处。深色格能分辨 29 号和 0 号槽。 把覆盖 5 格改成 4 格，30 对混淆就全消失了。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">同样 60 条通道，为什么一套会认错？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">一次故障会波及相邻两处。深色格能分辨 29 号和 0 号槽。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">把覆盖 5 格改成 4 格，30 对混淆就全消失了。</text>
+<text x="120" y="210" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">宽 5 和 6</text>
+<rect x="234" y="164" width="61" height="66" rx="7" fill="#b33c28" stroke="none" stroke-width="0"/>
+<text x="264" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">24</text>
+<rect x="303" y="164" width="61" height="66" rx="7" fill="#b33c28" stroke="none" stroke-width="0"/>
+<text x="333" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">25</text>
+<rect x="372" y="164" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="402" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">26</text>
+<rect x="441" y="164" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="471" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">27</text>
+<rect x="510" y="164" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="540" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">28</text>
+<rect x="579" y="164" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="609" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">29</text>
+<rect x="648" y="164" width="61" height="66" rx="7" fill="#b33c28" stroke="none" stroke-width="0"/>
+<text x="678" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">0</text>
+<rect x="717" y="164" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="747" y="208" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">1</text>
+<rect x="227" y="157" width="144" height="80" rx="11" fill="none" stroke="#122f42" stroke-width="3"/>
+<rect x="641" y="157" width="144" height="80" rx="11" fill="none" stroke="#122f42" stroke-width="3"/>
+<circle cx="864.00" cy="196.00" r="26" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M858 190 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="120" y="371" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">宽 4 和 6</text>
+<rect x="234" y="325" width="61" height="66" rx="7" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="264" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">24</text>
+<rect x="303" y="325" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="333" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">25</text>
+<rect x="372" y="325" width="61" height="66" rx="7" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="402" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">26</text>
+<rect x="441" y="325" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="471" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">27</text>
+<rect x="510" y="325" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="540" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">28</text>
+<rect x="579" y="325" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="609" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">29</text>
+<rect x="648" y="325" width="61" height="66" rx="7" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="678" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#ffffff">0</text>
+<rect x="717" y="325" width="61" height="66" rx="7" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<text x="747" y="369" font-size="30" font-weight="700" text-anchor="middle" fill="#405e69">1</text>
+<rect x="227" y="318" width="144" height="80" rx="11" fill="none" stroke="#122f42" stroke-width="3"/>
+<rect x="641" y="318" width="144" height="80" rx="11" fill="none" stroke="#122f42" stroke-width="3"/>
+<circle cx="864.00" cy="357.00" r="26" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M856 357 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="506" y="280" font-size="29" font-weight="700" text-anchor="middle" fill="#b33c28">两个框代表两种可能的故障，合起来能盖住所有差异</text>
+<text x="506" y="439" font-size="28" font-weight="700" text-anchor="middle" fill="#006e64">三个起点隔开了，两个框怎么放都盖不全</text>
+</g>
+</svg>

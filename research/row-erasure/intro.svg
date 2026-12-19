@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">图案被挡住一行，相机还能定位吗？</title>
+<desc id="desc">镜头每次只看 4 行 4 列。方向已知，也知道哪一行被挡住。 剩下 12 格仍能定位，但再读错一格就可能认错。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">图案被挡住一行，相机还能定位吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">镜头每次只看 4 行 4 列。方向已知，也知道哪一行被挡住。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">剩下 12 格仍能定位，但再读错一格就可能认错。</text>
+<rect x="48" y="157" width="216" height="216" rx="10" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="54" y="163" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="106" y="163" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="158" y="163" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="210" y="163" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="54" y="215" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="106" y="215" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="158" y="215" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="210" y="215" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="54" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="106" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="158" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="210" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="54" y="319" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="106" y="319" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="158" y="319" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="210" y="319" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="156" y="423" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">镜头原图</text>
+<rect x="374" y="157" width="216" height="216" rx="10" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="380" y="163" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="432" y="163" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="484" y="163" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="536" y="163" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="380" y="215" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="432" y="215" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="484" y="215" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="536" y="215" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="380" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="432" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="484" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="536" y="267" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="380" y="319" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="432" y="319" width="48" height="48" rx="3" fill="#e1e9e8" stroke="none" stroke-width="0"/>
+<rect x="484" y="319" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="536" y="319" width="48" height="48" rx="3" fill="#122f42" stroke="none" stroke-width="0"/>
+<rect x="365" y="265" width="234" height="52" rx="4" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="482" y="301" font-size="28" font-weight="700" text-anchor="middle" fill="#122f42">第 3 行被挡</text>
+<text x="482" y="423" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">实际读到</text>
+<path d="M282 269 L345 269" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M332 257 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M615 269 L673 269" fill="none" stroke="#006e64" stroke-width="6"/>
+<path d="M660 257 l13 12 -13 12" fill="none" stroke="#006e64" stroke-width="6"/>
+<text x="798" y="210" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">512 个位置</text>
+<text x="798" y="261" font-size="29" font-weight="700" text-anchor="middle" fill="#006e64">只有一处匹配</text>
+<rect x="694" y="297" width="208" height="76" rx="14" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="798" y="349" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">行 9   列 1</text>
+<text x="798" y="420" font-size="26" font-weight="400" text-anchor="middle" fill="#405e69">从 0 编号</text>
+</g>
+</svg>

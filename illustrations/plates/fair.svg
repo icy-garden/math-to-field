@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">面积都一样，包边就一样长吗？</title>
+<desc id="desc">把 6 × 3 的展板平分成三块。每块面积都是 6，图中数字是周长。 凸形展板分成几份都行，有办法让面积和周长都相等。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">面积都一样，包边就一样长吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">把 6 × 3 的展板平分成三块。每块面积都是 6，图中数字是周长。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">凸形展板分成几份都行，有办法让面积和周长都相等。</text>
+<path d="M480 158 L480 424" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<rect x="51" y="172" width="124" height="186" rx="0" fill="#d6f0e7" stroke="#122f42" stroke-width="4"/>
+<text x="113" y="279" font-size="43" font-weight="700" text-anchor="middle" fill="#006e64">10</text>
+<rect x="175" y="172" width="248" height="93" rx="0" fill="#f8dfd4" stroke="#122f42" stroke-width="4"/>
+<text x="299" y="232.5" font-size="43" font-weight="700" text-anchor="middle" fill="#b33c28">11</text>
+<rect x="175" y="265" width="248" height="93" rx="0" fill="#f8dfd4" stroke="#122f42" stroke-width="4"/>
+<text x="299" y="325.5" font-size="43" font-weight="700" text-anchor="middle" fill="#b33c28">11</text>
+<rect x="531" y="172" width="124" height="186" rx="0" fill="#d6f0e7" stroke="#122f42" stroke-width="4"/>
+<text x="593" y="279" font-size="43" font-weight="700" text-anchor="middle" fill="#006e64">10</text>
+<rect x="655" y="172" width="124" height="186" rx="0" fill="#d6f0e7" stroke="#122f42" stroke-width="4"/>
+<text x="717" y="279" font-size="43" font-weight="700" text-anchor="middle" fill="#006e64">10</text>
+<rect x="779" y="172" width="124" height="186" rx="0" fill="#d6f0e7" stroke="#122f42" stroke-width="4"/>
+<text x="841" y="279" font-size="43" font-weight="700" text-anchor="middle" fill="#006e64">10</text>
+<text x="237" y="422" font-size="32" font-weight="700" text-anchor="middle" fill="#b33c28">同样大，包边相差 1</text>
+<text x="717" y="422" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">换个切法，每块都用 10</text>
+</g>
+</svg>

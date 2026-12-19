@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">上周够用的车，这周还够吗？</title>
+<desc id="desc">用十个站一周的借还记录，算出两套摆车方案。接下来两周不改。 每天都能选更合适的一套，14 天里也只够用 3 天。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">上周够用的车，这周还够吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">用十个站一周的借还记录，算出两套摆车方案。接下来两周不改。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">每天都能选更合适的一套，14 天里也只够用 3 天。</text>
+<g transform="translate(178 247) scale(1.03)">
+<circle cx="-57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<circle cx="57.00" cy="0.00" r="35" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="57.00" cy="0.00" r="4" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M-57 0 L-23 -46 L-6 0 Z M-6 0 L35 -48 H-23 M57 0 L26 -68 H47" fill="none" stroke="#006e64" stroke-width="8"/>
+<path d="M-23 -46 L-28 -60 M-39 -60 H-15" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="-6.00" cy="0.00" r="9" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M47 -56 H81 L76 -34 H54Z" fill="#ffca61" stroke="#122f42" stroke-width="4"/>
+</g>
+<text x="178" y="354" font-size="39" font-weight="700" text-anchor="middle" fill="#122f42">166 → 140 辆</text>
+<text x="178" y="412" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">从一套改为两套</text>
+<path d="M331 169 L331 422" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="647" y="176" font-size="28" font-weight="700" text-anchor="middle" fill="#122f42">6 月 15 日至 28 日 · 早高峰回放</text>
+<rect x="374" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="409" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">15</text>
+<circle cx="409.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M403 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="453" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="488" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">16</text>
+<circle cx="488.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M482 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="532" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="567" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">17</text>
+<circle cx="567.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M561 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="611" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="646" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">18</text>
+<circle cx="646.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M640 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="690" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="725" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">19</text>
+<circle cx="725.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M719 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="769" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="804" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">20</text>
+<circle cx="804.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M798 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="848" y="199" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="883" y="233" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">21</text>
+<circle cx="883.00" cy="260.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M877 254 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="374" y="297" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="409" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">22</text>
+<circle cx="409.00" cy="358.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M403 352 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="453" y="297" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="488" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">23</text>
+<circle cx="488.00" cy="358.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M482 352 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="532" y="297" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="567" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">24</text>
+<circle cx="567.00" cy="358.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M561 352 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="611" y="297" width="71" height="89" rx="7" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="646" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">25</text>
+<circle cx="646.00" cy="358.00" r="17" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M638 358 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="690" y="297" width="71" height="89" rx="7" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="725" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">26</text>
+<circle cx="725.00" cy="358.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M719 352 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="769" y="297" width="71" height="89" rx="7" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="804" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">27</text>
+<circle cx="804.00" cy="358.00" r="17" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M796 358 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="848" y="297" width="71" height="89" rx="7" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="883" y="331" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">28</text>
+<circle cx="883.00" cy="358.00" r="17" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M875 358 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<circle cx="450.00" cy="421.00" r="17" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M442 421 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="479" y="431" font-size="28" font-weight="400" text-anchor="start" fill="#122f42">够用</text>
+<circle cx="651.00" cy="421.00" r="17" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M645 415 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="680" y="431" font-size="28" font-weight="400" text-anchor="start" fill="#122f42">有站缺车</text>
+</g>
+</svg>

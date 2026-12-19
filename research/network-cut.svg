@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">每一小段都有备用线，整张网就稳了吗？</title>
+<desc id="desc">同一个 16 站环网。橙色是选中的站，数一数有几条线连向外面。 只查连续的一段，会漏掉分成两段的薄弱处。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">每一小段都有备用线，整张网就稳了吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">同一个 16 站环网。橙色是选中的站，数一数有几条线连向外面。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">只查连续的一段，会漏掉分成两段的薄弱处。</text>
+<path d="M267.899 179.96 L304.668 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M304.668 195.19 L332.81 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M332.81 223.332 L348.04 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M348.04 299.899 L332.81 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M332.81 336.668 L304.668 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M304.668 364.81 L267.899 380.04" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M267.899 380.04 L228.101 380.04" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M228.101 380.04 L191.332 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M191.332 364.81 L163.19 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M163.19 336.668 L147.96 299.899" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M147.96 299.899 L147.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M147.96 260.101 L163.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M163.19 223.332 L191.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M191.332 195.19 L228.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M348.04 299.899 L163.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M348.04 299.899 L191.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M348.04 299.899 L228.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M332.81 336.668 L147.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M332.81 336.668 L191.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M332.81 336.668 L228.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M304.668 364.81 L147.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M304.668 364.81 L163.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M304.668 364.81 L228.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M267.899 380.04 L147.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M267.899 380.04 L163.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M267.899 380.04 L191.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M348.04 260.101 L348.04 299.899" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M228.101 179.96 L267.899 179.96" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M267.899 179.96 L191.332 364.81" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M267.899 179.96 L163.19 336.668" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M267.899 179.96 L147.96 299.899" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M304.668 195.19 L228.101 380.04" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M304.668 195.19 L163.19 336.668" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M304.668 195.19 L147.96 299.899" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M332.81 223.332 L228.101 380.04" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M332.81 223.332 L191.332 364.81" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M332.81 223.332 L147.96 299.899" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M348.04 260.101 L228.101 380.04" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M348.04 260.101 L191.332 364.81" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M348.04 260.101 L163.19 336.668" fill="none" stroke="#b33c28" stroke-width="4"/>
+<circle cx="267.90" cy="179.96" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="304.67" cy="195.19" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="332.81" cy="223.33" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="348.04" cy="260.10" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="348.04" cy="299.90" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="332.81" cy="336.67" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="304.67" cy="364.81" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="267.90" cy="380.04" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="228.10" cy="380.04" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="191.33" cy="364.81" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="163.19" cy="336.67" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="147.96" cy="299.90" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="147.96" cy="260.10" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="163.19" cy="223.33" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="191.33" cy="195.19" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="228.10" cy="179.96" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<text x="248" y="153" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">只看一段</text>
+<text x="248" y="435" font-size="32" font-weight="700" text-anchor="middle" fill="#b33c28">14 条通向外面</text>
+<path d="M731.899 179.96 L768.668 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 195.19 L796.81 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 223.332 L812.04 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 299.899 L796.81 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 336.668 L768.668 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 364.81 L731.899 380.04" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M692.101 380.04 L655.332 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M655.332 364.81 L627.19 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M627.19 336.668 L611.96 299.899" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M611.96 260.101 L627.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M627.19 223.332 L655.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M655.332 195.19 L692.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M731.899 179.96 L655.332 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M731.899 179.96 L627.19 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M731.899 179.96 L611.96 299.899" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 195.19 L692.101 380.04" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 195.19 L627.19 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 195.19 L611.96 299.899" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 223.332 L692.101 380.04" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 223.332 L655.332 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 223.332 L611.96 299.899" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 260.101 L692.101 380.04" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 260.101 L655.332 364.81" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 260.101 L627.19 336.668" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 299.899 L627.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 299.899 L655.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 299.899 L692.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 336.668 L611.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 336.668 L655.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M796.81 336.668 L692.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 364.81 L611.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 364.81 L627.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M768.668 364.81 L692.101 179.96" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M731.899 380.04 L611.96 260.101" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M731.899 380.04 L627.19 223.332" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M731.899 380.04 L655.332 195.19" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M812.04 260.101 L812.04 299.899" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M731.899 380.04 L692.101 380.04" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M611.96 299.899 L611.96 260.101" fill="none" stroke="#b33c28" stroke-width="4"/>
+<path d="M692.101 179.96 L731.899 179.96" fill="none" stroke="#b33c28" stroke-width="4"/>
+<circle cx="731.90" cy="179.96" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="768.67" cy="195.19" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="796.81" cy="223.33" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="812.04" cy="260.10" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="812.04" cy="299.90" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="796.81" cy="336.67" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="768.67" cy="364.81" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="731.90" cy="380.04" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="692.10" cy="380.04" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="655.33" cy="364.81" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="627.19" cy="336.67" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="611.96" cy="299.90" r="12" fill="#ffca61" stroke="#ffffff" stroke-width="2"/>
+<circle cx="611.96" cy="260.10" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="627.19" cy="223.33" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="655.33" cy="195.19" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<circle cx="692.10" cy="179.96" r="12" fill="#122f42" stroke="#ffffff" stroke-width="2"/>
+<text x="712" y="153" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">两段一起看</text>
+<text x="712" y="435" font-size="32" font-weight="700" text-anchor="middle" fill="#b33c28">4 条通向外面</text>
+</g>
+</svg>

@@ -59,6 +59,8 @@ def markdown(data):
     lines = [
         "# 定理待业局 · 数学与现实分类清单",
         "",
+        "![展板可以切开平分，五个苹果如果必须保留整颗就无法按数量平分。](research/catalog.svg)",
+        "",
         "2026-12-17　｜　63 个数学大类　·　12 类现实任务　·　"
         f"{len(math)} 条数学成果　·　{len(world)} 个公开问题",
         "",
@@ -68,6 +70,7 @@ def markdown(data):
         "例如展板分区和水果装箱都叫分配。前者能切开，后者要求整颗、个数固定、几秒内决定去向。"
         "遇到这种差异，即使数学题目听起来相似，也值得留下一个不能直接套用的理由。",
         "",
+        "[数学成果图解](#从具体结论出发) · [行业问题](#从真实现场出发) · [数学分支](#从数学分支出发) · "
         "[需求证据和同类网站](notes/需求与先例.md) · [离线交互目录](site/dist/index.html)",
         "",
         "## 从要做的事出发",
@@ -85,6 +88,7 @@ def markdown(data):
     for m in math:
         ref = f" · [{m['label']}]({m['near']})" if m["near"] else ""
         lines += ["", f"### {m['name']}　·　{m['stage']}", "",
+                  f"![{m['question']} {m['fact']}](illustrations/plates/{m['id']}.svg)", "",
                   f"**{m['question']}** {m['fact']}", "", f"**适用边界**　{m['limit']}", "",
                   f"**用途线索**　{m['ask']}", "",
                   f"MSC {' / '.join(m['codes'])}　·　{m['task']}　·　[{m['author']}，{m['year']}]({m['source']}){ref}"]
@@ -106,6 +110,27 @@ def markdown(data):
     return "\n".join(lines) + "\n"
 
 
+def deductions(graph):
+    """Show the same short deductions and inputs as the graph, next to their diagrams."""
+    names = {n["id"]: n["name"] for n in graph["nodes"]}
+    lines = ["# 基础结论图解 · 从一个集合到两点之间的距离", ""]
+    for node in graph["nodes"]:
+        if node["kind"] != "结论" or node.get("ref"):
+            continue
+        key = node["id"]
+        if len(lines) > 2:
+            lines.extend([f"## {node['name']}", ""])
+        alt = node["text"].replace("[", "［").replace("]", "］")
+        lines += [f"![{alt}](../illustrations/plates/{key}.svg)", "",
+                  f"**{node['name']}**　{node['text']}", ""]
+        for edge in graph["edges"]:
+            if edge["to"] == key and edge["kind"] == "推导":
+                steps = "、".join(names[k] for k in edge["from"])
+                lines += [f"从{steps}出发。{edge['text']}", ""]
+        lines += [f"[查看来源]({node['source']})", ""]
+    return "\n".join(lines)
+
+
 def build(check=False):
     data = load()
     data["graph"] = load_graph(data)
@@ -118,7 +143,8 @@ def build(check=False):
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     outputs = {"site/dist/index.html": template.replace("__CATALOG__", encoded),
                "data/network.json": json.dumps(data["graph"], ensure_ascii=False, indent=2) + "\n",
-               "分类清单.md": markdown(data)}
+                 "分类清单.md": markdown(data),
+                 "notes/基础结论.md": deductions(data["graph"])}
     for filename, body in outputs.items():
         target = ROOT / filename
         if check:

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">铺满整张平面后，挪一下还能重合吗？</title>
+<desc id="desc">把无限大的地板平移一段距离，看看所有砖缝能不能同时对齐。 帽子砖铺满平面后，局部能重复，整面却不会。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">铺满整张平面后，挪一下还能重合吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">把无限大的地板平移一段距离，看看所有砖缝能不能同时对齐。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">帽子砖铺满平面后，局部能重复，整面却不会。</text>
+<path d="M467 159 L467 425" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="229" y="178" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">普通方砖</text>
+<text x="714" y="178" font-size="32" font-weight="700" text-anchor="middle" fill="#122f42">帽子砖，可以翻面</text>
+<rect x="66" y="210" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="121" y="210" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="176" y="210" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="231" y="210" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="286" y="210" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="341" y="210" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="66" y="265" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="121" y="265" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="176" y="265" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="231" y="265" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="286" y="265" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="341" y="265" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="66" y="320" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="121" y="320" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="176" y="320" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="231" y="320" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="286" y="320" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="341" y="320" width="51" height="51" rx="1" fill="#d6f0e7" stroke="#006e64" stroke-width="2"/>
+<rect x="121" y="265" width="51" height="51" rx="1" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<rect x="176" y="265" width="51" height="51" rx="1" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M146 291 L201 291" fill="none" stroke="#122f42" stroke-width="6"/>
+<path d="M188 279 l13 12 -13 12" fill="none" stroke="#122f42" stroke-width="6"/>
+<path d="M554.00 278.00 L509.00 252.02 L524.00 226.04 L584.00 226.04 L599.00 252.02 L644.00 226.04 L689.00 252.02 L674.00 278.00 L644.00 278.00 L644.00 329.96 L599.00 355.94 L584.00 329.96 L539.00 303.98 Z" fill="#9ae4c7" stroke="#122f42" stroke-width="4"/>
+<path d="M874.00 278.00 L919.00 252.02 L904.00 226.04 L844.00 226.04 L829.00 252.02 L784.00 226.04 L739.00 252.02 L754.00 278.00 L784.00 278.00 L784.00 329.96 L829.00 355.94 L844.00 329.96 L889.00 303.98 Z" fill="#ffca61" stroke="#122f42" stroke-width="4"/>
+<text x="229" y="424" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">向右挪一格就对齐</text>
+<text x="714" y="424" font-size="30" font-weight="700" text-anchor="middle" fill="#b33c28">挪多远都不能全部对齐</text>
+</g>
+</svg>

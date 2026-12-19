@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">地板看起来一样，机器人怎么认路？</title>
+<desc id="desc">两处砖心排列相同。灰点是砖心，实心红点是贴上的标记。 看清拼缝和朝向，贴 25 个点就能分清 400 个位置。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">地板看起来一样，机器人怎么认路？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">两处砖心排列相同。灰点是砖心，实心红点是贴上的标记。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">看清拼缝和朝向，贴 25 个点就能分清 400 个位置。</text>
+<rect x="43" y="152" width="238" height="238" rx="12" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<circle cx="83.28" cy="375.13" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="244.51" cy="302.44" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="116.12" cy="272.97" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="137.74" cy="232.22" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="172.45" cy="222.92" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="147.98" cy="183.82" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="101.88" cy="185.47" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="78.55" cy="253.24" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="99.30" cy="222.48" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="254.96" cy="254.36" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="240.72" cy="166.87" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="193.69" cy="182.20" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="217.40" cy="234.64" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="238.14" cy="203.88" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="130.14" cy="360.14" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="176.24" cy="358.50" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="223.27" cy="343.16" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="198.80" cy="304.06" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="208.10" cy="269.35" r="15" fill="#f8dfd4" stroke="#b33c28" stroke-width="2"/>
+<circle cx="208.10" cy="269.35" r="11" fill="#b33c28" stroke="none" stroke-width="0"/>
+<circle cx="162.00" cy="271.00" r="15" fill="#ffffff" stroke="#b33c28" stroke-width="2"/>
+<circle cx="162.00" cy="271.00" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="128.44" cy="317.75" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="165.45" cy="320.33" r="15" fill="#ffffff" stroke="#b33c28" stroke-width="2"/>
+<circle cx="165.45" cy="320.33" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="93.73" cy="327.05" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="69.25" cy="287.95" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="57.87" cy="349.72" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<text x="162" y="432" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">位置甲 · 1 个标记</text>
+<rect x="348" y="152" width="238" height="238" rx="12" fill="#ffffff" stroke="#b6c9c9" stroke-width="2"/>
+<circle cx="549.51" cy="302.44" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="421.12" cy="272.97" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="442.74" cy="232.22" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="477.45" cy="222.92" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="452.98" cy="183.82" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="406.88" cy="185.47" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="383.55" cy="253.24" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="404.30" cy="222.48" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="559.96" cy="254.36" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="545.72" cy="166.87" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="498.69" cy="182.20" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="522.40" cy="234.64" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="543.14" cy="203.88" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="435.14" cy="360.14" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="481.24" cy="358.50" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="528.27" cy="343.16" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="503.80" cy="304.06" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="513.10" cy="269.35" r="15" fill="#ffffff" stroke="#b33c28" stroke-width="2"/>
+<circle cx="513.10" cy="269.35" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="467.00" cy="271.00" r="15" fill="#f8dfd4" stroke="#b33c28" stroke-width="2"/>
+<circle cx="467.00" cy="271.00" r="11" fill="#b33c28" stroke="none" stroke-width="0"/>
+<circle cx="433.44" cy="317.75" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="470.45" cy="320.33" r="15" fill="#f8dfd4" stroke="#b33c28" stroke-width="2"/>
+<circle cx="470.45" cy="320.33" r="11" fill="#b33c28" stroke="none" stroke-width="0"/>
+<circle cx="398.73" cy="327.05" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="374.25" cy="287.95" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="362.87" cy="349.72" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<circle cx="388.28" cy="375.13" r="6" fill="#779098" stroke="none" stroke-width="0"/>
+<text x="467" y="432" font-size="29" font-weight="700" text-anchor="middle" fill="#122f42">位置乙 · 2 个标记</text>
+<text x="777" y="212" font-size="33" font-weight="700" text-anchor="middle" fill="#122f42">圈出的三处</text>
+<text x="777" y="260" font-size="33" font-weight="700" text-anchor="middle" fill="#b33c28">标记都不同</text>
+<path d="M661 291 L893 291" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="777" y="341" font-size="29" font-weight="400" text-anchor="middle" fill="#405e69">即使看错一处</text>
+<text x="777" y="389" font-size="29" font-weight="700" text-anchor="middle" fill="#006e64">也能认出是哪边</text>
+</g>
+</svg>

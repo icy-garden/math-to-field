@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">每个方向都放得下针，要占几维？</title>
+<desc id="desc">空间范围有限，边界也算。针等长、没有粗细，换方向时可换位置。 能容纳各个方向就要有 3 维，体积却可以为零。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">每个方向都放得下针，要占几维？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">空间范围有限，边界也算。针等长、没有粗细，换方向时可换位置。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">能容纳各个方向就要有 3 维，体积却可以为零。</text>
+<path d="M480 158 L480 424" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M123 262 a114 44 0 0 1 228 0 a114 44 0 0 1 -228 0" fill="#d6f0e7" stroke="#006e64" stroke-width="3"/>
+<path d="M123 262 L351 262" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M144.772 236.137 L329.228 287.863" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M201.772 220.154 L272.228 303.846" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M272.228 220.154 L201.772 303.846" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M329.228 236.137 L144.772 287.863" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M237 157 L237 367" fill="none" stroke="#b33c28" stroke-width="6"/>
+<circle cx="237.00" cy="262.00" r="6" fill="#ffffff" stroke="#b33c28" stroke-width="3"/>
+<circle cx="392.00" cy="180.00" r="21" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M386 174 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+<circle cx="717.00" cy="262.00" r="114" fill="#d6f0e7" stroke="#006e64" stroke-width="3"/>
+<path d="M717 148 a46 114 0 0 1 0 228 a46 114 0 0 1 0 -228" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M603 262 a114 44 0 0 1 228 0 a114 44 0 0 1 -228 0" fill="#d6f0e7" stroke="#006e64" stroke-width="3"/>
+<path d="M603 262 L831 262" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M624.772 236.137 L809.228 287.863" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M681.772 220.154 L752.228 303.846" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M752.228 220.154 L681.772 303.846" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M809.228 236.137 L624.772 287.863" fill="none" stroke="#006e64" stroke-width="4"/>
+<path d="M645 174 L789 350" fill="none" stroke="#122f42" stroke-width="4"/>
+<path d="M645 350 L789 174" fill="none" stroke="#122f42" stroke-width="4"/>
+<path d="M717 157 L717 367" fill="none" stroke="#122f42" stroke-width="6"/>
+<circle cx="717.00" cy="262.00" r="6" fill="#ffffff" stroke="#122f42" stroke-width="3"/>
+<circle cx="872.00" cy="180.00" r="21" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M864 180 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="237" y="425" font-size="32" font-weight="700" text-anchor="middle" fill="#b33c28">平面放不下竖直的针</text>
+<text x="717" y="425" font-size="32" font-weight="700" text-anchor="middle" fill="#006e64">实心球里，方向任选</text>
+</g>
+</svg>

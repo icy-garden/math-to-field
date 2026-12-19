@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">把一队人倒过来，怎么走出波浪线？</title>
+<desc id="desc">只许相邻两人换位。从所有最短倒序方案里等概率抽一种。 人数很大时，缩放后的轨迹很可能都接近正弦曲线。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">把一队人倒过来，怎么走出波浪线？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">只许相邻两人换位。从所有最短倒序方案里等概率抽一种。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">人数很大时，缩放后的轨迹很可能都接近正弦曲线。</text>
+<path d="M82 177 L116 177 L150 177 L184 222 L218 267 L252 267 L286 312 L320 312 L354 312 L388 357 L422 357" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<text x="49" y="187" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">1</text>
+<text x="456" y="367" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">1</text>
+<path d="M82 222 L116 267 L150 312 L184 312 L218 312 L252 357 L286 357 L320 357 L354 357 L388 312 L422 312" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<text x="49" y="232" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">2</text>
+<text x="456" y="322" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">2</text>
+<path d="M82 312 L116 312 L150 267 L184 267 L218 222 L252 222 L286 222 L320 267 L354 267 L388 267 L422 222" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<text x="49" y="322" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">4</text>
+<text x="456" y="232" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">4</text>
+<path d="M82 357 L116 357 L150 357 L184 357 L218 357 L252 312 L286 267 L320 222 L354 177 L388 177 L422 177" fill="none" stroke="#b6c9c9" stroke-width="4"/>
+<text x="49" y="367" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">5</text>
+<text x="456" y="187" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">5</text>
+<path d="M82 267 L116 222 L150 222 L184 177 L218 177 L252 177 L286 177 L320 177 L354 222 L388 222 L422 267" fill="none" stroke="#006e64" stroke-width="8"/>
+<text x="49" y="277" font-size="29" font-weight="700" text-anchor="middle" fill="#006e64">3</text>
+<text x="456" y="277" font-size="29" font-weight="700" text-anchor="middle" fill="#006e64">3</text>
+<path d="M497 154 L497 433" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M553 267 L903 267" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<path d="M553 267.00 L556.5 264.17 L560 261.35 L563.5 258.53 L567 255.72 L570.5 252.92 L574 250.14 L577.5 247.37 L581 244.62 L584.5 241.89 L588 239.19 L591.5 236.51 L595 233.87 L598.5 231.26 L602 228.68 L605.5 226.14 L609 223.64 L612.5 221.19 L616 218.78 L619.5 216.41 L623 214.10 L626.5 211.84 L630 209.63 L633.5 207.48 L637 205.39 L640.5 203.36 L644 201.39 L647.5 199.49 L651 197.65 L654.5 195.89 L658 194.19 L661.5 192.56 L665 191.01 L668.5 189.53 L672 188.13 L675.5 186.81 L679 185.57 L682.5 184.40 L686 183.32 L689.5 182.32 L693 181.40 L696.5 180.57 L700 179.83 L703.5 179.17 L707 178.59 L710.5 178.11 L714 177.71 L717.5 177.40 L721 177.18 L724.5 177.04 L728 177.00 L731.5 177.04 L735 177.18 L738.5 177.40 L742 177.71 L745.5 178.11 L749 178.59 L752.5 179.17 L756 179.83 L759.5 180.57 L763 181.40 L766.5 182.32 L770 183.32 L773.5 184.40 L777 185.57 L780.5 186.81 L784 188.13 L787.5 189.53 L791 191.01 L794.5 192.56 L798 194.19 L801.5 195.89 L805 197.65 L808.5 199.49 L812 201.39 L815.5 203.36 L819 205.39 L822.5 207.48 L826 209.63 L829.5 211.84 L833 214.10 L836.5 216.41 L840 218.78 L843.5 221.19 L847 223.64 L850.5 226.14 L854 228.68 L857.5 231.26 L861 233.87 L864.5 236.51 L868 239.19 L871.5 241.89 L875 244.62 L878.5 247.37 L882 250.14 L885.5 252.92 L889 255.72 L892.5 258.53 L896 261.35 L899.5 264.17 L903 267.00" fill="none" stroke="#006e64" stroke-width="8"/>
+<text x="728" y="341" font-size="30" font-weight="400" text-anchor="middle" fill="#405e69">正弦曲线示意</text>
+<text x="253" y="425" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">5 人换位，跟着 3 号走</text>
+<text x="728" y="425" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">人数很多时的一种走势</text>
+</g>
+</svg>

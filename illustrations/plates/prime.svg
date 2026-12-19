@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">键盘上的 7 坏了，还能写多少素数？</title>
+<desc id="desc">素数只有两个正因数，1 和它自己。看看右边哪些素数还能打出来。 十进制里，禁用任意一个数字，仍能写出无穷多个素数。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">键盘上的 7 坏了，还能写多少素数？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">素数只有两个正因数，1 和它自己。看看右边哪些素数还能打出来。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">十进制里，禁用任意一个数字，仍能写出无穷多个素数。</text>
+<rect x="50" y="186" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="82" y="236" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">0</text>
+<rect x="125" y="186" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="157" y="236" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="200" y="186" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="232" y="236" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<rect x="275" y="186" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="307" y="236" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<rect x="350" y="186" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="382" y="236" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<rect x="50" y="270" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="82" y="320" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">5</text>
+<rect x="125" y="270" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="157" y="320" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">6</text>
+<rect x="200" y="270" width="65" height="72" rx="10" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="232" y="320" font-size="39" font-weight="700" text-anchor="middle" fill="#b33c28">7</text>
+<path d="M209 332 L256 280" fill="none" stroke="#b33c28" stroke-width="5"/>
+<rect x="275" y="270" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="307" y="320" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">8</text>
+<rect x="350" y="270" width="65" height="72" rx="10" fill="#122f42" stroke="none" stroke-width="0"/>
+<text x="382" y="320" font-size="39" font-weight="700" text-anchor="middle" fill="#ffffff">9</text>
+<text x="232" y="404" font-size="31" font-weight="700" text-anchor="middle" fill="#b33c28">这个键不能用</text>
+<path d="M462 165 L462 420" fill="none" stroke="#b6c9c9" stroke-width="2"/>
+<text x="691" y="181" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">不含 7，能写</text>
+<rect x="508" y="201" width="102" height="67" rx="10" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="559" y="248" font-size="37" font-weight="700" text-anchor="middle" fill="#006e64">61</text>
+<rect x="623" y="201" width="102" height="67" rx="10" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="674" y="248" font-size="37" font-weight="700" text-anchor="middle" fill="#006e64">83</text>
+<rect x="738" y="201" width="102" height="67" rx="10" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="789" y="248" font-size="37" font-weight="700" text-anchor="middle" fill="#006e64">103</text>
+<circle cx="885.00" cy="235.00" r="21" fill="#006e64" stroke="none" stroke-width="0"/>
+<path d="M877 235 l6 6 11 -13" fill="none" stroke="#ffffff" stroke-width="4"/>
+<text x="691" y="329" font-size="30" font-weight="700" text-anchor="middle" fill="#b33c28">含有 7，写不了</text>
+<rect x="508" y="349" width="102" height="67" rx="10" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="559" y="396" font-size="37" font-weight="700" text-anchor="middle" fill="#b33c28">17</text>
+<rect x="623" y="349" width="102" height="67" rx="10" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="674" y="396" font-size="37" font-weight="700" text-anchor="middle" fill="#b33c28">79</text>
+<rect x="738" y="349" width="102" height="67" rx="10" fill="#f8dfd4" stroke="none" stroke-width="0"/>
+<text x="789" y="396" font-size="37" font-weight="700" text-anchor="middle" fill="#b33c28">107</text>
+<circle cx="885.00" cy="383.00" r="21" fill="#b33c28" stroke="none" stroke-width="0"/>
+<path d="M879 377 l12 12 m0 -12 l-12 12" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</svg>

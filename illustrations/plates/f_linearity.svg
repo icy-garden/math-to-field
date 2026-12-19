@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">两个游戏一起玩，平均能拿几分？</title>
+<desc id="desc">只抛一次公平硬币。正面两个游戏都得分，反面都得零分。 两个游戏输赢完全同步，平均分仍然可以相加。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">两个游戏一起玩，平均能拿几分？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">只抛一次公平硬币。正面两个游戏都得分，反面都得零分。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">两个游戏输赢完全同步，平均分仍然可以相加。</text>
+<text x="158" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">硬币</text>
+<text x="158" y="236" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">正面</text>
+<text x="158" y="321" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">反面</text>
+<rect x="79" y="359" width="158" height="68" rx="13" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="158" y="406" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">平均</text>
+<text x="395" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">游戏甲</text>
+<text x="395" y="236" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">2</text>
+<text x="395" y="321" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">0</text>
+<rect x="316" y="359" width="158" height="68" rx="13" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="395" y="406" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">1</text>
+<text x="620" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">游戏乙</text>
+<text x="620" y="236" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">4</text>
+<text x="620" y="321" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">0</text>
+<rect x="541" y="359" width="158" height="68" rx="13" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="620" y="406" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">2</text>
+<text x="820" y="176" font-size="29" font-weight="700" text-anchor="middle" fill="#405e69">合计</text>
+<text x="820" y="236" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">6</text>
+<text x="820" y="321" font-size="35" font-weight="700" text-anchor="middle" fill="#122f42">0</text>
+<rect x="741" y="359" width="158" height="68" rx="13" fill="#d6f0e7" stroke="none" stroke-width="0"/>
+<text x="820" y="406" font-size="35" font-weight="700" text-anchor="middle" fill="#006e64">3</text>
+<text x="508" y="406" font-size="36" font-weight="700" text-anchor="middle" fill="#122f42">+</text>
+<text x="720" y="406" font-size="31" font-weight="700" text-anchor="middle" fill="#122f42">=</text>
+</g>
+</svg>

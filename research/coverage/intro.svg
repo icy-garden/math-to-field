@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+<title id="title">两张清单都看完了，还要多排一班吗？</title>
+<desc id="desc">两队各记了 84 盏灯，有 24 盏重复。算上漏掉的，满 345 盏就加班。 两种情况看到的记录相同，排班决定却相反。</desc>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="960" height="540" rx="0" fill="#faf8f1" stroke="none" stroke-width="0"/>
+<rect x="0" y="0" width="13" height="133" rx="0" fill="#006e64" stroke="none" stroke-width="0"/>
+<text x="38" y="62" font-size="44" font-weight="700" text-anchor="start" fill="#122f42">两张清单都看完了，还要多排一班吗？</text>
+<text x="40" y="112" font-size="29" font-weight="400" text-anchor="start" fill="#405e69">两队各记了 84 盏灯，有 24 盏重复。算上漏掉的，满 345 盏就加班。</text>
+<rect x="0" y="460" width="960" height="80" rx="0" fill="#122f42" stroke="none" stroke-width="0"/>
+<path d="M36 500 L75 500" fill="none" stroke="#ffca61" stroke-width="6"/>
+<path d="M62 488 l13 12 -13 12" fill="none" stroke="#ffca61" stroke-width="6"/>
+<text x="100" y="512" font-size="32" font-weight="700" text-anchor="start" fill="#ffffff">两种情况看到的记录相同，排班决定却相反。</text>
+<g transform="translate(105 265) scale(0.94)">
+<path d="M-14 -74 L-51 -2 H51 L14 -74 Z" fill="#ffebbc" stroke="none" stroke-width="0"/>
+<path d="M-39 0 L-39 -77" fill="none" stroke="#122f42" stroke-width="7"/>
+<path d="M-39 -77 Q-39 -98 -18 -98 H-7 Q0 -98 0 -87" fill="none" stroke="#122f42" stroke-width="7"/>
+<circle cx="0.00" cy="-76.00" r="10" fill="#ffca61" stroke="#122f42" stroke-width="3"/>
+<path d="M-22 -76 L-12 -90 H12 L22 -76Z" fill="#006e64" stroke="#122f42" stroke-width="3"/>
+<path d="M-50 0 L-28 0" fill="none" stroke="#122f42" stroke-width="6"/>
+</g>
+<text x="104" y="320" font-size="30" font-weight="700" text-anchor="middle" fill="#122f42">看得见</text>
+<text x="104" y="372" font-size="37" font-weight="700" text-anchor="middle" fill="#006e64">144 盏</text>
+<rect x="217" y="206" width="144" height="46" rx="4" fill="#006e64" stroke="none" stroke-width="0"/>
+<rect x="361" y="206" width="156" height="46" rx="4" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="289" y="239" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">144</text>
+<text x="439" y="239" font-size="28" font-weight="700" text-anchor="middle" fill="#122f42">漏 156</text>
+<text x="704" y="242" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">300 盏</text>
+<text x="855" y="242" font-size="30" font-weight="700" text-anchor="middle" fill="#006e64">不用加班</text>
+<rect x="217" y="354" width="144" height="46" rx="4" fill="#006e64" stroke="none" stroke-width="0"/>
+<rect x="361" y="354" width="228" height="46" rx="4" fill="#ffca61" stroke="none" stroke-width="0"/>
+<text x="289" y="387" font-size="31" font-weight="700" text-anchor="middle" fill="#ffffff">144</text>
+<text x="475" y="387" font-size="28" font-weight="700" text-anchor="middle" fill="#122f42">漏 228</text>
+<text x="704" y="390" font-size="34" font-weight="700" text-anchor="middle" fill="#122f42">372 盏</text>
+<text x="855" y="390" font-size="30" font-weight="700" text-anchor="middle" fill="#b33c28">需要加班</text>
+<path d="M562 157 L562 164" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 173 L562 180" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 189 L562 196" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 205 L562 212" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 221 L562 228" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 237 L562 244" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 253 L562 260" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 269 L562 276" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 285 L562 292" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 301 L562 308" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 317 L562 324" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 333 L562 340" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 349 L562 356" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 365 L562 372" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 381 L562 388" fill="none" stroke="#122f42" stroke-width="3"/>
+<path d="M562 397 L562 404" fill="none" stroke="#122f42" stroke-width="3"/>
+<text x="562" y="441" font-size="27" font-weight="700" text-anchor="middle" fill="#405e69">345 盏</text>
+<text x="218" y="186" font-size="27" font-weight="400" text-anchor="start" fill="#405e69">情况一</text>
+<text x="218" y="334" font-size="27" font-weight="400" text-anchor="start" fill="#405e69">情况二</text>
+</g>
+</svg>
