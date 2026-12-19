@@ -2,12 +2,13 @@
 from functools import lru_cache
 from PIL import Image, ImageDraw
 from stage import Stage, BG, GOLD, INK, MINT, TEAL, RED, WHITE, LINE, SOFT
-from picture import render, result
+from picture import render, result, write
 from voice import ROOT
-from intro_math import LESSONS as basics
-from intro_shapes import LESSONS as shapes
-from intro_examples import LESSONS as examples
-from intro_more import LESSONS as extras
+import intro_math, intro_shapes, intro_examples, intro_more
+
+MODULES = (intro_examples, intro_shapes, intro_math, intro_more)
+BEATS = {k:v for m in MODULES for k,v in getattr(m, "BEATS", {}).items()}
+HIDE = {k:v for m in MODULES for k,v in getattr(m, "HIDE", {}).items()}
 
 
 @lru_cache(3)
@@ -37,10 +38,28 @@ def scores(k,lead,spoken):
     return {0:result(render(c.items[:-1])), lead+round(.5*spoken):result(render(c.items))}
 
 
+def covered_diagram(name,step):
+    """Keep answers covered through the end of a prediction, even between highlights."""
+    original=diagram(name).copy()
+    pen=ImageDraw.Draw(original)
+    for first,last,(x,y,w,h) in HIDE.get(name,[]):
+        if not first<=step<=last:
+            continue
+        a,b=max(0,int(1.25*x)),max(0,int(1.25*(y-135)+13))
+        u,v=min(1199,int(1.25*(x+w)+1)),min(419,int(1.25*(y+h-135)+14))
+        pen.rectangle((a,b,u,v),fill=BG)
+        gap=2 if min(u-a,v-b)>32 else 0
+        pen.rounded_rectangle((a+gap,b+gap,u-gap,v-gap),min(18,(v-b)//4),fill="#E8EEE9")
+        size=min(54,round(.61*min(u-a,v-b)))
+        if size>=16:
+            write(pen,(a+u)/2,(b+v)/2,"?",size,TEAL)
+    return original
+
+
 def spotlight(name,region,k,lead,spoken):
     if name=="telescope" and k<4:
         return scores(k,lead,spoken)
-    original=diagram(name)
+    original=covered_diagram(name,k+1)
     if region is None:
         return {0:original}
     x,y,w,h=region
@@ -63,4 +82,4 @@ def spotlight(name,region,k,lead,spoken):
 
 
 EPISODES={key:(title,[(label,voice,region,i) for i,(label,voice,region) in enumerate(lines)],spotlight)
-          for group in [examples,shapes,basics,extras] for key,(title,lines) in group.items()}
+          for module in MODULES for key,(title,lines) in module.LESSONS.items()}

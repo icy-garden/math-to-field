@@ -23,16 +23,26 @@ h3{padding:14px 16px 7px;color:var(--muted);font-size:13px;font-weight:600;margi
 #lines{max-height:330px;overflow:auto;margin-top:12px;background:white;border:1px solid var(--line);border-radius:10px}
 #lines button{justify-content:flex-start;font-size:17px}#lines .time{font-weight:600;color:var(--green);padding-right:7px}
 @media(max-width:870px){main{display:block}aside{position:static;margin:24px 0}#lines{max-height:230px}#lessons{max-height:55vh}nav{gap:5px}button,select{padding:7px 9px}header span{display:none}}
+#lines button[hidden],#prompt[hidden]{display:none}
+#toggle{font-size:14px;color:var(--green);background:white;padding:4px 12px}
+#prompt{display:flex;align-items:center;flex-wrap:wrap;gap:12px;background:#fff0cc;padding:12px 16px;border-radius:10px;margin:12px 0}
+#prompt b{font-size:17px;flex:1;min-width:190px}
+#continue{background:var(--ink);color:white;white-space:nowrap}
+label{cursor:pointer;display:flex;align-items:center;gap:6px}
+#hold{width:18px;height:18px;margin:0;accent-color:var(--green)}
+#lines button.question .time:after{content:' ?';color:#945214}
+@media(max-width:640px){#lines button{padding:10px 12px;font-size:16px}#toggle{font-size:13px}label{padding:6px 0}nav{margin-top:10px}#prompt b{min-width:100%}}
 </style>
 <header><div><b>数学小讲堂</b><span>离线放映室　·　中文旁白与字幕</span></div></header>
 <main>
 <section>
 <p id="desc"></p><h1></h1>
 <video id="screen" controls playsinline preload="metadata" aria-label="中文讲解视频"></video>
+<div id="prompt" hidden><b id="question"></b><button id="continue">想好了，继续播放 →</button></div>
 <nav><button id="again">重听这句</button><button id="back">退 10 秒</button>
 <select id="speed" aria-label="播放速度"><option value=".75">0.75 倍</option><option value="1" selected>正常速度</option><option value="1.25">1.25 倍</option><option value="1.5">1.5 倍</option></select>
-<button id="next">下一集 →</button></nav>
-<div class="row"><h2>跟着看</h2><small>点一句话，从这里播放</small></div>
+<label><input id="hold" type="checkbox">提问时暂停</label><button id="next">下一集 →</button></nav>
+<div class="row"><h2>跟着看</h2><small>点一句话，从这里播放</small><button id="toggle" aria-expanded="false">展开全文</button></div>
 <div id="lines"></div>
 </section>
 <aside><div><div class="row"><h2>选一集</h2><small id="stats"></small></div><input id="search" type="search" aria-label="搜索题目或旁白" placeholder="搜索题目或旁白"></div>
@@ -43,12 +53,37 @@ const $=id=>document.getElementById(id);
 const film=$("screen"), lines=$("lines"), list=$("lessons"), speed=$("speed");
 const time=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0');
 const el=(tag,str,cls)=>{let n=document.createElement(tag);n.textContent=str;if(cls)n.className=cls;return n};
-let pos=0,cur=-1,manual=0;
+let pos=0,cur=-1,manual=0,all=false,stopped=-1;
+function transcript(){
+  for(const [i,b] of Array.from(lines.children).entries())b.hidden=!all&&i>cur;
+  $('toggle').textContent=all?'跟随播放':'展开全文';
+  $('toggle').setAttribute('aria-expanded',String(all));
+}
+function dismiss(){
+  $('prompt').hidden=true;
+  $('question').textContent='';
+}
+function predict(){
+  if(!$('hold').checked||film.paused||film.seeking)return;
+  const f=data[pos],j=f.beats.ask.indexOf(cur+1);
+  if(j<0||cur===stopped||film.currentTime<f.think[j]||film.currentTime>=f.lines[cur+1][0])return;
+  stopped=cur;
+  film.pause();
+  $('question').textContent=f.lines[cur][1];
+  $('prompt').hidden=false;
+}
+$('toggle').onclick=()=>{all=!all;transcript()};
+$('continue').onclick=()=>film.play().catch(()=>{});
+film.onplay=dismiss;
+film.onseeking=()=>{dismiss();stopped=-1};
+$('hold').onchange=()=>{
+  if(!$('hold').checked&&!$('prompt').hidden)film.play().catch(()=>{});
+};
 function choices(){
   list.replaceChildren();let prev='',cnt=0;
   const q=$('search').value.trim().toLowerCase();
   data.forEach((f,i)=>{
-    if(q&&!JSON.stringify(f).toLowerCase().includes(q))return;
+    if(q&&![f.title,f.group,...f.lines.map(l=>l[1])].join(' ').toLowerCase().includes(q))return;
     if(f.group!==prev){list.append(el('h3',f.group));prev=f.group}
     let b=el('button','',i===pos?'on':'');b.dataset.id=i;b.append(el('small',String(i+1).padStart(2,'0')),el('span',f.title),el('small',time(Math.round(f.seconds))));
     b.onclick=()=>openFilm(i,true);list.append(b);cnt++;
@@ -61,17 +96,17 @@ function follow(){
   const i=data[pos].lines.findLastIndex(l=>l[0]<=film.currentTime+.01);
   if(i<0||i===cur)return;
   if(cur>=0)lines.children[cur]?.classList.remove('on');
-  cur=i;const b=lines.children[i];b.classList.add('on');
+  cur=i;transcript();const b=lines.children[i];b.classList.add('on');
   if(Date.now()>manual)lines.scrollTop=b.offsetTop-lines.children[0].offsetTop-lines.clientHeight*.36;
 }
 function openFilm(i,autoplay){
-  pos=i;cur=-1;manual=0;
+  pos=i;cur=-1;manual=0;stopped=-1;dismiss();
   const f=data[i];document.querySelector('h1').textContent=f.title;
   $('desc').textContent=f.group+'　/　'+time(Math.round(f.seconds))+'　·　'+f.lines.length+' 步';
   document.title=f.title+' · 数学小讲堂';
   film.src='mp4/'+f.id+'.mp4';film.playbackRate=Number(speed.value);
   lines.replaceChildren();
-  for(let [start,text] of f.lines){let b=el('button','');b.append(el('span',time(start),'time'),el('span',text));b.onclick=()=>seek(start);lines.append(b)}
+  for(let [idx,[start,text]] of f.lines.entries()){let b=el('button','',f.beats.ask.includes(idx+1)?'question':'');b.append(el('span',time(start),'time'),el('span',text));b.onclick=()=>seek(start);lines.append(b)}
   list.querySelectorAll('button').forEach(b=>b.classList.toggle('on',Number(b.dataset.id)===i));
   if(location.hash!=='#'+f.id)history.replaceState(null,'','#'+f.id);
   if(autoplay){film.play().catch(()=>{});window.scrollTo(0,0)}
@@ -80,7 +115,7 @@ function openFilm(i,autoplay){
 $('search').oninput=choices;$('again').onclick=()=>seek(data[pos].lines[Math.max(0,cur)][0]);
 $('back').onclick=()=>seek(film.currentTime-10);$('next').onclick=()=>openFilm((pos+1)%data.length,true);
 speed.onchange=()=>film.playbackRate=Number(speed.value);
-film.ontimeupdate=follow;film.onloadedmetadata=()=>film.playbackRate=Number(speed.value);
+film.ontimeupdate=()=>{follow();predict()};film.onloadedmetadata=()=>film.playbackRate=Number(speed.value);
 for(let event of ['wheel','touchstart'])lines.addEventListener(event,()=>manual=Date.now()+6000,{passive:true});
 choices();openFilm(Math.max(0,data.findIndex(f=>f.id===location.hash.slice(1))),false);
 </script></html>

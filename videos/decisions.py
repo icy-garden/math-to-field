@@ -5,11 +5,11 @@ from stage import BG, GOLD, INK, LINE, MINT, PALE, RED, SOFT, TEAL, WHITE
 
 
 LIGHTS = [
-    ("今晚，要不要多排一班？", "假设你负责修路灯。全区满三百四十五盏，就要加派一班人。", "shift", 0),
+    ("今晚，要不要多排一班？", "满三百四十五盏灯就得加班。如果地址全查清，你敢排班吗？", "shift", 0),
     ("从一条小街开始", "先看一条小街。维修队记下了一号、二号、三号灯。", "street", 1),
     ("两队各记了三盏", "巡查队记下了三号、四号、五号。你数到几盏？", "street", 2),
     ("同一盏灯只算一次", "三号出现了两次。把它合在一起，清单上共有五盏。", "street", 3),
-    ("再往街角看一眼", "可拐角还有六号灯，两队都没记。看清单能知道吗？", "street", 4),
+    ("再往街角看一眼", "一拐弯，还有六号灯。两队都没记，刚才数的五盏就少了一盏。", "street", 4),
     ("把街道换成全区", "现在看全区。两队各记了八十四盏，其中二十四盏一样。", "lists", 0),
     ("去掉重复的二十四盏", "把两份相加，再扣掉重复的，一共见过一百四十四盏。", "lists", 1),
     ("有六十盏缺了地址", "巡查队独自记下的六十盏，没写清在主路还是支路。", "lists", 2),
@@ -21,16 +21,17 @@ LIGHTS = [
     ("试填第一种地址", "假如六十盏里，二十八盏在主路，三十二盏在支路。", "fill_a", 1),
     ("先算漏了多少", "主路漏二十八盏，支路漏一百二十八盏，加起来漏一百五十六盏。", "fill_a", 2),
     ("第一种情况，不用加班", "加上见过的一百四十四盏，刚好三百盏，没到加班线。", "fill_a", 3),
-    ("只改看不见的地址", "如果只有四盏在主路，剩下五十六盏都在支路呢？", "fill_b", 1),
+    ("只改看不见的地址", "换成主路四盏，支路五十六盏。你猜，这回要加班吗？", "fill_b", 1),
     ("第二种情况，要加班", "两队都漏的变成二百二十八盏，总共三百七十二盏。", "fill_b", 2),
     ("同一份记录，两种决定", "两个例子里的清单完全一样，排班的答案却反了过来。", "compare", 0),
     ("能少查几条地址吗？", "再假设至少一半在支路。把六十条打乱，一次抽出二十二条。", "sample", 0),
     ("先数抽到了几条支路", "支路最多十四条，就不加班。至少二十条，就加班。", "sample", 1),
     ("留出犹豫的余地", "中间的先不决定。把抽法都算进去，判错的机会不到百分之五。", "sample", 2),
-    ("要是比例没那么准呢？", "现在允许每类路漏掉的灯，比推算的多一成或者少一成。", "slack", 0),
-    ("地址全查清，仍有疑问", "就算查清了五十三盏在支路，支路仍可能漏一百九十一盏。", "slack", 1),
-    ("同样的地址，两种总数", "也可能漏二百一十二盏。算上主路，两个总数又跨过了加班线。", "slack", 2),
-    ("下一步该查什么？", "再核对地址也没用。可以挑几段街，挨盏清点，直接查漏。", "end", 0),
+    ("要是比例没那么准呢？", "现在允许每类路漏掉的灯，比推算的上下浮动一成。", "slack", 0),
+    ("现在，地址全查清了", "你查完了全部六十条，五十三条在支路。今晚能确定排班了吗？", "audit", 0),
+    ("先算一种可能", "主路漏七盏，支路漏一百九十一盏，合计三百四十二盏，不加班。", "slack", 1),
+    ("地址一条没变，排班却反了", "支路也可能漏二百一十二盏。地址全查清，照样能排错班！", "slack", 2),
+    ("下一步该查什么？", "回到这条小街，挨盏清点。只有走到街角，才能看见漏掉的灯。", "end", 0),
 ]
 
 
@@ -54,12 +55,18 @@ def _lamp(c, x, y, lit=True, delay=0):
 
 
 def _street(c, step):
-    c.line(146, 150, 1135, 150, LINE, 4)
-    for i in range(1, 7 if step == 4 else 6):
-        x = 74+i*161
-        d = .42 if i == 6 else 0
-        _lamp(c, x, 139, delay=d)
-        c.text(x, 181, f"{i} 号", 30, RED if i == 6 else SOFT, delay=d)
+    if step < 3:
+        _lamp(c, 150, 147)
+        c.text(659, 68, "每盏灯只有一个编号", 40)
+        c.text(659, 148, "先读维修队的清单" if step == 1 else "合起来有几盏不同的灯？",
+               43, TEAL, delay=.37)
+    else:
+        c.line(146, 150, 1135, 150, LINE, 4)
+        for i in range(1, 7 if step == 4 else 6):
+            x = 74+i*161
+            d = .27 if i == 6 else (.06*i if step == 3 else 0)
+            _lamp(c, x, 139, delay=d)
+            c.text(x, 181, f"{i} 号", 30, RED if i == 6 else SOFT, delay=d)
     for row, name, numbers in [(1, "维修", (1, 2, 3)), (2, "巡查", (3, 4, 5))]:
         if step < row:
             continue
@@ -67,8 +74,9 @@ def _street(c, step):
         c.text(79, y, name, 35)
         for i in numbers:
             d = .25+.12*(i-numbers[0]) if row == step else 0
-            c.box(74+i*161-64, y-32, 128, 64, TEAL if row == 1 else INK, 13, delay=d)
-            c.text(74+i*161, y, i, 38, WHITE, delay=d)
+            x = 74+i*161 if step >= 3 else 360+(i-numbers[0])*251
+            c.box(x-64, y-32, 128, 64, TEAL if row == 1 else INK, 13, delay=d)
+            c.text(x, y, i, 38, WHITE, delay=d)
     if step == 3:
         c.box(480, 214, 154, 170, None, 19, RED, 6, delay=.2)
         c.text(1050, 258, "3 + 3 − 1", 39, RED, delay=.38)
@@ -85,7 +93,8 @@ def _lists(c, step):
                                  (195, 519, 560, "巡查队   84 盏", INK)]:
         d = .16 if step == 0 and y == 195 else 0
         c.box(x, y-40, w, 80, color, 13, delay=d)
-        c.text(x+w/2+(-80 if y == 85 else 80), y, name, 35, WHITE, delay=d)
+        label = "仅巡查记到  60 盏" if step == 2 and y == 195 else name
+        c.text(x+w/2+(-80 if y == 85 else 80), y, label, 35, WHITE, delay=d)
     c.box(519, 31, 160, 218, GOLD, 14, delay=.48 if step == 0 else 0)
     c.text(599, 109, "重复", 34, delay=.48 if step == 0 else 0)
     c.text(599, 167, "24 盏", 39, delay=.54 if step == 0 else 0)
@@ -146,6 +155,8 @@ def _fill(c, case, step):
                    delay=.07+j*.18 if step == 2 else 0)
     if step == 2 and not done:
         _tag(c, 600, 347, 880, f"共漏   {main} + {4*side} = {missed} 盏", PALE, RED, 43, .53)
+    if case == "fill_b" and step == 1:
+        _tag(c, 600, 347, 948, "已见 144 盏，算上漏掉的，够 345 盏吗？", GOLD, INK, 37, .54)
     if done:
         color, fill = (TEAL, MINT) if missed < 201 else (RED, PALE)
         c.text(353, 344, f"144 + {missed} = {144+missed} 盏", 49, color, delay=.34)
@@ -224,7 +235,7 @@ def _slack(c, step):
         c.text(205, y, f"支路漏 {n}", 38, color, delay=d)
         c.text(594, y, f"144 + 7 + {n} = {151+n}", 37, delay=d)
         _tag(c, 1026, y, 235, label, fill, color, 34, min(d*2, .65))
-    c.text(600, 395, "两个例子都假定主路漏了 7 盏", 27, SOFT)
+    c.text(600, 391, "主路都漏 7 盏，满 345 盏就加班", 29, SOFT)
 
 
 def draw_lights(c, scene, step):
@@ -233,8 +244,9 @@ def draw_lights(c, scene, step):
             _lamp(c, 91+i*142, 225, delay=.07*i)
         c.line(29, 227, 561, 227, LINE, 4)
         c.text(290, 301, "假想街区", 36, SOFT)
-        c.text(868, 132, "满 345 盏", 69, delay=.35)
-        _tag(c, 868, 266, 420, "多排一班", PALE, RED, 47, .63)
+        c.text(868, 103, "满 345 盏就加班", 52, delay=.13)
+        _tag(c, 868, 219, 455, "查清每个地址", GOLD, INK, 43, .39)
+        c.text(868, 327, "能决定吗？", 48, TEAL, delay=.61)
     elif scene == "street":
         _street(c, step)
     elif scene == "lists":
@@ -247,6 +259,14 @@ def draw_lights(c, scene, step):
         _compare(c)
     elif scene == "sample":
         _sample(c, step)
+    elif scene == "audit":
+        c.text(600, 51, "60 条地址，全部核对完毕", 44)
+        for i in range(60):
+            c.dot(89+(i%20)*54, 119+(i//20)*43, 15, INK if i < 7 else TEAL,
+                  delay=.13+i*.005)
+        c.text(298, 262, "主路 7 盏", 36, INK, delay=.34)
+        c.text(887, 262, "支路 53 盏", 36, TEAL, delay=.43)
+        _tag(c, 600, 353, 959, "加班、不加班，还是不能确定？", GOLD, INK, 41, .57)
     elif scene == "slack":
         _slack(c, step)
     elif scene == "end":
@@ -261,7 +281,7 @@ def draw_lights(c, scene, step):
 
 
 BOOKS = [
-    ("六本书，怎么分才公平？", "两间阅览室平分六本书，每间三本。听起来很容易吧？", "shelves", 0),
+    ("只准问两次，你怎么分？", "六本书里藏着两本热门书。只问两次，能让两间阅览室各拿一本吗？", "shelves", 0),
     ("麻烦在这两本", "可其中有两本特别抢手。全给左边，右边的读者可不干。", "shelves", 1),
     ("让两边各有一本热门书", "把一本热门书换到右边，两边就都有得看了。", "shelves", 2),
     ("现在，遮住热门标记", "真正分书时，我们看不到标记。每次只能问一本书热不热门。", "hide", 0),
@@ -274,20 +294,22 @@ BOOKS = [
     ("如果零号不热门", "剩下的三号、四号、五号里，肯定有一本热门。", "candidates", 1),
     ("另一本到底是哪本？", "不用猜。把这三本全给对面，谁热门都不怕。", "split", 1),
     ("倒回第一问", "假如一号不热门，就把所有带一号的搭配划掉。", "choose", 2),
-    ("第二问，改问二号", "这次问二号。它要是热门，搭档可能是哪几本？", "choose", 3),
+    ("第二问，改问二号", "这次问二号。它要是热门，你能从表里找出所有可能的搭档吗？", "choose", 3),
     ("沿着单子找答案", "能配二号的只有零号、三号和四号，正好三本。", "candidates", 2),
     ("二号热门，怎么分？", "把这三本都放左边，二号放右边，还是每边一本热门书。", "split", 2),
     ("两次都答不热门呢？", "把一号和二号都划掉。你看，剩下的搭配全都带零号。", "choose", 4),
     ("零号一定热门", "让零号跟一号、二号在一起，另一本热门书就一定在对面。", "split", 3),
     ("两次就能分好", "关键在第二问。一号热门就问零号，不热门就改问二号。", "tree", 0),
-    ("能提前把两问都写好吗？", "假如必须一次交出清单，固定问一号和二号，会怎样？", "fixed", 0),
+    ("能提前把两问都写好吗？", "换个规矩。你要提前交出两个号码，选一号和二号，能保证成功吗？", "fixed", 0),
     ("遇到这一组回答，就卡住了", "一号热门，二号不热门。可二号本来就不可能跟一号配对。", "fixed", 1),
     ("又回到四本抢三个位置", "四个可能的搭档，一个也没排除。总有一本放不到对面。", "seats", 1),
-    ("换两个号码试试？", "六本书里选两本，有十五种问法。逐一试过，每种都会卡住。", "exhaust", 0),
+    ("给你十五次机会", "如果让你重新挑，十五种问法里，能找到一种永远管用的吗？", "exhaust", 0),
+    ("把每种问法都试一遍", "六本书里选两本，有十五种问法。逐一试过，每种都会卡住。", "exhaust", 1),
     ("固定问三本就够", "固定问零号、一号、二号。每种搭配里，至少有一本会被问到。", "fixed3", 0),
-    ("只问出一本，也够了", "如果只有一本热门，就把没问的三本都放对面。问出两本就分开。", "fixed3", 1),
-    ("差距还能有多大？", "另一组十四本书的例子里，追问只需四次，固定问要七次。", "cost", 0),
-    ("什么时候可以少问？", "这里假定回答全准，只算提问次数。要是得等回信，省时就难说了。", "cost", 1),
+    ("只问出一本，也够了", "只问出一本热门书，就把没问的三本都放对面。问出两本就分开。", "fixed3", 1),
+    ("两问和三问，差在先听答案", "同样的六本书，听完再问，两次就够。提前写死，至少三次！", "cost", 0),
+    ("差距还能更大", "另一组十四本书的例子里，追问只需四次，固定问要七次。", "cost", 1),
+    ("什么时候可以少问？", "这里假定回答全准，只算提问次数。要是得等回信，省时就难说了。", "cost", 2),
 ]
 
 
@@ -443,39 +465,51 @@ def _fixed_three(c, step):
         c.text(868, 313, "把两本热门书分开", 37, delay=.61)
 
 
-def _exhaust(c):
+def _exhaust(c, reveal):
     c.text(600, 39, "每格是提前选好的两个编号", 34, SOFT)
     for i, (a, b) in enumerate(combinations(range(6), 2)):
         x, y = 146+(i % 5)*226, 117+(i//5)*84
         d = .18+.028*i
-        c.box(x-95, y-33, 190, 66, PALE, 12, delay=d)
-        c.text(x-29, y, f"{a}、{b}", 35, delay=d)
-        c.text(x+58, y, "×", 48, RED, delay=d+.1)
-    c.text(600, 379, "没有一份两问清单能保证成功", 37, RED, delay=.71)
+        c.box(x-95, y-33, 190, 66, PALE if reveal else WHITE, 12, delay=d)
+        c.text(x-29 if reveal else x, y, f"{a}、{b}", 35, delay=d)
+        if reveal:
+            c.text(x+58, y, "×", 48, RED, delay=d+.1)
+    c.text(600, 379, "没有一份两问清单能保证成功" if reveal else "哪一组能应付全部十种搭配？",
+           37, RED if reveal else TEAL, delay=.71)
 
 
 def _cost(c, step):
+    if step == 0:
+        c.text(600, 48, "同一组 6 本书", 44)
+        for i, (label, count, color) in enumerate([("先听答案再问", 2, TEAL), ("提前写好清单", 3, INK)]):
+            y = 147+105*i
+            c.text(286, y, label, 43, color)
+            for j in range(count):
+                c.dot(551+j*89, y, 30, color, delay=.13+.32*i+.05*j)
+            c.text(916, y, f"最少 {count} 问", 47, color, delay=.24+.33*i)
+        _tag(c, 600, 362, 852, "听完第一问，才知道第二问选谁", GOLD, INK, 38, .65)
+        return
     for i, (name, adaptive, fixed) in enumerate([("这 6 本书", 2, 3), ("另一个 14 本的例子", 4, 7)]):
         x = 304+i*592
-        d = .18 if i and not step else 0
+        d = .18 if i and step == 1 else 0
         c.text(x, 56, name, 35, delay=d)
         for row, (label, count, color) in enumerate([("追问", adaptive, TEAL), ("固定", fixed, INK)]):
             y = 156+row*93
-            d = .22+.23*row if i and not step else 0
+            d = .22+.23*row if i and step == 1 else 0
             c.text(x-186, y, label, 33, color, delay=d)
             for j in range(count):
                 c.dot(x-102+38*j, y, 15, color, delay=d+.024*j if d else 0)
             c.text(x+205, y, f"{count} 次", 34, color, delay=d+.16 if d else 0)
     c.line(600, 36, 600, 281, LINE, 3)
-    _tag(c, 600, 359, 1035, "只数提问次数，不计算等回信的时间" if step else "保证每次分好，最少要问几次？",
-         GOLD if step else MINT, INK, 36, .38 if step else .7)
+    _tag(c, 600, 359, 1035, "只数提问次数，不计算等回信的时间" if step == 2 else "换一组书，能从少问 1 次变成少问 3 次",
+         GOLD if step == 2 else MINT, INK, 36, .38 if step == 2 else .7)
 
 
 def draw_books(c, scene, step):
     if scene == "shelves":
         order = (0, 1, 4, 2, 3, 5) if step < 2 else (0, 1, 2, 4, 3, 5)
         _shelves(c, order, (1, 4) if step else (), (), .12)
-        c.text(600, 360, ("每边 3 本", "黄色两本最热门，都在左边", "交换 4 号和 2 号，每边一本热门书")[step],
+        c.text(600, 360, ("每间 3 本，热门书各 1 本，怎么分？", "黄色两本最热门，都在左边", "交换 4 号和 2 号，每边一本热门书")[step],
                38, RED if step == 1 else TEAL, delay=.45)
     elif scene == "hide":
         for i in range(6):
@@ -505,7 +539,7 @@ def draw_books(c, scene, step):
     elif scene == "fixed3":
         _fixed_three(c, step)
     elif scene == "exhaust":
-        _exhaust(c)
+        _exhaust(c, step)
     elif scene == "cost":
         _cost(c, step)
     else:
@@ -514,5 +548,11 @@ def draw_books(c, scene, step):
 
 EPISODES = {
     "coverage": ("两队数路灯，到底漏了几盏？", LIGHTS, draw_lights),
-    "fair-queries": ("六本书，怎么少问一次？", BOOKS, draw_books),
+    "fair-queries": ("六本书，两次提问够吗？", BOOKS, draw_books),
+}
+
+
+BEATS = {
+    "coverage": {"ask": [3, 17, 24], "turn": [5, 13, 18], "peak": 26, "close": 27},
+    "fair-queries": {"ask": [14, 20, 23], "turn": [12, 18, 22, 24], "peak": 27, "close": 29},
 }

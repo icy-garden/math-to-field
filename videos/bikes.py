@@ -1,5 +1,6 @@
 """One guided replay, computed from the repository's frozen June dataset."""
 import json
+from itertools import combinations
 from pathlib import Path
 from runpy import run_path
 from stage import BG, INK, TEAL, RED, GOLD, MINT, PALE, WHITE, LINE, SOFT
@@ -16,37 +17,84 @@ j = data["stations"].index(123)
 assert (total,cost,sum(A),sum(B),good) == (166,140,126,140,[25,27,28])
 assert (sum(days[14]),days[14][j],A[j],B[j]) == (128,34,29,14)
 
+# What is the cheapest fixed top-up that rescues k of the previously missed days?
+misses = [day for n,day in enumerate(days[14:],15) if n not in good]
+rescue = {k:min(sum(study["envelope"]([A,*subset])) for subset in combinations(misses,k))
+          for k in (4,5)}
+assert rescue == {4:140, 5:144}
+
 STORY = [
-    ("明明有车，为什么借不到？","早上八点，你和邻居同时出门，都想在家门口借辆车。","station",0),
+    ("多出 12 辆，你敢签字吗？","你有一百四十辆车，十个站只要一百二十八辆。敢保证每站都够吗？","hook",0),
+    ("小区门口，早上八点","早上八点，你和邻居同时出门，都想在家门口借辆车。","station",0),
     ("一共两辆，正好两个人","这条街有两辆车。一辆停在小区门口，一辆停在地铁站。","station",1),
-    ("第二个人，借不到了","邻居先骑走了小区那辆。另一辆在地铁站，离你还有两公里。","station",2),
-    ("把车摆到需要的地方","如果早上就把两辆都放在小区门口，你们就都能骑上车。","station",3),
-    ("明天，情况正好反过来","可明天，偏偏是两个人下了地铁，都要从地铁站借车。","station",4),
-    ("每天都照同一张图摆车","假如每天都要照同一张图摆车，两种早晨都得照顾到。","choice",0),
-    ("小区放两辆，地铁也放两辆","小区要留两辆，地铁站也要留两辆。加起来要准备四辆。","choice",1),
-    ("手里有两张摆车图呢？","换个规则。提前画好两张图，每天早上只用其中一张。","choice",2),
-    ("选对了，只需要两辆","如果能提前知道今天哪边忙，把两辆都摆在那边就行。","choice",3),
-    ("藏在这里的条件","省下两辆有个条件。摆车之前，你得知道今天该选哪张图。","choice",4),
-    ("换成真实的借还记录","我们用芬兰的共享单车记录试了一次，选出十个繁忙的站。","month",0),
-    ("先看一周，后面两周留着","先用六月八号到十四号的记录设计方案。后两周留着考试。","month",1),
+    ("慢了一步","邻居先骑走了小区那辆。另一辆在地铁站，离你还有两公里。","station",2),
+    ("要是两辆都放在家门口呢？","如果早上就把两辆都放在小区门口，你们就都能骑上车。","station",3),
+    ("第二天，麻烦又来了","可明天，偏偏是两个人下了地铁，都要从地铁站借车。","station",4),
+    ("每天摆在相同的位置","每天只有两人借车。可要是每天都得照同一张图摆，最少得备几辆？","choice",0),
+    ("每天才两人，却要备四辆","小区要留两辆，地铁站也要留两辆。加起来要准备四辆。","choice",1),
+    ("如果每天可以二选一？","换个规则。提前画好两张图，每天早上只用其中一张。","choice",2),
+    ("选对了，就能省一半","如果能提前知道今天哪边忙，把两辆都摆在那边就行。","choice",3),
+    ("好，给你一次预知未来的机会","现在让你提前看答案。每天都能选对图，还会有人借不到吗？","choice",4),
+    ("看看芬兰的十个站","我们用芬兰的共享单车记录试了一次，选出十个繁忙的站。","month",0),
+    ("先挑摆法，再换两周来试","先用六月八号到十四号的记录设计方案。后两周留着考试。","month",1),
     ("一个站，早上要摆几辆？","先弄懂一个站怎么算。假设六点有人借走一辆，接着又借走一辆。","timing",0),
-    ("第三个人又还回来一辆","后来有人还了一辆。虽然最后只少一辆，起初却得有两辆。","timing",1),
-    ("找出最缺车的那一刻","因为第二次借车时，归还还没发生。每个站每天都这样算一次。","timing",2),
-    ("同样的七天，怎样摆最省？","先算七天共用一张图。每站都顾到最忙的那天，要一百六十六辆。","layout",0),
+    ("第三个人还回来一辆","后来有人还了一辆。虽然最后只少一辆，起初却得有两辆。","timing",1),
+    ("看最缺车的那一刻","因为第二次借车时，归还还没发生。每个站每天都这样算一次。","timing",2),
+    ("先算每天摆法相同的情况","先算七天共用一张图。每站都顾到最忙的那天，要一百六十六辆。","layout",0),
     ("把这七天分成两组","再把七天分成两组，每组单独画一张图。所有分法都试一遍。","layout",1),
     ("两套摆法，只有一支车队","选出来的两张图，一张用一百二十六辆，一张用一百四十辆。","layout",2),
-    ("能少准备 26 辆吗？","每天只用一张，按用车多的那张备车就够了。看起来能少准备二十六辆。","layout",3),
-    ("先别下结论，试试下一天","把这两张图原样留下。先拿六月十五号的借还记录来试。","test",0),
-    ("十个站加起来，车够不够？","这天十个站加起来只要一百二十八辆。我们有一百四十辆，够吗？","test",1),
-    ("单看 123 号站","看一百二十三号站。这一天，光这里就需要三十四辆。","test",2),
-    ("哪张图都差了几辆","第一张只摆了二十九辆。第二张更少，只有十四辆。两张都不行。","test",3),
-    ("每天都给两张图一次机会","后面十四天，每天都把两张图各试一次。只要有一张够用就打勾。","calendar",0),
+    ("省了 26 辆，值得高兴吗？","每天只用一张，按用车多的那张备车就够了。看起来能少准备二十六辆。","layout",3),
+    ("回到开头，现在轮到你选","六月十五号，只需要一百二十八辆。给你两张原图，选哪一张？","hook",1),
+    ("先查一个站","看一百二十三号站。这一天，光这里就需要三十四辆。","test",2),
+    ("连车多的那张也不行","第一张只摆了二十九辆。第二张更少，只有十四辆。两张都不行。","test",3),
+    ("两周里有几天够用？","往后看满十四天。每天都让你选最合适的图，猜有几天够用？","calendar",-1),
     ("数数有几个勾","只有二十五号、二十七号和二十八号，十个站都够。","calendar",1),
-    ("有剩余的车，能补上吗？","第一张图还剩十四辆。要是把它们也分好，以后都照着摆呢？","repair",0),
-    ("知道答案再改，也有上限","即使提前看完考题，再把这十四辆分到各站，最多也就够七天。","repair",1),
-    ("这项实验能说明什么？","我们回放的是已经发生的借还。没借到车就走的人，记录里看不见。","lesson",0),
-    ("省了车，还是少算了困难？","所以，先看车放在哪里，再看换一周还够不够。只看总数会被骗。","lesson",1),
+    ("等等，还有 14 辆没用上","第一张图还剩十四辆。要是把它们也分好，以后都照着摆呢？","repair",0),
+    ("先看完全部记录，再改一次","让你提前看完每天的需求，再补这十四辆。能让超过一半的日子够用吗？","repair",1),
+    ("要过半，得再救回 5 天","原先够三天。要超过七天，得从没过关的十一天里再挑出五天。","repair",2),
+    ("补车得留在同一个地方","先挑四天，算出每站要补几辆。所有选法里，最省的刚好补十四辆。","rescue",0),
+    ("第五天，多贵？","可想多救五天，最省也得补十八辆。你手里，偏偏只剩十四辆。","rescue",1),
+    ("连答案都给你，也只能保住一半","所以，就算提前看过答案，也最多保住七天。刚好一半。","rescue",2),
+    ("签字前，先问车在哪儿","记录里只有成功的借还。回到开头，我会先查每站最缺车的那一刻。","close",0),
 ]
+
+BEATS = {"bike-menus": {"ask":[7,21,24,27],"turn":[4,8,10,20,23,25],"peak":31,"close":32}}
+
+
+def hook(c,k):
+    c.box(10,13,1180,394,INK,26)
+    c.text(78,72,"6 月 15 日    /    早高峰",30,MINT,anchor="lm")
+    bike(c,1090,90,.77)
+    for i,(name,n) in enumerate([("车队",140),("十站需求",128)]):
+        y=161+i*100
+        c.text(78,y,name,39,WHITE,anchor="lm")
+        c.box(286,y-34,618,68,SOFT,10)
+        t=.12+i*.21 if not k else 0
+        c.box(286,y-34,n*4.4,68,GOLD if i==0 else MINT,10,delay=t)
+        c.text(936,y,str(n)+" 辆",49,WHITE,anchor="lm",delay=t)
+    c.text(600,348,"还多 12 辆，够不够？" if not k else "图一摆 126 辆    /    图二摆 140 辆",41,GOLD,delay=.55)
+
+
+def rescue_scene(c,k):
+    if k<2:
+        c.text(599,47,"图一还能补 14 辆，补好后不再移动",36,SOFT)
+        for n in range(4,5+k):
+            y=161+126*(n-4)
+            t=.17 if n==5 else 0
+            c.text(168,y,f"多救 {n} 天",43,delay=t)
+            for i in range(rescue[n]-sum(A)):
+                c.box(324+34*i,y-31,27,62,TEAL if i<14 else RED,6,delay=t+.017*i)
+            c.text(1053,y,f"补 {rescue[n]-sum(A)} 辆",41,TEAL if n==4 else RED,delay=t+.35)
+        c.line(796,90,796,347,INK,3)
+        c.text(793,383,"14 辆的上限",29)
+    else:
+        c.box(10,13,1180,394,INK,26)
+        c.text(600,71,"14 天里，十个站都够用的天数",38,WHITE)
+        for i in range(14):
+            x=82+75*i
+            c.box(x,134,62,74,MINT if i<3 else GOLD if i<7 else SOFT,11,delay=.03*i)
+        c.text(600,269,"原来 3 天    +    救回 4 天",40,WHITE,delay=.42)
+        c.text(600,354,"最多 7 天",63,GOLD,delay=.62)
 
 
 def bike(c,x,y,s=1,t=0):
@@ -111,7 +159,7 @@ def choice(c,k):
                 c.text(x,y,"0",38,SOFT,delay=.25)
         if k>0:
             c.text(1030,y,f"{a+b} 辆",55,TEAL,delay=.48)
-    c.text(600,388,["两种早晨都不能缺车","2 + 2 = 4 辆","每天只选一张","同一批 2 辆车，摆放位置不同","选错一张，两个人都借不到"][k],37,RED if k==4 else INK,delay=.6)
+    c.text(600,388,["两种早晨都不能缺车","2 + 2 = 4 辆","每天只选一张","同一批 2 辆车，摆放位置不同","每天都让你选对，还有什么问题？"][k],37,RED if k==4 else INK,delay=.6)
 
 
 def month(c,k):
@@ -194,17 +242,22 @@ def calendar(c,k):
         yes=day in good
         x=30+i%7*164
         y=9+i//7*152
-        t=.045*i if k==0 else 0
+        t=.041*i if k>=0 else 0
+        if k<0:
+            c.box(x,y,148,137,WHITE,17)
+            c.text(x+74,y+40,day,36)
+            c.text(x+74,y+96,"？",39,TEAL)
+            continue
         c.box(x,y,148,137,MINT if yes else PALE,17,delay=t)
         c.text(x+74,y+40,day,36,delay=t)
         if yes:
             c.line(x+49,y+93,x+67,y+109,TEAL,9,delay=t+.05)
             c.line(x+67,y+109,x+99,y+74,TEAL,9,delay=t+.05)
-            if k:c.box(x,y,148,137,None,17,TEAL,5,delay=.16+.17*good.index(day))
+            if k:c.box(x,y,148,137,None,17,TEAL,5,delay=.60+.05*good.index(day))
         else:
             c.line(x+60,y+78,x+88,y+108,RED,8,delay=t+.05)
             c.line(x+60,y+108,x+88,y+78,RED,8,delay=t+.05)
-    c.text(600,366,"打叉的日子，至少有一站缺车" if not k else "14 天中，只有 3 天每个站都够",44,TEAL,delay=.63)
+    c.text(600,366,"每天任选一套，能过几天？" if k<0 else "14 天中，只有 3 天每个站都够",44,TEAL,delay=.63)
 
 
 def draw(c,scene,k):
@@ -216,23 +269,20 @@ def draw(c,scene,k):
         c.text(600,151,"图一还能再放 14 辆",56,TEAL,delay=.24 if not k else 0)
         for j in range(14):
             x=54+84*j
-            c.dot(x,266,31,TEAL if j<3 else GOLD if k and j<7 else LINE,delay=.21+j*.023)
-        c.text(600,368,"原来够用 3 天" if not k else "原来 3 天  +  最多增加 4 天  =  7 天",43,delay=.57)
+            c.dot(x,266,31,TEAL if j<3 else GOLD if k==2 and j<8 else LINE,delay=.21+j*.023)
+        c.text(600,368,["只有 3 天够用","能不能超过 7 天？","3 + 5 = 8 天，才能过半"][k],42,delay=.53)
+    elif scene=="hook":
+        hook(c,k)
+    elif scene=="rescue":
+        rescue_scene(c,k)
+    elif scene=="close":
+        bike(c,204,166,1.66)
+        c.text(728,88,"当时的 123 号站",38,SOFT)
+        c.text(728,175,"需要 34 辆，最多摆了 29 辆",43,RED,delay=.17)
+        c.text(600,290,"总数有余，也要查每个站最缺车的时刻。",44,TEAL,delay=.49)
+        c.text(600,380,"2021 年 6 月已完成的行程   ·   © City Bike Finland / HSL   ·   CC BY 4.0",27,SOFT,False)
     else:
-        if not k:
-            c.text(600,71,"行程记录里有什么？",48)
-            for i,(label,value) in enumerate([("成功借走的车","看得到"),("没车可借的人","看不到")]):
-                x=316+i*566
-                c.box(x-274,134,548,170,MINT if not i else PALE,20,delay=.15+.29*i)
-                c.text(x,184,label,38,delay=.15+.29*i)
-                c.text(x,259,value,43,TEAL if not i else RED,delay=.26+.29*i)
-        else:
-            for i,(label,result) in enumerate([("十个站的总数","140 辆"),("123 号站","还缺 5 辆或 20 辆"),("后两周","只够 3 天")]):
-                x=204+396*i
-                c.box(x-189,43,378,235,MINT if not i else PALE,24,delay=.21*i)
-                c.text(x,114,label,38,delay=.21*i)
-                c.text(x,209,result,40,TEAL if not i else RED,delay=.21*i+.12)
-        c.text(600,380,"2021 年 6 月行程回放   ·   © City Bike Finland / HSL   ·   CC BY 4.0",27,SOFT,False)
+        raise ValueError(scene)
 
 
 EPISODES = {"bike-menus": ("为什么有车却借不到", STORY, draw)}

@@ -5,6 +5,11 @@ import json
 from pathlib import Path
 import re
 
+if __package__:
+    from .pacing import validate
+else:
+    from pacing import validate
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 GROUPS = [
@@ -43,6 +48,7 @@ def refresh():
                 continue
             record=json.loads(meta.read_text(encoding="utf8"))
             rows.append(dict(id=key,title=record["title"],group=group,seconds=record["seconds"],
+                             beats=record["beats"],think=record["think"],
                              mp4=digest(HERE/"mp4"/(key+".mp4")),srt=digest(HERE/"subtitles"/(key+".srt")),
                              lines=[[seconds(c["start"]),c["text"]] for c in record["cues"]]))
     (HERE/"index.json").write_text(json.dumps(rows,ensure_ascii=False,indent=1)+"\n",encoding="utf8",newline="\n")
@@ -58,6 +64,14 @@ def build(check=False):
     keys=[r["id"] for r in rows]
     if keys!=[k for _,names in GROUPS for k in names.split()] or len(set(keys))!=len(keys):
         raise ValueError("Update videos/index.json using playlist.py --refresh")
+    for row in rows:
+        beats,lines=row["beats"],row["lines"]
+        validate(row["id"],beats,len(lines))
+        if len(beats["ask"]) != len(row["think"]):
+            raise ValueError(f"{row['id']}: missing prediction cue")
+        for n,t in zip(beats["ask"],row["think"]):
+            if not lines[n-1][1].endswith("？") or not lines[n-1][0] < t < lines[n][0]-1:
+                raise ValueError(f"{row['id']}: check question {n} and pause")
     outputs={}
     for ext,folder in (("mp4","mp4"),("srt","subtitles")):
         if {p.stem for p in (HERE/folder).glob("*."+ext)}!=set(keys):
@@ -78,8 +92,8 @@ def build(check=False):
     data=json.dumps(compact,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
     outputs["player.html"]=(HERE/"player.template.html").read_text(encoding="utf8").replace("__FILMS__",data)
     md=["# 数学小讲堂 · 中文讲解视频","",
-        "从[共享单车](mp4/bike-menus.mp4?raw=true)开始。两个人要借车，街上正好有两辆，为什么还有人借不到？","",
-        "所有视频都有中文合成旁白和画面字幕。下载整个仓库后可双击本目录下的 [player.html](player.html)，点任意一句重听。离线播放只需这个文件和同目录的 mp4 文件夹。",""]
+        "从[共享单车](mp4/bike-menus.mp4?raw=true)开始。车队有 140 辆，十个站合计需要 128 辆。你敢签字保证每站都够吗？","",
+        "所有视频都有中文合成旁白和画面字幕。下载整个仓库后可双击本目录下的 [player.html](player.html)，点任意一句重听。默认逐句显示，点「展开全文」可预览或跳读。开启「提问时暂停」会等你想好再继续。离线播放只需这个文件和同目录的 mp4 文件夹。",""]
     last=""
     for row in rows:
         if row["group"]!=last:

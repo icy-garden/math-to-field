@@ -8,9 +8,10 @@ import sys
 import wave
 
 import av
-from PIL import Image, ImageChops
-from picture import canvas, caption_parts, render, result, subtitle
-from stage import Stage
+from PIL import Image, ImageChops, ImageDraw
+from pacing import rhythm, validate
+from picture import canvas, caption_parts, render, result, subtitle, write
+from stage import Stage, GOLD, INK, TEAL, MINT, LINE, WHITE
 from voice import phrase, RATE, ROOT
 
 FPS = 24
@@ -25,17 +26,14 @@ def stamp(frame):
     return f"{s//3600:02}:{s//60%60:02}:{s%60:02},{ms:03}"
 
 
-def align(lines, name):
+def align(lines, name, beats):
     pcm=bytearray()
     cues, subs = [], []
     for i,(_,text,_,_) in enumerate(lines):
         speech=phrase(text)
         start=round(len(pcm)/2/RATE*FPS)
-        lead=6 if i==0 else 2
+        lead,pause=rhythm(beats,i+1,text)
         speaking=round(len(speech)/2/RATE*FPS)
-        pause=32 if i==len(lines)-1 else 18 if text.endswith("？") else 12
-        if name=="bike-menus" and i in (5, 20, 25):
-            pause += FPS
         end=start+lead+speaking+pause
         pcm.extend(bytes(round(lead*RATE/FPS)*2))
         pcm.extend(speech)
@@ -126,15 +124,36 @@ def animate(c,lead,spoken,source=None):
     return pixels
 
 
+def mark(frame, beats, n, waited=None):
+    # Keep questions on screen while the viewer thinks. No score or deadline.
+    p=ImageDraw.Draw(frame)
+    if n in beats["ask"]:
+        p.rounded_rectangle((874,20,1081,66),20,INK)
+        write(p,942,43,"想一想",24,WHITE)
+        for i in range(3):
+            x=1005+24*i
+            fill=GOLD if waited is not None and i<=waited else LINE
+            p.ellipse((x-6,37,x+6,49),fill=fill)
+    elif n==beats["peak"]:
+        p.rounded_rectangle((40,22,235,64),12,GOLD)
+        write(p,137,43,"揭晓答案",25,INK)
+    elif n in beats["turn"]:
+        p.rounded_rectangle((40,148,40+1200*n/beats["close"],155),3,TEAL)
+        p.ellipse((34+1200*n/beats["close"],145,46+1200*n/beats["close"],157),GOLD)
+
+
 def make(name,episode,illustrated=False):
     for path in (WORK,OUT,SUBS):
         path.mkdir(exist_ok=True,parents=True)
     title,lines,draw=episode
-    cues=align(lines,name)
+    beats=importlib.import_module(draw.__module__).BEATS[name]
+    validate(name,beats,len(lines))
+    cues=align(lines,name,beats)
     video=WORK/(name+".mp4")
     track=Track(video)
     for i,((label,text,scene,k),(start,end,lead,spoken,labels)) in enumerate(zip(lines,cues)):
         frame=canvas(title,name,label,i,len(lines),illustrated)
+        mark(frame,beats,i+1)
         c=Stage()
         if illustrated:
             pixels=draw(name,scene,k,lead,spoken)
@@ -145,7 +164,13 @@ def make(name,episode,illustrated=False):
                 pixels=moving(k,spoken,lead)
             else:
                 pixels=animate(c,lead,spoken)
-        for time in sorted(set(pixels)|set(labels)):
+        holds={}
+        if i+1 in beats["ask"]:
+            rest=end-start-lead-spoken
+            holds={lead+spoken+round(n*rest/3):n for n in range(3)}
+        for time in sorted(set(pixels)|set(labels)|set(holds)):
+            if time in holds:
+                mark(frame,beats,i+1,holds[time])
             if time in labels:
                 subtitle(frame,labels[time])
             if time in pixels:
@@ -159,7 +184,10 @@ def make(name,episode,illustrated=False):
                     "-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-ar","44100","-b:a","96k",
                     "-af","alimiter=limit=0.94:level=0:latency=1","-movflags","+faststart",
                     "-metadata","title="+title,"-metadata","artist=Math to Field",str(destination)],check=True)
-    info=dict(title=title,frames=cues[-1][1],seconds=round(cues[-1][1]/FPS,2),
+    info=dict(title=title,beats=beats,
+              think=[round((a+lead+spoken)/FPS,3)
+                     for i,(a,_,lead,spoken,_) in enumerate(cues,1) if i in beats["ask"]],
+              frames=cues[-1][1],seconds=round(cues[-1][1]/FPS,2),
               cues=[{"start":stamp(a),"title":line[0],"text":line[1]} for line,(a,*_) in zip(lines,cues)])
     (WORK/(name+".json")).write_text(json.dumps(info,ensure_ascii=False,indent=2),encoding="utf8")
     print(f"{name}   {len(lines)} steps   {info['seconds']}s  {destination.stat().st_size//1024} KiB",flush=True)
